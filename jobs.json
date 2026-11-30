@@ -1,43 +1,6 @@
 {
-  "fpsc_status_note": "FPSC Consolidated Advertisement No. 04/2026 (Phase-4/2026), dated 6 November 2026, CLOSED 23 November 2026 — all 48 cases (F.4-176/2026-R to F.4-222/2026-R plus re-advertised F.4-152/2026-R, Professor PIMS; 278 posts) moved to recently_closed. TEST DATE CHANGED: FPSC Public Notice F.1/4/2026-T&S-Coord. (Phase-IV/2026), dated 18 Nov 2026, revises the GR written tests to commence from 22 December 2026 onwards (earlier tentatively from 2 January 2027). No Consolidated Advertisement No. 05/2026 as of 26 Nov 2026 (Jobs/GR page: 'No active Jobs available in this section'; Schedule/Exams/GR: 'No active Schedule available'). Syllabus for all 48 cases issued 11 Nov 2026 (official FPSC PDF, linked in each record's syllabus field). CSS-CE-2027: closing 25 Nov 2026 passed (record moved to recently_closed); the corrigendum dated 14 Nov 2026 was re-checked 26 Nov 2026 and still NOT found on fpsc.gov.pk (site search for 'CORRIGENDUM' returns no results) — written test from 27 Jan 2027 unchanged.",
+  "fpsc_status_note": "FPSC Consolidated Advertisement No. 04/2026 (Phase-4/2026), dated 6 November 2026, CLOSED 23 November 2026 — all 48 cases (F.4-176/2026-R to F.4-222/2026-R plus re-advertised F.4-152/2026-R, Professor PIMS; 278 posts) moved to recently_closed. TEST DATE CHANGED: FPSC Public Notice F.1/4/2026-T&S-Coord. (Phase-IV/2026), dated 18 Nov 2026, revises the GR written tests to commence from 22 December 2026 onwards (earlier tentatively from 2 January 2027). No Consolidated Advertisement No. 05/2026 as of 30 Nov 2026 (Jobs/GR page: 'No active Jobs available in this section'; no further GR test schedule beyond the 22 Dec 2026 commencement). Syllabus for all 48 cases issued 11 Nov 2026 (official FPSC PDF, linked in each record's syllabus field). CSS-CE-2027: closing 25 Nov 2026 passed (record moved to recently_closed); the corrigendum dated 14 Nov 2026 was re-checked 30 Nov 2026 and still NOT found on fpsc.gov.pk (5th re-check; site search for 'corrigendum' returns no results) — written test from 27 Jan 2027 unchanged.",
   "jobs": [
-    {
-      "adv_date": null,
-      "adv_no": null,
-      "age": {
-        "max_effective": 21,
-        "max_printed": 21,
-        "min": 18,
-        "note": "Age 18-21 years as on the closing date."
-      },
-      "apply_url": "https://nts.org.pk/Test&Products/Announced/07_26/UEP_June2026_Online/UEP.php",
-      "body": "NTS",
-      "bps": null,
-      "closing_date": "2026-11-27",
-      "department": "Operations in rural Sindh & Balochistan",
-      "domicile": {
-        "detail": "One of 17 specified districts/talukas in Sindh & Balochistan listed in the ad",
-        "province": "Sindh / Balochistan"
-      },
-      "education": {
-        "level": "intermediate",
-        "text": "Intermediate (Grade B) in Science OR DAE. IMPORTANT: Bachelor's/Master's degree holders are NOT eligible for this programme."
-      },
-      "experience": "None — fresh candidates eligible",
-      "fee_note": "Not stated in the sources read — check the NTS project page.",
-      "fee_pkr": null,
-      "gender": "Male & female — female candidates strongly encouraged",
-      "id": "nts-uep-trainee-2026",
-      "last_updated": "2026-11-03",
-      "organization": "Multinational oil & gas E&P company (United Energy Pakistan, per secondary coverage)",
-      "result_info": null,
-      "source_url": "https://nts.org.pk/Test&Products/Announced/07_26/UEP_June2026_Online/UEP.php",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "title": "Field Production Trainee Programme 2026",
-      "total_posts": null
-    },
     {
       "adv_date": "2026-11-01",
       "adv_no": "INF/KRY/4871/2026",
@@ -596,106 +559,6 @@
       "verify_flags": [
         "INF(P) number not visible in the ad image (published Daily Dawn, 29 Oct 2026).",
         "Computer Operator degree middle token reads like 'BIT' — uncertain."
-      ]
-    },
-    {
-      "adv_date": null,
-      "adv_no": "INF(P) 5180/2026",
-      "age": {
-        "max_effective": 32,
-        "max_printed": 32,
-        "min": 18,
-        "note": "Age 18-32 for all posts."
-      },
-      "apply_url": "https://etea.edu.pk",
-      "body": "ETEA",
-      "bps": "12 / 06",
-      "closing_date": "2026-11-26",
-      "department": "Health Department, Government of Khyber Pakhtunkhwa",
-      "domicile": {
-        "detail": "Khyber Pakhtunkhwa domicile; preference to District Lower Kohistan domicile; if local candidates unavailable, candidates from adjacent/nearest districts considered.",
-        "province": "Khyber Pakhtunkhwa"
-      },
-      "education": {
-        "level": "matric",
-        "text": "At least 2nd Division SSC (Science) from a recognised Board AND a two-year diploma in the relevant paramedical technology from the KP Medical Faculty Peshawar (or FSc Medical Technology in the relevant technology from a recognised Board); valid registration with Pakistan Nursing Council as LHC where applicable (as printed in the ad)."
-      },
-      "experience": null,
-      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "etea-dho-kohistan-2026",
-      "last_updated": "2026-11-12",
-      "organization": "District Health Office, Lower Kohistan",
-      "posts_detail": [
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in Radiology Technology",
-          "posts": 1,
-          "title": "CT Radiology"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in Dental Technology",
-          "posts": 2,
-          "title": "CT Dental"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in Pharmacy Technology",
-          "posts": 4,
-          "title": "CT Pharmacy"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in Pathology Technology",
-          "posts": 1,
-          "title": "CT Pathology"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in Cardiology Technology",
-          "posts": 1,
-          "title": "CT Cardiology"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in MCH Technology",
-          "posts": 9,
-          "title": "PHC Technician MCH"
-        },
-        {
-          "age": "18-32",
-          "bps": "12",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in MP Technology",
-          "posts": 7,
-          "title": "PHC Technician MP"
-        },
-        {
-          "age": "18-32",
-          "bps": "06",
-          "education": "SSC (Science) 2nd Division + 2-year diploma in EPI Technology",
-          "posts": 1,
-          "title": "EPI Technician"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://etea.online/advertisement/887_dho_kohistan_lower_2026.webp",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Paramedical Technicians (CT / PHC / EPI) — District Health Office, Lower Kohistan",
-      "total_posts": 26,
-      "verify_flags": [
-        "Quotas per the ad: 10% female, 2% disabled, 5% minorities.",
-        "The ad's qualification cell merges diploma / midwifery / PNC-LHC wording across all rows — recorded as printed, not split per post."
       ]
     },
     {
@@ -1264,135 +1127,6 @@
       ]
     },
     {
-      "adv_date": "2026-11-13",
-      "adv_no": "PID(I)4146/26",
-      "age": {
-        "max_effective": 30,
-        "max_printed": 30,
-        "min": 18,
-        "note": "Base age limits per post: mostly 18-25 years; Assistant (Ministerial) 18-28; Driver 18-30. Five years' general age relaxation + five years' additional relaxation for Balochistan candidates apply. NJP listings show the post-wise maximum including the 5-year general relaxation (Statistical Assistant Max 30; Assistant (Ministerial) Max 33)."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "01-15",
-      "closing_date": "2026-11-27",
-      "department": "Pakistan Bureau of Statistics (PBS) — FBS and PCO Wings",
-      "domicile": {
-        "detail": "Balochistan domicile / local certificate only",
-        "province": "Balochistan"
-      },
-      "education": {
-        "level": "primary",
-        "text": "See posts_detail — Primary (Chowkidar, Sanitary Worker) to Bachelor's (Statistical Assistant, Data Entry Operator)."
-      },
-      "experience": "Post-specific (see posts_detail); Telephone Operator, Driver and Dark Room Assistant require 2 years' experience.",
-      "fee_note": "No fee shown on the NJP listing.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-pbs-fbs-pco-2026",
-      "last_updated": "2026-11-16",
-      "organization": "Pakistan Bureau of Statistics (PBS), Ministry of Planning, Development & Special Initiatives",
-      "posts_detail": [
-        {
-          "bps": "15",
-          "education": "Bachelor's degree in Statistics, Economics, Mathematics, Sociology, Business Administration, Geography, Commerce or any other Social or Physical Science involving the use of statistical methods",
-          "note": "Quota: Open Merit 26, Persons with Disabilities 3, Women 3, Minorities 2",
-          "posts": 34,
-          "title": "Statistical Assistant (FBS Wing)"
-        },
-        {
-          "bps": "15",
-          "education": "Bachelor's degree in Statistics, Economics, Mathematics or Sociology",
-          "note": "Quota: Open Merit 4, Persons with Disabilities 2, Women 1",
-          "posts": 7,
-          "title": "Statistical Assistant (PCO Wing)"
-        },
-        {
-          "bps": "15",
-          "education": "Graduate; six-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
-          "note": "Quota: Open Merit 2",
-          "posts": 2,
-          "title": "Assistant (Ministerial) (FBS Wing)"
-        },
-        {
-          "bps": "14",
-          "education": "Intermediate; shorthand 80 wpm / typing 40 wpm; computer literate",
-          "note": "Quota: Open Merit 2, Persons with Disabilities 1",
-          "posts": 3,
-          "title": "Stenotypist (FBS Wing)"
-        },
-        {
-          "bps": "14",
-          "education": "Bachelor's degree in Physics, Mathematics, Statistics or Economics; data-entry speed of 10,000 key depressions per hour",
-          "note": "Quota: Open Merit 5, Persons with Disabilities 3, Women 1",
-          "posts": 9,
-          "title": "Data Entry Operator (FBS Wing)"
-        },
-        {
-          "bps": "13",
-          "education": "Intermediate; 3-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
-          "note": "Quota: Open Merit 1",
-          "posts": 1,
-          "title": "Upper Division Clerk (PCO Wing)"
-        },
-        {
-          "bps": "11",
-          "education": "Matric; typing 30 wpm; 3-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
-          "note": "Quota: Open Merit 1",
-          "posts": 1,
-          "title": "Lower Division Clerk (FBS Wing)"
-        },
-        {
-          "bps": "09",
-          "education": "Intermediate with two years' experience",
-          "note": "Quota: Open Merit 1",
-          "posts": 1,
-          "title": "Telephone Operator (FBS Wing)"
-        },
-        {
-          "bps": "04",
-          "education": "Able to read simple Urdu; competent licensed driver with at least 2 years' experience of operational vehicles for field duty, well versed in traffic rules; working knowledge of vehicle mechanism and engines",
-          "note": "Quota: Open Merit 3",
-          "posts": 3,
-          "title": "Driver (FBS Wing)"
-        },
-        {
-          "bps": "03",
-          "education": "Able to read and write Urdu; two years' experience in processing and developing of photographs",
-          "note": "Quota: Open Merit 2",
-          "posts": 2,
-          "title": "Dark Room Assistant (FBS Wing)"
-        },
-        {
-          "bps": "01",
-          "education": "Primary; ex-serviceman preferred",
-          "note": "Quota: Open Merit 2",
-          "posts": 2,
-          "title": "Chowkidar (FBS Wing)"
-        },
-        {
-          "bps": "01",
-          "education": "Primary",
-          "note": "Quota: Open Merit 2; 1 post in FBS Wing, 1 in PCO Wing",
-          "posts": 2,
-          "title": "Sanitary Worker (FBS Wing / PCO Wing)"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://www.njp.gov.pk/jobs/10642",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Walk-in interview at district level through Employment Cells in Balochistan; no entry or written test. Only shortlisted candidates will be called.",
-      "title": "Statistical Assistant, Stenotypist, Data Entry Operator and others — PBS FBS & PCO Wings (Balochistan quota)",
-      "total_posts": 67,
-      "verify_flags": [
-        "NJP listing PTID is PID(I)4146/26; the newspaper advertisement (Nawaiwaqt, 13 Nov 2026) is cited by secondary sources as PID(1)4388/26 — NJP value used as adv_no.",
-        "NJP listings show Job Type: Regular, but the official advertisement states the posts are temporary (walk-in interview basis) — the advertisement's wording is used in test_info; re-check at next watch.",
-        "Advertisement states applications within 15 days of publication (13 Nov 2026); NJP listings show the deadline as 27 Nov 2026 — NJP value used."
-      ]
-    },
-    {
       "adv_date": "2026-11-15",
       "adv_no": null,
       "age": {
@@ -1441,66 +1175,6 @@
       "verify_flags": [
         "PPS-05 grade and contract basis CONFIRMED 23 Nov 2026 on the live NJP list (Assistant, PPS-5, 1 vacancy, 'Available Till Nov 30, 2026').",
         "Project: 'Cyber Security for Digital Pakistan, Phase-I' (National CERT), Ministry of Information Technology & Telecommunications; contract extendable till completion of the project after performance evaluation (per the advertisement)."
-      ]
-    },
-    {
-      "adv_date": "2026-11-15",
-      "adv_no": null,
-      "age": {
-        "max_effective": 62,
-        "max_printed": 62,
-        "min": null,
-        "note": "Maximum 62 years as on the closing date of submission of application (per NJP listings)."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "MP-I / MP-II",
-      "closing_date": "2026-11-29",
-      "department": "Prime Minister's Office (Public) — Secretariat of the Trade Facilitation Board (TFB), Islamabad",
-      "domicile": {
-        "detail": "Not stated in the NJP listings",
-        "province": null
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "See posts_detail — PhD or Master's in International Trade, Economics, Public Policy, Law, Business Administration or another relevant subject (MP-I); PhD or LLM in Law (MP-II)."
-      },
-      "experience": "MP-I: PhD + 7 years or Master's + 9 years in trade policy/customs/trade facilitation; MP-II: PhD + 5 years or LLM + 7 years in legal/regulatory matters incl. 3 years on PPP. See posts_detail.",
-      "fee_note": "No fee shown on the NJP listing.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-pmo-mp-2026",
-      "last_updated": "2026-11-16",
-      "organization": "Prime Minister's Office (Public), Islamabad",
-      "posts_detail": [
-        {
-          "age": "Max 62",
-          "bps": "MP-I",
-          "education": "PhD in International Trade, Economics, Public Policy, Law, Business Administration or another relevant subject with at least 7 years' professional experience; OR Master's degree in a relevant subject with at least 9 years' experience. Professional training in trade facilitation, customs, WTO agreements or supply chain management desirable",
-          "experience": "At least 7 years (PhD) or 9 years (Master's) in trade policy, customs, trade facilitation or related public/private-sector work; more than 5 years in senior management or team leadership desirable",
-          "posts": 1,
-          "title": "Team Leader / Deputy Coordinator / Executive Secretary"
-        },
-        {
-          "age": "Max 62",
-          "bps": "MP-II",
-          "education": "PhD in Law with at least 5 years' professional experience; OR Master's degree in Law (LLM) with at least 7 years' professional experience. Enrolment as an advocate desirable",
-          "experience": "5 years (PhD) or 7 years (LLM) in legal/regulatory matters relating to trade, customs, transport, logistics or allied fields; 3 years managing or advising on public-private partnerships or public-private dialogue desirable",
-          "posts": 1,
-          "title": "Senior Associate / Legal Adviser and Public Private Partnership (PPP) Manager"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10654",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Shortlisting criteria and ToRs under MP Scales Policy 2020 on www.pmo.gov.pk/career (per NJP listing).",
-      "title": "Team Leader & Senior Associate / Legal Adviser — PM Office (MP-I / MP-II, contract)",
-      "total_posts": 2,
-      "verify_flags": [
-        "Closing date 29 Nov 2026 per the live NJP check of 16 Nov 2026; the advertisement states applications within 15 days of publication (15 Nov 2026), which some sources compute as 30 Nov — NJP listing value used; re-check at next watch.",
-        "Contract: initially 3 years, extendable for another 2 years on yearly basis per MP Scales Policy 2020 (per NJP listing)."
       ]
     },
     {
@@ -1855,230 +1529,6 @@
         "Posted 17 Nov 2026 on NJP; the only NJP posting verified as added since 16 Nov 2026.",
         "PTID as shown on the NJP detail page is 'PID(P220/26' (as printed, appears truncated); adv_no left null rather than guessing the full reference.",
         "Age minimum not stated on the NJP listing — min left null."
-      ]
-    },
-    {
-      "adv_date": "2026-11-11",
-      "adv_no": null,
-      "age": {
-        "max_effective": 57,
-        "max_printed": 57,
-        "min": null,
-        "note": "Maximum 57 years as on the closing date per the NJP listing; no minimum age shown."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "20",
-      "closing_date": "2026-11-26",
-      "department": "Pakistan Reinsurance Company Limited",
-      "domicile": {
-        "detail": "Not stated in the NJP listing",
-        "province": null
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "See posts_detail — ACII/FCII, or Master's / 16 years' education in Insurance, Risk Management, Finance or M.Com Insurance, or Fellow/Associate Member of the Casualty Actuarial Society / Institute of Actuaries (England) / Society of Actuaries (USA)."
-      },
-      "experience": "Post-specific (see posts_detail): 15-20 years relevant post-qualification experience with an insurer/reinsurer, including 5 years as a Key Officer.",
-      "fee_note": "No fee shown on the NJP listing.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-prcl-ed-underwriting-2026",
-      "last_updated": "2026-11-19",
-      "organization": "Pakistan Reinsurance Company Limited",
-      "posts_detail": [
-        {
-          "age": "Max 57",
-          "bps": "20",
-          "education": "ACII or FCII; OR Master's degree / 16 years of education in Insurance, Risk Management, Finance, or M.Com Insurance from an HEC-recognised university; OR Fellow or Associate Member of the Casualty Actuarial Society, the Institute of Actuaries in England, or the Society of Actuaries in the United States of America",
-          "experience": "At least 15 years relevant post-qualification experience with an insurer/reinsurer (ACII/FCII and actuarial routes) or at least 20 years (Master's route), out of which 5 years must be as a Key Officer of an insurer/reinsurer",
-          "posts": 1,
-          "title": "Executive Director Underwriting"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10631",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Performance-based contract for 3 years; competitive market-based compensation.",
-      "title": "Executive Director Underwriting (BPS-20, contract)",
-      "total_posts": 1,
-      "verify_flags": [
-        "Posted 11 Nov 2026 on NJP; no PTID/PID shown on the NJP detail page.",
-        "Age minimum and domicile/quota not shown on the NJP listing — left as not stated."
-      ]
-    },
-    {
-      "adv_date": "2026-11-12",
-      "adv_no": null,
-      "age": {
-        "max_effective": 55,
-        "max_printed": 55,
-        "min": null,
-        "note": "Maximum age 55 years per the NJP listing; no minimum age shown."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "Grade-V",
-      "closing_date": "2026-11-27",
-      "department": "Ignite — National Technology Fund",
-      "domicile": {
-        "detail": "Not stated in the NJP listing",
-        "province": null
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "MBA (Finance) / CFA or member of professional bodies (NJP Eligibility lists ACCA, MBA (Finance), ACMA, CFA, CA, CPA, CPA Canada, CMA, CPA UK, CPA US, CPA Australia, ACMAP, ICMA, ACCA UK)."
-      },
-      "experience": "At least 7 years relevant experience, preferably in a financial institution (job description states 7-10 years).",
-      "fee_note": "No fee shown on the NJP listing.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-ignite-manager-corp-finance-2026",
-      "last_updated": "2026-11-19",
-      "organization": "Ignite — National Technology Fund",
-      "posts_detail": [
-        {
-          "age": "Max 55",
-          "bps": "Grade-V",
-          "education": "MBA (Finance) / CFA or member of professional bodies",
-          "experience": "At least 7 years relevant experience, preferably in a financial institution",
-          "posts": 1,
-          "title": "Manager Corporate Finance"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10632",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Contract basis; market-competitive salary, car monetization, medical and other facilities. Reports to CFO.",
-      "title": "Manager Corporate Finance (Grade-V, contract)",
-      "total_posts": 1,
-      "verify_flags": [
-        "Posted 12 Nov 2026 on NJP; no PTID/PID shown on the NJP detail page.",
-        "Age minimum and domicile/quota not shown on the NJP listing — left as not stated."
-      ]
-    },
-    {
-      "adv_date": "2026-11-11",
-      "adv_no": "PID(I) 4187/26",
-      "age": {
-        "max_effective": 55,
-        "max_printed": 55,
-        "min": null,
-        "note": "Maximum age differs by post — see posts_detail (40 to 55 years); minimum not stated on any detail page."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "PPS-10 / PPS-08 / PPS-07 / PPS-03 / PPS-01",
-      "closing_date": "2026-11-28",
-      "department": "Office of the Controller General of Accounts",
-      "domicile": {
-        "detail": "Not stated in the ad (domicile/quota not printed on the NJP detail pages)",
-        "province": "All Pakistan"
-      },
-      "education": {
-        "level": "primary",
-        "text": "See posts_detail — Minimum Middle (Handyman) to 16 years of education (Project Manager, SAP consultants)."
-      },
-      "experience": "Post-specific — see posts_detail (1 to 10 years; SAP life-cycle implementation for Technical Consultants).",
-      "fee_note": "Not stated on the NJP detail pages.",
-      "fee_pkr": null,
-      "gender": null,
-      "id": "njp-cga-sap-2026",
-      "last_updated": "2026-11-23",
-      "organization": "Office of the Controller General of Accounts",
-      "posts_detail": [
-        {
-          "title": "PROJECT MANAGER",
-          "posts": 1,
-          "bps": "PPS-10",
-          "education": "Advanced degree, 16 years of education in Finance or Accounting or Economics or Public Administration or Business Administration or Human Resource or Development Studies; Project Management certification preferred; lump-sum pay PPS-10, travel/medical entitlement equivalent to BPS-20",
-          "experience": "10 years",
-          "age": "Max 55"
-        },
-        {
-          "title": "SAC SAP Analytics Cloud Planning Analyst",
-          "posts": 1,
-          "bps": "PPS-10",
-          "education": "Bachelor's degree in Finance, Accounting, Business Analytics, Computer Science, or a related field; hands-on SAP Analytics Cloud (SAC) and SAP S/4HANA; SAC certification preferred; travel entitlement equivalent to BPS-20",
-          "experience": "3+ years",
-          "age": "Max 50"
-        },
-        {
-          "title": "Team Lead Senior Consultant Financial Accounting FI",
-          "posts": 1,
-          "bps": "PPS-10",
-          "education": "16 years of education from an HEC recognized university; SAP FI certified; travel/medical entitlement equivalent to BPS-20",
-          "experience": "5 years",
-          "age": "Max 50"
-        },
-        {
-          "title": "TECHNICAL CONSULTANT FI",
-          "posts": 1,
-          "bps": "PPS-8",
-          "education": "14 or 16 years education from an HEC recognized university; SAP FI certified; travel/medical entitlement equivalent to BPS-18",
-          "experience": "1 SAP life-cycle implementation",
-          "age": "Max 50"
-        },
-        {
-          "title": "TECHNICAL CONSULTANT HR",
-          "posts": 1,
-          "bps": "PPS-8",
-          "education": "14 or 16 years education from an HEC recognized university; SAP HCM/HR certified; travel/medical entitlement equivalent to BPS-18",
-          "experience": "1 SAP life-cycle implementation",
-          "age": "Max 50"
-        },
-        {
-          "title": "DATABASE ADMINISTRATOR",
-          "posts": 1,
-          "bps": "PPS-7",
-          "education": "14 years of education from an HEC recognized university in Information Technology or related field; setting up Database, proficiency SQL, UNIX, Linux and data analytics; travel entitlement equivalent to BPS-17",
-          "experience": "2 years",
-          "age": "Max 45"
-        },
-        {
-          "title": "Network Support Consultant",
-          "posts": 1,
-          "bps": "PPS-7",
-          "education": "Suitable discipline; CCNA, Diploma of Associate Engineer or equivalent; CCNA / CompTIA Network+ / Juniper JNCIA-Junos / Aruba ACMA / VMware VCTA-NV or equivalent preferred; travel/medical entitlement equivalent to BPS-17",
-          "experience": "Minimum 5 years",
-          "age": "Max 45"
-        },
-        {
-          "title": "Office Assistant / Cashier",
-          "posts": 1,
-          "bps": "PPS-3",
-          "education": "Minimum Graduation, preferably B.Com / BS Commerce / BBA; conversant with MS Office applications",
-          "experience": "3 years in the same position (see verify_flags)",
-          "age": "Max 40"
-        },
-        {
-          "title": "Handyman",
-          "posts": 2,
-          "bps": "PPS-1",
-          "education": "Minimum Middle",
-          "experience": "1 year",
-          "age": "Max 40"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10572",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Contract: initial appointment 1 year, extendable yearly on satisfactory performance or until project completion. Location/test city: Islamabad.",
-      "title": "SAP / IT consultants, Project Manager & support posts (contract, Islamabad)",
-      "total_posts": 10,
-      "verify_flags": [
-        "The 9 posts actually on NJP are SAP/IT consultants, Project Manager, Office Assistant/Cashier and Handyman — the 9-name list in the first browser check (Assistant Project Manager, Accountant, IT Support Officer, Data Entry Operator, IT Support Assistant, Assistant Manager, Financial Analyst, Driver) does NOT match NJP and was not used.",
-        "Office Assistant/Cashier: the NJP page says 'At least five (3) years' experience' — words and figure disagree; the Eligibility section and Quick Overview both say 3 years, so 3 years is used.",
-        "Technical Consultant FI/HR: experience is '1 SAP life-cycle implementation' (Eligibility: 1 Year).",
-        "NJP job ID 10580 returns 404 — not a post in this drive.",
-        "Domicile/quota and fee are not stated on any NJP detail page for this drive.",
-        "Detail pages: njp.gov.pk/jobs/10572-10579 and /jobs/10581."
       ]
     },
     {
@@ -3235,17 +2685,1376 @@
       "verify_flags": [
         "BPS for Junior Computer Operator is 12 and for Junior Technicians is 09, per the advertisement (Annexure-A)."
       ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": "INF(P)5611/26",
+      "age": {
+        "max_effective": 40,
+        "max_printed": 40,
+        "min": 18,
+        "note": "Age 18-40 years for both posts; relaxation of age admissible as per existing Govt. rules."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "06 / 03",
+      "closing_date": "2026-12-18",
+      "department": "Directorate General (Research), Livestock & Dairy Development Department, Khyber Pakhtunkhwa, Peshawar",
+      "domicile": {
+        "detail": "Peshawar / Mansehra domicile; 5% reserved minority quota.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "matric",
+        "text": "See posts_detail — Literate with valid Light Transport Vehicle driving licence + driving/repair experience (Driver); at least Secondary School Certificate from a recognised board (Naib Qasid)."
+      },
+      "experience": "Driving, repairing and maintenance experience (Driver); none stated (Naib Qasid).",
+      "fee_note": "Prescribed test fee (non-refundable) via Easypaisa/JazzCash/UBL Bank/UBL OMNI; amount not stated in the ad. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-livestock-research-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Directorate General (Research), Livestock & Dairy Development Department, Khyber Pakhtunkhwa, Peshawar",
+      "posts_detail": [
+        {
+          "age": "18-40",
+          "bps": "06",
+          "education": "Literate, having valid Light Transport Vehicle driving license with experience in driving, repairing and maintenance of vehicle",
+          "note": "Minority quota — Peshawar 01, Mansehra 01",
+          "posts": 2,
+          "title": "Driver"
+        },
+        {
+          "age": "18-40",
+          "bps": "03",
+          "education": "At least Secondary School Certificate (SSC) from a recognised board",
+          "note": "Minority quota — Peshawar 01. NOT screened by ETEA (see verify_flags).",
+          "posts": 1,
+          "title": "Naib Qasid"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/905_livestock_2026.jpg",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Driver & Naib Qasid (Minority Quota) — Livestock & Dairy Development Department (Research Wing)",
+      "total_posts": 3,
+      "verify_flags": [
+        "Corrigendum INF(P)5690/26 (Daily Express, 27 Nov 2026) removes Naib Qasid (BPS-03) from the ETEA screening process — minority candidates apply DIRECTLY to the Directorate General (Research), L&DD Department, Bacha Khan Chowk, Peshawar by 18.12.2026; ETEA screens ONLY the Driver post. The ad's original last date was 11.12.2026; the corrigendum's ETEA window (28.11-18.12.2026) governs — closing 18 Dec 2026 used.",
+        "No advertisement date printed on the ad image; online form available from 20.11.2026 per the ad."
+      ]
+    },
+    {
+      "adv_date": "2026-11-29",
+      "adv_no": "PID(I)4889/26",
+      "age": {
+        "max_effective": 35,
+        "max_printed": 35,
+        "min": 18,
+        "note": "Maximum age 35 years (Deputy Directors); 18-35 years (Data Center Technician). Age relaxation per Federal Government rules."
+      },
+      "apply_url": "https://portal.nts.org.pk/Alldetail/MTAxNDI3",
+      "body": "NTS",
+      "bps": "PPS-08 / PPS-05",
+      "closing_date": "2026-12-14",
+      "department": "Digital Communication Department, Ministry of Information & Broadcasting",
+      "domicile": {
+        "detail": "Open merit; places of posting Islamabad/Lahore.",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — 2nd Class/Grade C Master's/Bachelor's (16 years) in Computer Science/IT/Software Engineering or equivalent from an HEC-recognised university, OR 2nd Class/Grade C Bachelor's in Computer/Computer System Engineering from a PEC-recognised university (Deputy Directors); Associate or 2nd Class/Grade C Bachelor's (14 years) in Power/Electrical/Electronics/HVAC/Mechanical Engineering or equivalent from a recognised technical board (Data Center Technician)."
+      },
+      "experience": "5 years in the relevant field in BS-17 or above or equivalent (Deputy Directors); preferably 3 years relevant experience (Data Center Technician).",
+      "fee_note": "Rs 560 + Rs 10 service charges per post (NTS portal). Non-refundable test fee via 1Link banks/ATM/internet/mobile banking/Easypaisa/JazzCash/TCS Express Counters.",
+      "fee_pkr": 570,
+      "gender": "Male & female — female candidates encouraged to apply",
+      "id": "nts-nimar-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Digital Communication Department, Ministry of Information & Broadcasting, Government of Pakistan (PSDP Project NIMAR)",
+      "posts_detail": [
+        {
+          "age": "18-35",
+          "bps": "PPS-08",
+          "education": "2nd Class or Grade 'C' Master's/Bachelor's (16 years Education) degree in Computer Science/Information Technology/Software Engineering or equivalent from an HEC-recognised university; OR 2nd Class or Grade 'C' Bachelor's degree in Computer Engineering/Computer System Engineering or equivalent from a PEC-recognised university",
+          "experience": "05 years' experience in Information Technology/System Analysis & Design/ICT Security/Computer Programming/Network Management/System Administration in BS-17 or above or equivalent in Govt./Semi Govt./Public/Private Sector Organization. Preference: Certified Data Center Professional (CDCP) and relevant Network and Security Certifications.",
+          "posts": 2,
+          "title": "Deputy Director (Network and Security)"
+        },
+        {
+          "age": "18-35",
+          "bps": "PPS-08",
+          "education": "2nd Class or Grade 'C' Master's/Bachelor's (16 years Education) degree in Computer Science/Information Technology/Software Engineering or equivalent from an HEC-recognised university; OR 2nd Class or Grade 'C' Bachelor's degree in Computer Engineering/Computer System Engineering or equivalent from a PEC-recognised university",
+          "experience": "05 years' experience in Information Technology System Analysis & Design/Software Development/Computer Programming/Data Sciences/Artificial Intelligence in BS-17 or above or equivalent in Govt./Semi Govt./Public/Private Sector Organization. Preference: Certified in Data Sciences/Artificial Intelligence/Cloud Computing; knowledge of R, SQL and Python; familiarity with Scala, Java or C++; BI tools (e.g. Tableau) and data frameworks (e.g. Hadoop).",
+          "posts": 1,
+          "title": "Deputy Director (Data Science)"
+        },
+        {
+          "age": "18-35",
+          "bps": "PPS-05",
+          "education": "Associate or minimum 2nd Class or Grade 'C' Bachelor's degree (14 years of education) in Power/Electrical/Electronics/HVAC/Mechanical Engineering or equivalent from a recognised technical board",
+          "experience": "Preferably 03 years' relevant experience in power systems, UPS, HVAC operations, and datacenter environment support in Govt./Semi-Govt./Public Organizations or reputed private sector. Preference: hands-on experience in PSDP projects, especially power & HVAC system maintenance.",
+          "posts": 1,
+          "title": "Data Center Technician (Power & HVAC)"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://portal.nts.org.pk/Alldetail/MTAxNDI3",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-20",
+      "test_info": "Tentative test date 20 Dec 2026 (NTS portal). Contract: initial 1 year or till project completion, whichever is earlier.",
+      "title": "Deputy Director (Network & Security / Data Science) & Data Center Technician — Digital Communication Department (NIMAR Project)",
+      "total_posts": 4,
+      "verify_flags": [
+        "Detailed qualification/experience read from the official MoIB advertisement PDF (moib.gov.pk/downloads/NTS-JobAd-NIMAR.pdf); closing date 14 Dec 2026 per the NTS portal (the ad says apply within 15 days of publication, 29 Nov 2026)."
+      ]
+    },
+    {
+      "adv_date": "2026-11-28",
+      "adv_no": "IPL # 12578",
+      "age": {
+        "max_effective": null,
+        "max_printed": null,
+        "min": null,
+        "note": "No age limit stated in the ad or on the NTS portal page."
+      },
+      "apply_url": "https://portal.nts.org.pk/Alldetail/MTAxNDA1",
+      "body": "NTS",
+      "bps": null,
+      "closing_date": "2026-12-18",
+      "department": "Quaid-e-Azam Thermal Power (Pvt) Ltd — 1180MW RLNG Combined Cycle power plant, Bhikki, District Sheikhupura",
+      "domicile": {
+        "detail": "Not stated in the ad",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Fresh Graduates (16 years Education) with Engineering Degree in the relevant discipline from an HEC-recognised university/institution; preference will be given to fresh master's degree holders."
+      },
+      "experience": "None — fresh graduates; Management Trainee Officers (MTOs) for one year on contract basis.",
+      "fee_note": "Rs 1100 + Rs 10 service charges per post (NTS portal).",
+      "fee_pkr": 1110,
+      "gender": "Male & female — females encouraged to apply",
+      "id": "nts-qatpl-mto-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Quaid-e-Azam Thermal Power (Pvt) Ltd (public sector company, Government of Punjab)",
+      "posts_detail": [
+        {
+          "education": "Fresh Graduates (16 years Education) with Engineering Degree in Power / Electrical",
+          "posts": 2,
+          "title": "Management Trainee Officer — Electrical"
+        },
+        {
+          "education": "Fresh Graduates (16 years Education) with Engineering Degree in Mechanical",
+          "posts": 1,
+          "title": "Management Trainee Officer — Mechanical"
+        },
+        {
+          "education": "Fresh Graduates (16 years Education) with Engineering Degree in Electronics",
+          "posts": 1,
+          "title": "Management Trainee Officer — Electronic"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://portal.nts.org.pk/Alldetail/MTAxNDA1",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-27",
+      "test_info": "Tentative test date 27 Dec 2026 (NTS portal). Place of posting: Head Office Lahore or Plant site Bhikki, Sheikhupura.",
+      "title": "Management Trainee Officers (MTOs) — Quaid-e-Azam Thermal Power (Pvt) Ltd",
+      "total_posts": 4,
+      "verify_flags": [
+        "Advertisement image carries a 'rozee.pk' watermark (it is the newspaper clipping as circulated); all values read from the ad text itself and cross-checked against the official NTS portal page."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": 62,
+        "max_printed": 62,
+        "min": null,
+        "note": "Maximum age 62 years (NJP detail page)."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "PPS-11",
+      "closing_date": "2026-12-09",
+      "department": "Private Power & Infrastructure Board (PPIB)",
+      "domicile": {
+        "detail": "Not stated on the NJP detail page.",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Minimum 4-year Bachelor's (B.E./B.Sc./B.S., 16 years) in Electrical, Power, Energy, Renewable Energy, Mechanical or Civil Engineering from an HEC-recognised university; MBA/MPA/Master's in Project/Construction Management is an added advantage."
+      },
+      "experience": "15 years, including at least 7 years in a leadership role in the power/energy sector.",
+      "fee_note": "Not stated on the NJP detail page.",
+      "fee_pkr": null,
+      "gender": null,
+      "id": "njp-ppib-solar-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Private Power & Infrastructure Board (PPIB)",
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10679",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Contract. Place of posting not stated on the NJP detail page.",
+      "title": "Project Director — Solar Works (PPS-11) — Private Power & Infrastructure Board",
+      "total_posts": 1,
+      "verify_flags": [
+        "No PTID/ad number is shown on the NJP detail page; adv_no left null."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": null,
+        "max_printed": null,
+        "min": null,
+        "note": "No age limit stated on the NJP detail pages."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "SPPS-I / SPPS IV",
+      "closing_date": "2026-12-13",
+      "department": "Petroleum Division, Ministry of Energy",
+      "domicile": {
+        "detail": "Not stated on the NJP detail pages.",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — minimum 16 years of education in Engineering, Energy Management, Business Administration or a related field (Energy Strategy and Technical Advisor); LL.B. or LL.M. from an HEC-recognised institution (Legal Advisor)."
+      },
+      "experience": "15 years in the oil and gas sector including at least 5 years in a senior role (Energy Strategy and Technical Advisor); at least 10 years post-qualification legal experience (12 years for LL.B.) including at least 5 years in the energy sector (Legal Advisor).",
+      "fee_note": "Not stated on the NJP detail pages.",
+      "fee_pkr": null,
+      "gender": null,
+      "id": "njp-petroleum-division-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Petroleum Division, Ministry of Energy",
+      "posts_detail": [
+        {
+          "bps": "SPPS-I",
+          "education": "Minimum 16 years of education in Engineering, Energy Management, Business Administration, or a related field from an HEC-recognised university",
+          "experience": "15 years in the oil and gas sector, including at least 5 years in a senior role",
+          "posts": 1,
+          "title": "Energy Strategy and Technical Advisor"
+        },
+        {
+          "bps": "SPPS IV",
+          "education": "LL.B. or LL.M. from an HEC-recognised institution; foreign-qualified LL.B./LL.M. holders from common-law jurisdictions (UK, US, Canada, Australia, New Zealand) preferred; LLM in Energy, Oil & Gas, International Commercial, or Maritime Law preferred",
+          "experience": "At least 10 years of post-qualification legal experience (12 years in the case of LL.B.), including at least 5 years in the energy sector; oil and gas sector experience preferred",
+          "posts": 1,
+          "title": "Legal Advisor (Petroleum Concessions Directorate)"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10680",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Both posts Contract; place of posting Islamabad. Detail pages: njp.gov.pk/jobs/10680 and /jobs/10681.",
+      "title": "Energy Strategy and Technical Advisor & Legal Advisor — Petroleum Division, Ministry of Energy",
+      "total_posts": 2,
+      "verify_flags": [
+        "No PTID/ad number is shown on the NJP detail pages; adv_no left null."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": 62,
+        "max_printed": 62,
+        "min": null,
+        "note": "Maximum age 62 years (NJP detail page)."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "MP-II",
+      "closing_date": "2026-12-12",
+      "department": "Ministry of Railways",
+      "domicile": {
+        "detail": "Not stated on the NJP detail page.",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "PhD in Transport/Engineering/Science/Business, preferably with a Master's in Transportation, Engineering, Supply Chain, Logistics, Operations, or Public Administration; OR a Master's degree (16 years of education) in a relevant discipline."
+      },
+      "experience": "5 years' relevant experience in the government sector with a PhD, or 7 years with a Master's.",
+      "fee_note": "Not stated on the NJP detail page.",
+      "fee_pkr": null,
+      "gender": null,
+      "id": "njp-railways-dg-coord-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Ministry of Railways",
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10682",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Contract. Place of posting Islamabad (frequent travel across the country required).",
+      "title": "Director General Co-ordination (MP-II) — Ministry of Railways",
+      "total_posts": 1,
+      "verify_flags": [
+        "No PTID/ad number is shown on the NJP detail page; adv_no left null."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": 35,
+        "max_printed": 35,
+        "min": null,
+        "note": "Maximum age 35 years (NJP detail pages)."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "11",
+      "closing_date": "2026-12-14",
+      "department": "Frequency Allocation Board",
+      "domicile": {
+        "detail": "Not stated on the NJP detail pages.",
+        "province": null
+      },
+      "education": {
+        "level": "matric",
+        "text": "See posts_detail — DAE (1st Division) in Electrical/Mechanical Technology (Elevator Technician) or Mechanical/HVAC/Refrigeration (VRF Technician) from a Board of Technical Education-recognised institute."
+      },
+      "experience": "5 years in the installation, operation and maintenance of passenger and cargo lifts (Elevator Technician) / VRF systems (VRF Technician).",
+      "fee_note": "Not stated on the NJP detail pages.",
+      "fee_pkr": null,
+      "gender": null,
+      "id": "njp-fab-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Frequency Allocation Board",
+      "posts_detail": [
+        {
+          "age": "35",
+          "bps": "11",
+          "education": "DAE (Electrical/Mechanical Technology), 1st Division, from a Board of Technical Education-recognised institute",
+          "experience": "5 years in the installation, operation and maintenance of passenger and cargo lifts",
+          "posts": 1,
+          "title": "Elevator Technician"
+        },
+        {
+          "age": "35",
+          "bps": "11",
+          "education": "DAE (Mechanical/HVAC/Refrigeration), 1st Division, from a Board of Technical Education-recognised institute",
+          "experience": "5 years in the installation, operation and maintenance of VRF systems",
+          "posts": 1,
+          "title": "VRF Technician"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10728",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Both posts Contract; place of posting Islamabad (FAB Head Office). Detail pages: njp.gov.pk/jobs/10728 and /jobs/10729.",
+      "title": "Elevator Technician & VRF Technician — Frequency Allocation Board",
+      "total_posts": 2,
+      "verify_flags": [
+        "No PTID/ad number is shown on the NJP detail pages; adv_no left null."
+      ]
+    },
+    {
+      "adv_date": "2026-11-29",
+      "adv_no": null,
+      "age": {
+        "max_effective": 33,
+        "max_printed": 33,
+        "min": 18,
+        "note": "Age 18-30 years for all posts except Assistant (18-33 years). Federal Age Relaxation Rules applied."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "15 / 14 / 13 / 12 / 11 / 09 / 07 / 06 / 05 / 02",
+      "closing_date": "2026-12-13",
+      "department": "Pakistan Institute of Medical Sciences (PIMS), Islamabad",
+      "domicile": {
+        "detail": "Quota/domicile varies per post — see posts_detail (ICT, Punjab, Sindh Rural/Urban, AJK, KPK, Balochistan, Gilgit-Baltistan, Ex-FATA).",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "See posts_detail — Primary pass (BPS-02) to Graduation (BPS-15)."
+      },
+      "experience": "Post-specific — see posts_detail (none stated for most posts; 1-3 years for technician/mechanic posts).",
+      "fee_note": "Not stated on the NJP detail pages.",
+      "fee_pkr": null,
+      "gender": "Male & female — see posts_detail (Midwife, Junior Technician Gynae/LHV and Aya female only; Ward Boy male only).",
+      "id": "njp-pims-2026",
+      "last_updated": "2026-11-30",
+      "organization": "Pakistan Institute of Medical Sciences (PIMS), Islamabad",
+      "posts_detail": [
+        {
+          "age": "18-33",
+          "bps": "15",
+          "education": "Graduation; a 6-week IT training course from NITB is mandatory after selection and before completion of probation",
+          "note": "Domicile: AJK, ICT, KPK, Sindh (Rural)",
+          "posts": 8,
+          "title": "Assistant"
+        },
+        {
+          "age": "18-30",
+          "bps": "15",
+          "education": "Graduation with Mathematics/Economics/Statistics as a subject",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Statistical Assistant"
+        },
+        {
+          "age": "18-30",
+          "bps": "14",
+          "education": "Graduate with a Diploma in Library Science; some in-job training/experience in a Medical Library preferred",
+          "note": "Domicile: ICT, Sindh (Rural)",
+          "posts": 2,
+          "title": "Assistant Librarian"
+        },
+        {
+          "age": "18-30",
+          "bps": "14",
+          "education": "Intermediate; shorthand/typing speed of 80/40 w.p.m.; computer literate",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 7,
+          "title": "Stenotypist"
+        },
+        {
+          "age": "18-30",
+          "bps": "13",
+          "education": "Intermediate; 3-week IT training from NITB mandatory after selection and before completion of probation",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 7,
+          "title": "Upper Division Clerk"
+        },
+        {
+          "age": "18-30",
+          "bps": "12",
+          "education": "F.Sc. plus a diploma in CSSD Technology from a Medical Faculty-affiliated/recognised institution",
+          "experience": "1 year",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Technician (CSSD)"
+        },
+        {
+          "age": "18-30",
+          "bps": "12",
+          "education": "F.Sc. plus a diploma in Surgical Technology from a Medical Faculty-affiliated/recognised institution",
+          "experience": "1 year",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Technician (Surgical)"
+        },
+        {
+          "age": "18-30",
+          "bps": "12",
+          "education": "F.Sc. plus a diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "experience": "1 year",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Technician (General)"
+        },
+        {
+          "age": "18-30",
+          "bps": "12",
+          "education": "F.Sc. Pre-Medical/Pre-Engineering/Medical Technology (Cardiac) plus a Diploma in Cardiac Technology",
+          "experience": "1 year",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Technician (Electrophysiology)"
+        },
+        {
+          "age": "18-30",
+          "bps": "12",
+          "education": "F.Sc. plus a 1-year certificate in sanitation from a Punjab Medical Faculty-affiliated institute",
+          "experience": "2 years",
+          "note": "Domicile: ICT, Sindh (Rural)",
+          "posts": 2,
+          "title": "Sanitary Inspector"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "Matric; typing speed 30 w.p.m.; 3-week IT training from NITB mandatory after selection and before completion of probation",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 12,
+          "title": "Lower Division Clerk"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "2nd Class/C Grade Bachelor's degree in Social Sciences from an HEC-recognised university",
+          "note": "Domicile: Sindh (Rural)",
+          "posts": 1,
+          "title": "Assistant Social Welfare Officer"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "2nd Class/C Grade Bachelor's degree in Social Sciences from an HEC-recognised university",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 4,
+          "title": "Reception Officer"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "2nd Class/C Grade Bachelor's degree in Social Sciences from an HEC-recognised university",
+          "note": "Domicile: Punjab",
+          "posts": 1,
+          "title": "Receptionist"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "Matric plus 3-year DAE in the relevant field — Electrical (2 posts), Mechanical (1), HVAC (1), Civil (2, as listed on the page)",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban). See verify_flags on the vacancy-count discrepancy.",
+          "posts": 4,
+          "title": "Sub-Engineer (Electrical/Mechanical/HVAC/Civil)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 4,
+          "title": "Junior Technician (Radiology)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT, Punjab, Sindh (Urban)",
+          "posts": 8,
+          "title": "Junior Technician (OT)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT, Punjab, Sindh (Rural)",
+          "posts": 4,
+          "title": "Junior Technician (Electrophysiology)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT, Punjab",
+          "posts": 3,
+          "title": "Junior Technician (Anaesthesia)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT, Punjab, Sindh (Rural)",
+          "posts": 4,
+          "title": "Junior Technician (CSSD)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Female only. Domicile: ICT",
+          "posts": 1,
+          "title": "Junior Technician (Gynae/LHV)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Junior Technician (Pharmacy)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Junior Technician (EEG)"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Matric (Science) plus a 1-year certificate/diploma in the relevant field from a Medical Faculty-affiliated/recognised institution",
+          "note": "Female only. Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 31,
+          "title": "Midwife"
+        },
+        {
+          "age": "18-30",
+          "bps": "09",
+          "education": "Intermediate",
+          "experience": "2 years",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 5,
+          "title": "Telephone Operator"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years' experience in the operation and maintenance of a heavy diesel generator (1000 KV, as stated on the page)",
+          "note": "Domicile: ICT, Sindh (Rural)",
+          "posts": 2,
+          "title": "EMDG Operator"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric, with a certificate from a recognised Polytechnic Vocational Centre",
+          "experience": "3 years",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Gas Mechanic"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "2 years in HVAC and ducting",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "HVAC Mechanic"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in Nurse call, clock, fire alarm and UPS systems",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Instrument Technician"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric; a certificate in Lift Machine from a Polytechnic Vocational Centre is preferred",
+          "experience": "2 years as a lift mechanic",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Lift Mechanic"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in rewinding heavy electric motors",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Motor Winder"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in electrical power control cables, HT & LT circuit breaker, transformer and switch gears",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Power Electrician"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in electrical power control cables, HT & LT circuit breaker, transformer and switch gears",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Power Technician"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in a hospital or large industrial organization",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 4,
+          "title": "Store Keeper (General)"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "2 years in a hospital or established institute",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Telephone Mechanic"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "3 years in electronic exchange (SIEMENS) EM-60, connection of faults and communication systems",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Telephone Technician"
+        },
+        {
+          "age": "18-30",
+          "bps": "07",
+          "education": "Matric",
+          "experience": "2 years, with proficiency in the trade",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Upholster"
+        },
+        {
+          "age": "18-30",
+          "bps": "05",
+          "education": "Matric",
+          "experience": "3 years in the relevant field",
+          "note": "Domicile: ICT, Sindh (Rural)",
+          "posts": 2,
+          "title": "Gas Cylinder Operator"
+        },
+        {
+          "age": "18-30",
+          "bps": "05",
+          "education": "Matric",
+          "experience": "Experience in the relevant field (no duration stated)",
+          "note": "Domicile: ICT",
+          "posts": 1,
+          "title": "Pump Room Operator"
+        },
+        {
+          "age": "18-30",
+          "bps": "05",
+          "education": "Matric",
+          "experience": "Experience in the relevant field (no duration stated)",
+          "note": "Domicile: ICT, Sindh (Rural)",
+          "posts": 2,
+          "title": "Medical Record Keeper"
+        },
+        {
+          "age": "18-30",
+          "bps": "02",
+          "education": "Primary Pass",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 12,
+          "title": "Attendant"
+        },
+        {
+          "age": "18-30",
+          "bps": "02",
+          "education": "Primary Pass",
+          "note": "Female only. Domicile: ICT, KPK, Punjab",
+          "posts": 7,
+          "title": "Aya"
+        },
+        {
+          "age": "18-30",
+          "bps": "02",
+          "education": "Primary Pass",
+          "note": "Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 6,
+          "title": "Lab Attendant"
+        },
+        {
+          "age": "18-30",
+          "bps": "02",
+          "education": "Primary Pass",
+          "note": "Male only. Domicile: all Pakistan (AJK, Balochistan, Gilgit-Baltistan, ICT, KPK, Ex-FATA, Punjab, Sindh Rural/Urban)",
+          "posts": 16,
+          "title": "Ward Boy"
+        },
+        {
+          "age": "18-30",
+          "bps": "06",
+          "education": "Matric or equivalent",
+          "experience": "3 years' experience in a ward of a Government / Semi-Government hospital of repute",
+          "note": "Domicile: ICT, Punjab, Sindh (Rural)",
+          "posts": 6,
+          "title": "Ward Master"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10683",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "All posts Regular; place of posting Islamabad. Apply via NJP — 'Login to Apply' on each post's detail page (sign-in required). Detail pages: njp.gov.pk/jobs/10683 to /jobs/10727.",
+      "title": "Assistant, clerks, technicians, Junior Technicians, Midwife, mechanics & support staff (45 posts, 183 vacancies) — Pakistan Institute of Medical Sciences (PIMS), Islamabad",
+      "total_posts": 183,
+      "verify_flags": [
+        "Sub-Engineer (njp.gov.pk/jobs/10697): the page lists 4 vacancies in total but sub-specialty counts (Electrical 2, Mechanical 1, HVAC 1, Civil 2) sum to 6 — the page headline total of 4 is used; verify against the advertisement.",
+        "No PTID/ad number is shown on any of the 45 NJP detail pages; adv_no left null."
+      ]
     }
   ],
   "meta": {
     "app": "Naukri Check",
-    "data_version": 11,
-    "generated": "2026-11-26",
+    "data_version": 12,
+    "generated": "2026-11-30",
     "hosting": "This file is bundled in the app as an asset AND hosted at a remote URL (GitHub Pages) so new ads can be added without an app rebuild. The app uses whichever copy has the higher data_version.",
-    "note": "Seed data researched 2026-11-03 from official portals and independent full readings of the official advertisements. Every record carries its source_url. Fields the advertisement did not state are null and the app must display 'Not stated in the ad' — never guess. Records flagged in verify_flags must be re-checked against the official PDF by the editor before the next data_version. v2 (2026-11-07) adds the 48 FPSC Consolidated Advertisement No. 04/2026 records, read from the official FPSC PDF only (https://www.fpsc.gov.pk/uploads/content/1793976822925_consolidated-advertisement-04-2026.pdf). Correction 2026-11-07: the three vacancy counts left null in v2 (F.4-189, F.4-193, F.4-212) were resolved by visual reading of the official PDF page images (pages 10, 11, 18): 1, 1 and 2 - FPSC Ad 04/2026 total is now 278 posts. No other record changed; data_version stays 2 (v2 not yet consumed by any build). v3 (2026-11-08): scholarships[] populated for the first time — 13 records (3 open, 10 closed/annual cycles), every record verified by Muse against its official source page only (HEC, SEF, SEEF, BEEF, USEFP, Campus France, EACEA, Chevening, Türkiye Burslari, Australia Awards); no deadlines or amounts invented — where the official page states no closing date the field is null and cycle_note explains the annual rhythm. Jobs data unchanged from v2. v4 (2026-11-09): CSS 2027 written-exam notice confirmed from the official FPSC PDF (fee Rs 2,200, test from 27 Jan 2027, age 21-30 on 31 Dec 2026) — record now open; 9 new job records verified from official sources only: 3 ETEA (PHC Abbottabad Judicial Assistant, LG&RDD KP 11 posts, EPA KP 6 posts) and 6 NJP drives (NHMP 94, Navy civilian 69, Bait-ul-Mal 125, Ministry of Planning 77, Marine Fisheries 4, NASTP 14) — 383 NJP posts; scholarships: HEC US-Pakistan Knowledge Corridor PhD 2027 added (Fall intake closes 30 Mar 2027), SEF SSESP 2026-27 moved to closed (cycle ended 28 Feb 2026). PPSC Advertisement No. 12/2026 (PMS/CCE) NOT added — ppsc.gop.pk was unreachable from the browser and curl on 2026-11-09; retry at the next watch. National Grid Pakistan drive NOT added — not found on NJP. v5 (2026-11-11, DRAFT — publish only after midnight 11 Nov 2026 / Thu 12 Nov morning, once CCE + Railways Balochistan quota have actually closed): SPSC CCE-2026 (closing 11 Nov 2026, screening test Sat 28 Nov 2026) and Pakistan Railways Balochistan quota (closing 11 Nov 2026, 829 posts) moved from jobs[] to recently_closed[] with status closed — full records preserved, including CCE test_date/test_info so the Tracker still shows the 28 Nov screening. Open jobs 67 -> 65. PPSC Advertisement No. 12/2026 (PMS/CCE, 48 BS-17 posts, closing 30 Nov 2026) STILL NOT added — ppsc.gop.pk still only shows the stale 1 Mar 2026 crawl (checked 11 Nov 2026); 8 aggregators now agree on the ad text but seed policy needs the official PDF; retry at the Thu 12 Nov watch. NOT moved yet (still open until midnight of their closing dates): NJP NHMP (94 posts) and Navy civilian (69 posts), both closing 12 Nov 2026 — move them in v6 at the Thu watch. v6 (2026-11-12): SPSC Consolidated Ad 07/2026 added (36 posts / 68 vacancies, closing 14 Dec 2026) — read from the official PDF, every count/age visually verified. 9 new ETEA records (Khyber SCJ 14 posts, KP-RIISP Database Developer 2, Dir Lower DSJ 22, DHO Kohistan Lower 26, Karak SCJ 8, KGMC/MTI 48, Conservator Malakand 1, Chitral DSJ 8, Bannu SCJ 5) and 4 new NTS records (FESCO JE/SDO 5, GEPCO Balochistan quota 5, Hub & Spoke SZMC 15, DSJ Hyderabad 4) — all from the official ETEA/NTS advertisements. KPEF Merit-cum-Inaffordability Scholarship 2026–27 added (closing 31 Dec 2026, verified on the official KPEF page). Corrections: NTS Dadu courts closing 15 Nov -> 16 Nov 2026 (official NTS project page); ZamungKor corrigendum INF(P) 5421/26 confirms PST Teacher age 21-35 and closing 20 Nov 2026 (no change). FPSC: Ad 04/2026 still the latest (checked live 12 Nov 2026); no corrigendum/test schedule for it; an unconfirmed 'CORRIGENDUM to Public Notice: CSS-CE-2027' seen once in the FPSC homepage notices popup — re-check next watch. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable from curl, text fetch (stale 1 Mar 2026 crawl only) AND live browser (ERR_CONNECTION_RESET, 5 attempts 10:37-10:42 PKT 12 Nov 2026); retry next watch. Honhaar Scholarship Phase IV NOT added — portal unreachable (ERR_CONNECTION_RESET, 3 tries 12 Nov 2026) and aggregator dates conflict (9 Nov vs 19 Nov); re-check next watch. NJP NHMP (94 posts) and Navy civilian (69 posts) close TODAY 12 Nov 2026 — NOT moved yet: closing date has not passed (applications open until midnight); move at the Mon 16 Nov watch. Open jobs 65 -> 79. Scholarships 14 -> 15 (4 open). v7 (2026-11-13): NJP NHMP (94 posts, Balochistan quota) and Pakistan Navy civilian (69 posts, Balochistan quota), both closing 12 Nov 2026, moved from jobs[] to recently_closed[] with status closed — full records preserved. Open jobs 79 -> 77. v8 (2026-11-16): SPSC CCE-2026 REOPENED — Corrigendum Ad 08/2026 (13 Nov) extends closing to 23 Nov 2026 and revises the age reckoning date to 23 Oct 2026 (record moved back from recently_closed to open). 5 records closed 15 Nov moved to recently_closed (ETEA PHC Abbottabad, NJP Marine Fisheries, ETEA KGMC/MTI, ETEA Conservator Malakand, NTS Hub & Spoke SZMC — its 29 Nov test date removed, unconfirmed on NTS pages). NJP Planning (77 posts) closing extended to 18 Nov 2026. FPSC Ad 04/2026 syllabus issued 11 Nov 2026 (URL on all 48 records); no Ad 05/2026. CSS 2027: corrigendum dated 14 Nov 2026 exists on FPSC Latest News, contents unread — re-check next watch. New: ETEA DC Dir Upper Patwari (2, closes 30 Nov), ETEA Khyber College of Dentistry (22 post types, closes 10 Dec; Clinical Technologist Pathology removed by 10 Nov corrigendum), NTS Sahiwal Institute of Cardiology (33, closes 4 Dec), NTS PAC Kamra Batch-E-2026 (94, closes 30 Nov), NJP Planning FBS/PCO (67, closes 27 Nov), NJP NTISB Assistant (1, closes 30 Nov), NJP PM Office (2, closes 29 Nov). Scholarship: HEC Balochistan & erstwhile FATA Phase-III Batch-V added (closes 14 Dec 2026, verified on official HEC page). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (7 attempts, ERR_CONNECTION_RESET); Honhaar Phase IV — official portal unreachable, reported 19 Nov deadline unverified. NOT moved yet (close today 16 Nov, open until midnight): NTS Dadu courts, NJP Bait-ul-Mal. Open jobs 77 -> 80; scholarships 15 -> 16 (5 open). v9 (2026-11-19): moved to recently_closed: nts-dadu-courts-2026, njp-baitulmal-2026, njp-planning-2026 (closing dates passed; NTS Dadu confirmed on the official NTS list, Bait-ul-Mal and Planning listings expired/removed from the NJP live list with no extension shown). New ETEA records, all read from the official ETEA ad images: DG Fisheries KP (36 posts, minority quota, closes 10 Dec), Senior Civil Judge Peshawar — Process Server (6, closes 15 Dec), District & Sessions Judge Torghar (5, closes 15 Dec). New NTS: Health & Population Department Punjab (527 posts, lump sum, no BPS, closes 30 Nov; portal shows max age 40, ad shows 35 — ad used). New NJP/FPSC: FPSC Secretariat ministerial posts, Balochistan quota (3, closes 20 Nov 2026 — NJP deadline; PID(I)4217/26 unverified, left out); Pakistan Tobacco Board LDC (1, closes 1 Dec). New NJP drives verified from NJP detail pages: NationalGrid (41 posts, closes 23 Nov), Pakistan Sports Board (11, closes 23 Nov), PCSIR (9, closes 20 Nov), Engineering Development Board Analyst (lump-sum, closes 23 Nov), Institute of Strategic Studies Director Administration (closes 23 Nov), Wafaqi Mohtasib Chowkidar (closes 23 Nov; age discrepancy flagged), Pakistan Reinsurance Company Executive Director Underwriting (closes 26 Nov), Ignite Manager Corporate Finance (closes 27 Nov), Assistant Director BPS-17, Government of Pakistan (2, closes 20 Nov; department not named on NJP — NOT attributed to PBS). NOT added: Junior Auditors BPS-11 (39 posts, CGA, closes 19 Nov 2026) — the NJP detail page states no education/qualification at all, so no usable eligibility record; noted for the record only. HEC note: GRE Training under the US-Pakistan Knowledge Corridor opened 17 Nov 2026, closes 13 Dec 2026 (the PhD scholarship itself still closes 30 Mar 2027). FPSC: Ad 04/2026 still the latest, no Ad 05/2026 (checked 19 Nov); CSS-CE-2027 corrigendum dated 14 Nov 2026 NOT found on fpsc.gov.pk after a thorough check — closing 25 Nov 2026 and test 27 Jan 2027 unchanged. SPSC Ad 07/2026 unchanged (closes 14 Dec). NTS: FESCO/GEPCO test 12 Dec 2026 already in the seed; STS EPI Vaccinators still open to 30 Nov 2026. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk timed out on 4 browser attempts, official PDF still unread; Honhaar Phase IV — official portal timed out on 4 attempts, reported 19 Nov deadline unverified from the portal. All NJP live-list drives seen on 19 Nov were verified from their detail pages and added above; the 'PBS Assistant Director BPS-17, closes 22 Nov' hint was WRONG — no PBS posting exists on NJP, only an unnamed 'Government of Pakistan' Assistant Director (2 posts, closes 20 Nov), added as such. Open jobs 80 -> 92; scholarships 16 (5 open). v10 (2026-11-23): 10 records closed 20 Nov 2026 moved to recently_closed (STS SMICS; ETEA ZamungKor, PHC, LG&RD, EPA, Chitral DSJ; NJP NASTP, PCSIR, Assistant Director BPS-17; FPSC Secretariat Balochistan). NJP Wafaqi Mohtasib Chowkidar closing corrected 23 Nov -> 24 Nov 2026 (live NJP list). NTS FESCO/GEPCO 12 Dec 2026 test date REMOVED — not confirmed on NTS project pages. NJP NTISB Assistant PPS-05 grade confirmed on live NJP list. FPSC: no Ad 05/2026 (checked 23 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found after re-check; no test schedule for Ad 04/2026. SPSC Ad 07/2026 unchanged (closes 14 Dec); Ad 08/26 (CCE) closes 23 Nov 2026. Scholarships: PEEF Master FATA 2026-27 added (closes 30 Dec 2026, official ad INF(P) 5548/26); HEC Chinese Government Scholarship 2027-28 added (61 seats, closes 5 Jan 2027, verified on hec.gov.pk). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 3 browser attempts + curl timeout); Honhaar Phase IV — portal DNS-unreachable, 19 Nov deadline only via aggregators; ETEA Forest Research Assistant — not on etea.online table (aggregator hint only; etea.edu.pk/pdf/forest2026.pdf is an unrelated old notice); PEEF Inter/Graduation KP — closed 15 Nov, official ad not read. Records closing TODAY 23 Nov 2026 (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid, Sports Board, EDB Analyst, ISSI Director Administration) stay open until midnight — move at the Thu 26 Nov watch. New records added from the official NJP detail pages and the official NTS project page/advertisement: Karachi Port Trust (33 posts, 50 vacancies, closes 25 Nov); Controller General of Accounts SAP/IT posts (9 posts, 10 vacancies, closes 28 Nov); Pakistan Reinsurance Company Chief Medical Officer (Consultant, closes 6 Dec); Managing Director Daanish Schools Authority, SPPS-I (closes 6 Dec); NTS District & Sessions Judge Tando Muhammad Khan (Junior Clerk + Bailiff, closes 7 Dec per the NTS page — the ad itself says 10 Dec, flagged). Open jobs 92 -> 87; recently_closed 16 -> 26; scholarships 16 -> 18 (7 open). v11 (2026-11-26): 61 records closed 23-25 Nov 2026 moved to recently_closed (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid/Sports Board/EDB/ISSI, Wafaqi Mohtasib Chowkidar, CSS-2027, STS Ghotki courts, ETEA Karak SCJ, NTS Hyderabad courts, KPT PID K.1448/26). FPSC Ad 04/2026 written tests revised to commence 22 Dec 2026 (Public Notice F.1/4/2026-T&S-Coord., 18 Nov 2026); CSS-CE-2027 corrigendum (14 Nov) still not found on fpsc.gov.pk after 4th re-check (26 Nov). SPSC CCE-2026 screening test Sat 28 Nov 2026 confirmed with timetable (200 MCQs, 33% qualifying, centres + roll ranges added). FESCO closing corrected 23 -> 25 Nov 2026 (NTS detail page now shows 25 Nov). 6 new ETEA records read from official ad images: PIC-MTI (18 posts, 10 Dec), TESCO (12 posts, 10 Dec), DC Shangla Patwari (5, 15 Dec), Forest Dept R&D Research Assistant (2, 15 Dec), UET Mardan Lecturer (1, 10 Dec), DC Mardan Stenographer+Patwari (21, 10 Dec). NEW NJP drives added from official NJP detail pages: KPT PID K.1652/26 (11 posts, 35 vacancies, 7 Dec — a NEW drive, not the PID K.1448/26 drive that closed 25 Nov), Workers Welfare Fund (3 posts, 4 vacancies, 8 Dec), Finance Division Director General CDNS (SPPS-I, 6 Dec) and Director Operations + Assistant Director Strategy & Operations (5 Dec, separate record — different closing date), PSEB Manager Strategy & Partnerships (lump-sum, 10 Dec). NEW NTS projects added from official NTS detail pages + ad attachments: HSIU Punjab (12 posts, 150 vacancies, 9 Dec), Nawaz Sharif Cardiology Center Rawalpindi (4 posts, 7 vacancies, 12 Dec). NOT added: BFCON and JPMC on the NTS list are ADMISSIONS (nursing/DPT entrance), not job recruitments. FBS/PCO drive already in the seed in full; re-checked 26 Nov — no PTID/ad number is shown on its NJP detail pages. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_TIMED_OUT, repeated attempts 26 Nov); STS — sts.org.pk unreachable, EPI Vaccinators (30 Nov) unverified, no new STS ad confirmable. Scholarships unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 26 Nov 2026 (DHO Kohistan Lower, PRCL ED Underwriting) stay open until midnight — move at the next watch. Open jobs 26 -> 39; recently_closed 26 -> 87; scholarships 18.",
+    "note": "Seed data researched 2026-11-03 from official portals and independent full readings of the official advertisements. Every record carries its source_url. Fields the advertisement did not state are null and the app must display 'Not stated in the ad' — never guess. Records flagged in verify_flags must be re-checked against the official PDF by the editor before the next data_version. v2 (2026-11-07) adds the 48 FPSC Consolidated Advertisement No. 04/2026 records, read from the official FPSC PDF only (https://www.fpsc.gov.pk/uploads/content/1793976822925_consolidated-advertisement-04-2026.pdf). Correction 2026-11-07: the three vacancy counts left null in v2 (F.4-189, F.4-193, F.4-212) were resolved by visual reading of the official PDF page images (pages 10, 11, 18): 1, 1 and 2 - FPSC Ad 04/2026 total is now 278 posts. No other record changed; data_version stays 2 (v2 not yet consumed by any build). v3 (2026-11-08): scholarships[] populated for the first time — 13 records (3 open, 10 closed/annual cycles), every record verified by Muse against its official source page only (HEC, SEF, SEEF, BEEF, USEFP, Campus France, EACEA, Chevening, Türkiye Burslari, Australia Awards); no deadlines or amounts invented — where the official page states no closing date the field is null and cycle_note explains the annual rhythm. Jobs data unchanged from v2. v4 (2026-11-09): CSS 2027 written-exam notice confirmed from the official FPSC PDF (fee Rs 2,200, test from 27 Jan 2027, age 21-30 on 31 Dec 2026) — record now open; 9 new job records verified from official sources only: 3 ETEA (PHC Abbottabad Judicial Assistant, LG&RDD KP 11 posts, EPA KP 6 posts) and 6 NJP drives (NHMP 94, Navy civilian 69, Bait-ul-Mal 125, Ministry of Planning 77, Marine Fisheries 4, NASTP 14) — 383 NJP posts; scholarships: HEC US-Pakistan Knowledge Corridor PhD 2027 added (Fall intake closes 30 Mar 2027), SEF SSESP 2026-27 moved to closed (cycle ended 28 Feb 2026). PPSC Advertisement No. 12/2026 (PMS/CCE) NOT added — ppsc.gop.pk was unreachable from the browser and curl on 2026-11-09; retry at the next watch. National Grid Pakistan drive NOT added — not found on NJP. v5 (2026-11-11, DRAFT — publish only after midnight 11 Nov 2026 / Thu 12 Nov morning, once CCE + Railways Balochistan quota have actually closed): SPSC CCE-2026 (closing 11 Nov 2026, screening test Sat 28 Nov 2026) and Pakistan Railways Balochistan quota (closing 11 Nov 2026, 829 posts) moved from jobs[] to recently_closed[] with status closed — full records preserved, including CCE test_date/test_info so the Tracker still shows the 28 Nov screening. Open jobs 67 -> 65. PPSC Advertisement No. 12/2026 (PMS/CCE, 48 BS-17 posts, closing 30 Nov 2026) STILL NOT added — ppsc.gop.pk still only shows the stale 1 Mar 2026 crawl (checked 11 Nov 2026); 8 aggregators now agree on the ad text but seed policy needs the official PDF; retry at the Thu 12 Nov watch. NOT moved yet (still open until midnight of their closing dates): NJP NHMP (94 posts) and Navy civilian (69 posts), both closing 12 Nov 2026 — move them in v6 at the Thu watch. v6 (2026-11-12): SPSC Consolidated Ad 07/2026 added (36 posts / 68 vacancies, closing 14 Dec 2026) — read from the official PDF, every count/age visually verified. 9 new ETEA records (Khyber SCJ 14 posts, KP-RIISP Database Developer 2, Dir Lower DSJ 22, DHO Kohistan Lower 26, Karak SCJ 8, KGMC/MTI 48, Conservator Malakand 1, Chitral DSJ 8, Bannu SCJ 5) and 4 new NTS records (FESCO JE/SDO 5, GEPCO Balochistan quota 5, Hub & Spoke SZMC 15, DSJ Hyderabad 4) — all from the official ETEA/NTS advertisements. KPEF Merit-cum-Inaffordability Scholarship 2026–27 added (closing 31 Dec 2026, verified on the official KPEF page). Corrections: NTS Dadu courts closing 15 Nov -> 16 Nov 2026 (official NTS project page); ZamungKor corrigendum INF(P) 5421/26 confirms PST Teacher age 21-35 and closing 20 Nov 2026 (no change). FPSC: Ad 04/2026 still the latest (checked live 12 Nov 2026); no corrigendum/test schedule for it; an unconfirmed 'CORRIGENDUM to Public Notice: CSS-CE-2027' seen once in the FPSC homepage notices popup — re-check next watch. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable from curl, text fetch (stale 1 Mar 2026 crawl only) AND live browser (ERR_CONNECTION_RESET, 5 attempts 10:37-10:42 PKT 12 Nov 2026); retry next watch. Honhaar Scholarship Phase IV NOT added — portal unreachable (ERR_CONNECTION_RESET, 3 tries 12 Nov 2026) and aggregator dates conflict (9 Nov vs 19 Nov); re-check next watch. NJP NHMP (94 posts) and Navy civilian (69 posts) close TODAY 12 Nov 2026 — NOT moved yet: closing date has not passed (applications open until midnight); move at the Mon 16 Nov watch. Open jobs 65 -> 79. Scholarships 14 -> 15 (4 open). v7 (2026-11-13): NJP NHMP (94 posts, Balochistan quota) and Pakistan Navy civilian (69 posts, Balochistan quota), both closing 12 Nov 2026, moved from jobs[] to recently_closed[] with status closed — full records preserved. Open jobs 79 -> 77. v8 (2026-11-16): SPSC CCE-2026 REOPENED — Corrigendum Ad 08/2026 (13 Nov) extends closing to 23 Nov 2026 and revises the age reckoning date to 23 Oct 2026 (record moved back from recently_closed to open). 5 records closed 15 Nov moved to recently_closed (ETEA PHC Abbottabad, NJP Marine Fisheries, ETEA KGMC/MTI, ETEA Conservator Malakand, NTS Hub & Spoke SZMC — its 29 Nov test date removed, unconfirmed on NTS pages). NJP Planning (77 posts) closing extended to 18 Nov 2026. FPSC Ad 04/2026 syllabus issued 11 Nov 2026 (URL on all 48 records); no Ad 05/2026. CSS 2027: corrigendum dated 14 Nov 2026 exists on FPSC Latest News, contents unread — re-check next watch. New: ETEA DC Dir Upper Patwari (2, closes 30 Nov), ETEA Khyber College of Dentistry (22 post types, closes 10 Dec; Clinical Technologist Pathology removed by 10 Nov corrigendum), NTS Sahiwal Institute of Cardiology (33, closes 4 Dec), NTS PAC Kamra Batch-E-2026 (94, closes 30 Nov), NJP Planning FBS/PCO (67, closes 27 Nov), NJP NTISB Assistant (1, closes 30 Nov), NJP PM Office (2, closes 29 Nov). Scholarship: HEC Balochistan & erstwhile FATA Phase-III Batch-V added (closes 14 Dec 2026, verified on official HEC page). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (7 attempts, ERR_CONNECTION_RESET); Honhaar Phase IV — official portal unreachable, reported 19 Nov deadline unverified. NOT moved yet (close today 16 Nov, open until midnight): NTS Dadu courts, NJP Bait-ul-Mal. Open jobs 77 -> 80; scholarships 15 -> 16 (5 open). v9 (2026-11-19): moved to recently_closed: nts-dadu-courts-2026, njp-baitulmal-2026, njp-planning-2026 (closing dates passed; NTS Dadu confirmed on the official NTS list, Bait-ul-Mal and Planning listings expired/removed from the NJP live list with no extension shown). New ETEA records, all read from the official ETEA ad images: DG Fisheries KP (36 posts, minority quota, closes 10 Dec), Senior Civil Judge Peshawar — Process Server (6, closes 15 Dec), District & Sessions Judge Torghar (5, closes 15 Dec). New NTS: Health & Population Department Punjab (527 posts, lump sum, no BPS, closes 30 Nov; portal shows max age 40, ad shows 35 — ad used). New NJP/FPSC: FPSC Secretariat ministerial posts, Balochistan quota (3, closes 20 Nov 2026 — NJP deadline; PID(I)4217/26 unverified, left out); Pakistan Tobacco Board LDC (1, closes 1 Dec). New NJP drives verified from NJP detail pages: NationalGrid (41 posts, closes 23 Nov), Pakistan Sports Board (11, closes 23 Nov), PCSIR (9, closes 20 Nov), Engineering Development Board Analyst (lump-sum, closes 23 Nov), Institute of Strategic Studies Director Administration (closes 23 Nov), Wafaqi Mohtasib Chowkidar (closes 23 Nov; age discrepancy flagged), Pakistan Reinsurance Company Executive Director Underwriting (closes 26 Nov), Ignite Manager Corporate Finance (closes 27 Nov), Assistant Director BPS-17, Government of Pakistan (2, closes 20 Nov; department not named on NJP — NOT attributed to PBS). NOT added: Junior Auditors BPS-11 (39 posts, CGA, closes 19 Nov 2026) — the NJP detail page states no education/qualification at all, so no usable eligibility record; noted for the record only. HEC note: GRE Training under the US-Pakistan Knowledge Corridor opened 17 Nov 2026, closes 13 Dec 2026 (the PhD scholarship itself still closes 30 Mar 2027). FPSC: Ad 04/2026 still the latest, no Ad 05/2026 (checked 19 Nov); CSS-CE-2027 corrigendum dated 14 Nov 2026 NOT found on fpsc.gov.pk after a thorough check — closing 25 Nov 2026 and test 27 Jan 2027 unchanged. SPSC Ad 07/2026 unchanged (closes 14 Dec). NTS: FESCO/GEPCO test 12 Dec 2026 already in the seed; STS EPI Vaccinators still open to 30 Nov 2026. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk timed out on 4 browser attempts, official PDF still unread; Honhaar Phase IV — official portal timed out on 4 attempts, reported 19 Nov deadline unverified from the portal. All NJP live-list drives seen on 19 Nov were verified from their detail pages and added above; the 'PBS Assistant Director BPS-17, closes 22 Nov' hint was WRONG — no PBS posting exists on NJP, only an unnamed 'Government of Pakistan' Assistant Director (2 posts, closes 20 Nov), added as such. Open jobs 80 -> 92; scholarships 16 (5 open). v10 (2026-11-23): 10 records closed 20 Nov 2026 moved to recently_closed (STS SMICS; ETEA ZamungKor, PHC, LG&RD, EPA, Chitral DSJ; NJP NASTP, PCSIR, Assistant Director BPS-17; FPSC Secretariat Balochistan). NJP Wafaqi Mohtasib Chowkidar closing corrected 23 Nov -> 24 Nov 2026 (live NJP list). NTS FESCO/GEPCO 12 Dec 2026 test date REMOVED — not confirmed on NTS project pages. NJP NTISB Assistant PPS-05 grade confirmed on live NJP list. FPSC: no Ad 05/2026 (checked 23 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found after re-check; no test schedule for Ad 04/2026. SPSC Ad 07/2026 unchanged (closes 14 Dec); Ad 08/26 (CCE) closes 23 Nov 2026. Scholarships: PEEF Master FATA 2026-27 added (closes 30 Dec 2026, official ad INF(P) 5548/26); HEC Chinese Government Scholarship 2027-28 added (61 seats, closes 5 Jan 2027, verified on hec.gov.pk). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 3 browser attempts + curl timeout); Honhaar Phase IV — portal DNS-unreachable, 19 Nov deadline only via aggregators; ETEA Forest Research Assistant — not on etea.online table (aggregator hint only; etea.edu.pk/pdf/forest2026.pdf is an unrelated old notice); PEEF Inter/Graduation KP — closed 15 Nov, official ad not read. Records closing TODAY 23 Nov 2026 (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid, Sports Board, EDB Analyst, ISSI Director Administration) stay open until midnight — move at the Thu 26 Nov watch. New records added from the official NJP detail pages and the official NTS project page/advertisement: Karachi Port Trust (33 posts, 50 vacancies, closes 25 Nov); Controller General of Accounts SAP/IT posts (9 posts, 10 vacancies, closes 28 Nov); Pakistan Reinsurance Company Chief Medical Officer (Consultant, closes 6 Dec); Managing Director Daanish Schools Authority, SPPS-I (closes 6 Dec); NTS District & Sessions Judge Tando Muhammad Khan (Junior Clerk + Bailiff, closes 7 Dec per the NTS page — the ad itself says 10 Dec, flagged). Open jobs 92 -> 87; recently_closed 16 -> 26; scholarships 16 -> 18 (7 open). v11 (2026-11-26): 61 records closed 23-25 Nov 2026 moved to recently_closed (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid/Sports Board/EDB/ISSI, Wafaqi Mohtasib Chowkidar, CSS-2027, STS Ghotki courts, ETEA Karak SCJ, NTS Hyderabad courts, KPT PID K.1448/26). FPSC Ad 04/2026 written tests revised to commence 22 Dec 2026 (Public Notice F.1/4/2026-T&S-Coord., 18 Nov 2026); CSS-CE-2027 corrigendum (14 Nov) still not found on fpsc.gov.pk after 4th re-check (26 Nov). SPSC CCE-2026 screening test Sat 28 Nov 2026 confirmed with timetable (200 MCQs, 33% qualifying, centres + roll ranges added). FESCO closing corrected 23 -> 25 Nov 2026 (NTS detail page now shows 25 Nov). 6 new ETEA records read from official ad images: PIC-MTI (18 posts, 10 Dec), TESCO (12 posts, 10 Dec), DC Shangla Patwari (5, 15 Dec), Forest Dept R&D Research Assistant (2, 15 Dec), UET Mardan Lecturer (1, 10 Dec), DC Mardan Stenographer+Patwari (21, 10 Dec). NEW NJP drives added from official NJP detail pages: KPT PID K.1652/26 (11 posts, 35 vacancies, 7 Dec — a NEW drive, not the PID K.1448/26 drive that closed 25 Nov), Workers Welfare Fund (3 posts, 4 vacancies, 8 Dec), Finance Division Director General CDNS (SPPS-I, 6 Dec) and Director Operations + Assistant Director Strategy & Operations (5 Dec, separate record — different closing date), PSEB Manager Strategy & Partnerships (lump-sum, 10 Dec). NEW NTS projects added from official NTS detail pages + ad attachments: HSIU Punjab (12 posts, 150 vacancies, 9 Dec), Nawaz Sharif Cardiology Center Rawalpindi (4 posts, 7 vacancies, 12 Dec). NOT added: BFCON and JPMC on the NTS list are ADMISSIONS (nursing/DPT entrance), not job recruitments. FBS/PCO drive already in the seed in full; re-checked 26 Nov — no PTID/ad number is shown on its NJP detail pages. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_TIMED_OUT, repeated attempts 26 Nov); STS — sts.org.pk unreachable, EPI Vaccinators (30 Nov) unverified, no new STS ad confirmable. Scholarships unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 26 Nov 2026 (DHO Kohistan Lower, PRCL ED Underwriting) stay open until midnight — move at the next watch. Open jobs 26 -> 39; recently_closed 26 -> 87; scholarships 18. v12 (2026-11-30): 7 records closed 26-29 Nov 2026 moved to recently_closed (NTS UEP Trainee, NJP FBS/PCO, NJP Ignite Manager Corporate Finance, NJP CGA SAP, NJP PM Office MP, ETEA DHO Kohistan Lower, NJP PRCL ED Underwriting). 8 new records verified from official sources only: ETEA Livestock & Dairy Development (Research Wing) Driver + Naib Qasid (3, minority quota, closes 18 Dec; 27 Nov corrigendum removes Naib Qasid from ETEA screening — direct apply by 18 Dec); NTS NIMAR (MoIB Digital Communication Dept, 4 posts, closes 14 Dec, test tentative 20 Dec); NTS QATPL Management Trainee Officers (4, closes 18 Dec, test tentative 27 Dec); NJP PPIB Project Director Solar Works (1, closes 9 Dec); NJP Petroleum Division Energy Strategy & Technical Advisor + Legal Advisor (2, close 13 Dec); NJP Railways Director General Co-ordination MP-II (1, closes 12 Dec); NJP Frequency Allocation Board Elevator + VRF Technician (2, close 14 Dec); NJP PIMS Islamabad (45 posts, 183 vacancies, close 13 Dec). FPSC: no Ad 05/2026 (re-checked 30 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found (5th re-check). SPSC: no ad newer than 08/26; Ad 07/26 still the only open ad (closes 14 Dec); CCE-2026 screening test 28 Nov 2026 held, no new date announced. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 5 browser attempts + curl timeout, 30 Nov). Scholarships: unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 30 Nov 2026 (STS EPI Vaccinators, ETEA KP-RIISP, Dir Lower DSJ, Bannu SCJ, DC Dir Upper Patwari, NTS PAC Kamra, NTS Health & Population Punjab, NJP NTISB Assistant) stay open until midnight — move at the Thu 3 Dec watch. Open jobs 39 -> 40; recently_closed 87 -> 94; scholarships 18.",
     "optional_fields_note": "Every job record may also carry test_date, syllabus and result_info (null until announced). The app must display and alert on these when they appear in a data update, and ignore them gracefully while null."
   },
   "recently_closed": [
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": 21,
+        "max_printed": 21,
+        "min": 18,
+        "note": "Age 18-21 years as on the closing date."
+      },
+      "apply_url": "https://nts.org.pk/Test&Products/Announced/07_26/UEP_June2026_Online/UEP.php",
+      "body": "NTS",
+      "bps": null,
+      "closing_date": "2026-11-27",
+      "department": "Operations in rural Sindh & Balochistan",
+      "domicile": {
+        "detail": "One of 17 specified districts/talukas in Sindh & Balochistan listed in the ad",
+        "province": "Sindh / Balochistan"
+      },
+      "education": {
+        "level": "intermediate",
+        "text": "Intermediate (Grade B) in Science OR DAE. IMPORTANT: Bachelor's/Master's degree holders are NOT eligible for this programme."
+      },
+      "experience": "None — fresh candidates eligible",
+      "fee_note": "Not stated in the sources read — check the NTS project page.",
+      "fee_pkr": null,
+      "gender": "Male & female — female candidates strongly encouraged",
+      "id": "nts-uep-trainee-2026",
+      "last_updated": "2026-11-03",
+      "organization": "Multinational oil & gas E&P company (United Energy Pakistan, per secondary coverage)",
+      "result_info": null,
+      "source_url": "https://nts.org.pk/Test&Products/Announced/07_26/UEP_June2026_Online/UEP.php",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "title": "Field Production Trainee Programme 2026",
+      "total_posts": null
+    },
+    {
+      "adv_date": null,
+      "adv_no": "INF(P) 5180/2026",
+      "age": {
+        "max_effective": 32,
+        "max_printed": 32,
+        "min": 18,
+        "note": "Age 18-32 for all posts."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "12 / 06",
+      "closing_date": "2026-11-26",
+      "department": "Health Department, Government of Khyber Pakhtunkhwa",
+      "domicile": {
+        "detail": "Khyber Pakhtunkhwa domicile; preference to District Lower Kohistan domicile; if local candidates unavailable, candidates from adjacent/nearest districts considered.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "matric",
+        "text": "At least 2nd Division SSC (Science) from a recognised Board AND a two-year diploma in the relevant paramedical technology from the KP Medical Faculty Peshawar (or FSc Medical Technology in the relevant technology from a recognised Board); valid registration with Pakistan Nursing Council as LHC where applicable (as printed in the ad)."
+      },
+      "experience": null,
+      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-dho-kohistan-2026",
+      "last_updated": "2026-11-12",
+      "organization": "District Health Office, Lower Kohistan",
+      "posts_detail": [
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in Radiology Technology",
+          "posts": 1,
+          "title": "CT Radiology"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in Dental Technology",
+          "posts": 2,
+          "title": "CT Dental"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in Pharmacy Technology",
+          "posts": 4,
+          "title": "CT Pharmacy"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in Pathology Technology",
+          "posts": 1,
+          "title": "CT Pathology"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in Cardiology Technology",
+          "posts": 1,
+          "title": "CT Cardiology"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in MCH Technology",
+          "posts": 9,
+          "title": "PHC Technician MCH"
+        },
+        {
+          "age": "18-32",
+          "bps": "12",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in MP Technology",
+          "posts": 7,
+          "title": "PHC Technician MP"
+        },
+        {
+          "age": "18-32",
+          "bps": "06",
+          "education": "SSC (Science) 2nd Division + 2-year diploma in EPI Technology",
+          "posts": 1,
+          "title": "EPI Technician"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/887_dho_kohistan_lower_2026.webp",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Paramedical Technicians (CT / PHC / EPI) — District Health Office, Lower Kohistan",
+      "total_posts": 26,
+      "verify_flags": [
+        "Quotas per the ad: 10% female, 2% disabled, 5% minorities.",
+        "The ad's qualification cell merges diploma / midwifery / PNC-LHC wording across all rows — recorded as printed, not split per post."
+      ]
+    },
+    {
+      "adv_date": "2026-11-13",
+      "adv_no": "PID(I)4146/26",
+      "age": {
+        "max_effective": 30,
+        "max_printed": 30,
+        "min": 18,
+        "note": "Base age limits per post: mostly 18-25 years; Assistant (Ministerial) 18-28; Driver 18-30. Five years' general age relaxation + five years' additional relaxation for Balochistan candidates apply. NJP listings show the post-wise maximum including the 5-year general relaxation (Statistical Assistant Max 30; Assistant (Ministerial) Max 33)."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "01-15",
+      "closing_date": "2026-11-27",
+      "department": "Pakistan Bureau of Statistics (PBS) — FBS and PCO Wings",
+      "domicile": {
+        "detail": "Balochistan domicile / local certificate only",
+        "province": "Balochistan"
+      },
+      "education": {
+        "level": "primary",
+        "text": "See posts_detail — Primary (Chowkidar, Sanitary Worker) to Bachelor's (Statistical Assistant, Data Entry Operator)."
+      },
+      "experience": "Post-specific (see posts_detail); Telephone Operator, Driver and Dark Room Assistant require 2 years' experience.",
+      "fee_note": "No fee shown on the NJP listing.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-pbs-fbs-pco-2026",
+      "last_updated": "2026-11-16",
+      "organization": "Pakistan Bureau of Statistics (PBS), Ministry of Planning, Development & Special Initiatives",
+      "posts_detail": [
+        {
+          "bps": "15",
+          "education": "Bachelor's degree in Statistics, Economics, Mathematics, Sociology, Business Administration, Geography, Commerce or any other Social or Physical Science involving the use of statistical methods",
+          "note": "Quota: Open Merit 26, Persons with Disabilities 3, Women 3, Minorities 2",
+          "posts": 34,
+          "title": "Statistical Assistant (FBS Wing)"
+        },
+        {
+          "bps": "15",
+          "education": "Bachelor's degree in Statistics, Economics, Mathematics or Sociology",
+          "note": "Quota: Open Merit 4, Persons with Disabilities 2, Women 1",
+          "posts": 7,
+          "title": "Statistical Assistant (PCO Wing)"
+        },
+        {
+          "bps": "15",
+          "education": "Graduate; six-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
+          "note": "Quota: Open Merit 2",
+          "posts": 2,
+          "title": "Assistant (Ministerial) (FBS Wing)"
+        },
+        {
+          "bps": "14",
+          "education": "Intermediate; shorthand 80 wpm / typing 40 wpm; computer literate",
+          "note": "Quota: Open Merit 2, Persons with Disabilities 1",
+          "posts": 3,
+          "title": "Stenotypist (FBS Wing)"
+        },
+        {
+          "bps": "14",
+          "education": "Bachelor's degree in Physics, Mathematics, Statistics or Economics; data-entry speed of 10,000 key depressions per hour",
+          "note": "Quota: Open Merit 5, Persons with Disabilities 3, Women 1",
+          "posts": 9,
+          "title": "Data Entry Operator (FBS Wing)"
+        },
+        {
+          "bps": "13",
+          "education": "Intermediate; 3-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
+          "note": "Quota: Open Merit 1",
+          "posts": 1,
+          "title": "Upper Division Clerk (PCO Wing)"
+        },
+        {
+          "bps": "11",
+          "education": "Matric; typing 30 wpm; 3-week Basic IT Training Course (including MS Office) conducted by NITB mandatory after selection and before completion of probation",
+          "note": "Quota: Open Merit 1",
+          "posts": 1,
+          "title": "Lower Division Clerk (FBS Wing)"
+        },
+        {
+          "bps": "09",
+          "education": "Intermediate with two years' experience",
+          "note": "Quota: Open Merit 1",
+          "posts": 1,
+          "title": "Telephone Operator (FBS Wing)"
+        },
+        {
+          "bps": "04",
+          "education": "Able to read simple Urdu; competent licensed driver with at least 2 years' experience of operational vehicles for field duty, well versed in traffic rules; working knowledge of vehicle mechanism and engines",
+          "note": "Quota: Open Merit 3",
+          "posts": 3,
+          "title": "Driver (FBS Wing)"
+        },
+        {
+          "bps": "03",
+          "education": "Able to read and write Urdu; two years' experience in processing and developing of photographs",
+          "note": "Quota: Open Merit 2",
+          "posts": 2,
+          "title": "Dark Room Assistant (FBS Wing)"
+        },
+        {
+          "bps": "01",
+          "education": "Primary; ex-serviceman preferred",
+          "note": "Quota: Open Merit 2",
+          "posts": 2,
+          "title": "Chowkidar (FBS Wing)"
+        },
+        {
+          "bps": "01",
+          "education": "Primary",
+          "note": "Quota: Open Merit 2; 1 post in FBS Wing, 1 in PCO Wing",
+          "posts": 2,
+          "title": "Sanitary Worker (FBS Wing / PCO Wing)"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://www.njp.gov.pk/jobs/10642",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Walk-in interview at district level through Employment Cells in Balochistan; no entry or written test. Only shortlisted candidates will be called.",
+      "title": "Statistical Assistant, Stenotypist, Data Entry Operator and others — PBS FBS & PCO Wings (Balochistan quota)",
+      "total_posts": 67,
+      "verify_flags": [
+        "NJP listing PTID is PID(I)4146/26; the newspaper advertisement (Nawaiwaqt, 13 Nov 2026) is cited by secondary sources as PID(1)4388/26 — NJP value used as adv_no.",
+        "NJP listings show Job Type: Regular, but the official advertisement states the posts are temporary (walk-in interview basis) — the advertisement's wording is used in test_info; re-check at next watch.",
+        "Advertisement states applications within 15 days of publication (13 Nov 2026); NJP listings show the deadline as 27 Nov 2026 — NJP value used."
+      ]
+    },
+    {
+      "adv_date": "2026-11-15",
+      "adv_no": null,
+      "age": {
+        "max_effective": 62,
+        "max_printed": 62,
+        "min": null,
+        "note": "Maximum 62 years as on the closing date of submission of application (per NJP listings)."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "MP-I / MP-II",
+      "closing_date": "2026-11-29",
+      "department": "Prime Minister's Office (Public) — Secretariat of the Trade Facilitation Board (TFB), Islamabad",
+      "domicile": {
+        "detail": "Not stated in the NJP listings",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — PhD or Master's in International Trade, Economics, Public Policy, Law, Business Administration or another relevant subject (MP-I); PhD or LLM in Law (MP-II)."
+      },
+      "experience": "MP-I: PhD + 7 years or Master's + 9 years in trade policy/customs/trade facilitation; MP-II: PhD + 5 years or LLM + 7 years in legal/regulatory matters incl. 3 years on PPP. See posts_detail.",
+      "fee_note": "No fee shown on the NJP listing.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-pmo-mp-2026",
+      "last_updated": "2026-11-16",
+      "organization": "Prime Minister's Office (Public), Islamabad",
+      "posts_detail": [
+        {
+          "age": "Max 62",
+          "bps": "MP-I",
+          "education": "PhD in International Trade, Economics, Public Policy, Law, Business Administration or another relevant subject with at least 7 years' professional experience; OR Master's degree in a relevant subject with at least 9 years' experience. Professional training in trade facilitation, customs, WTO agreements or supply chain management desirable",
+          "experience": "At least 7 years (PhD) or 9 years (Master's) in trade policy, customs, trade facilitation or related public/private-sector work; more than 5 years in senior management or team leadership desirable",
+          "posts": 1,
+          "title": "Team Leader / Deputy Coordinator / Executive Secretary"
+        },
+        {
+          "age": "Max 62",
+          "bps": "MP-II",
+          "education": "PhD in Law with at least 5 years' professional experience; OR Master's degree in Law (LLM) with at least 7 years' professional experience. Enrolment as an advocate desirable",
+          "experience": "5 years (PhD) or 7 years (LLM) in legal/regulatory matters relating to trade, customs, transport, logistics or allied fields; 3 years managing or advising on public-private partnerships or public-private dialogue desirable",
+          "posts": 1,
+          "title": "Senior Associate / Legal Adviser and Public Private Partnership (PPP) Manager"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10654",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Shortlisting criteria and ToRs under MP Scales Policy 2020 on www.pmo.gov.pk/career (per NJP listing).",
+      "title": "Team Leader & Senior Associate / Legal Adviser — PM Office (MP-I / MP-II, contract)",
+      "total_posts": 2,
+      "verify_flags": [
+        "Closing date 29 Nov 2026 per the live NJP check of 16 Nov 2026; the advertisement states applications within 15 days of publication (15 Nov 2026), which some sources compute as 30 Nov — NJP listing value used; re-check at next watch.",
+        "Contract: initially 3 years, extendable for another 2 years on yearly basis per MP Scales Policy 2020 (per NJP listing)."
+      ]
+    },
+    {
+      "adv_date": "2026-11-11",
+      "adv_no": null,
+      "age": {
+        "max_effective": 57,
+        "max_printed": 57,
+        "min": null,
+        "note": "Maximum 57 years as on the closing date per the NJP listing; no minimum age shown."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "20",
+      "closing_date": "2026-11-26",
+      "department": "Pakistan Reinsurance Company Limited",
+      "domicile": {
+        "detail": "Not stated in the NJP listing",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — ACII/FCII, or Master's / 16 years' education in Insurance, Risk Management, Finance or M.Com Insurance, or Fellow/Associate Member of the Casualty Actuarial Society / Institute of Actuaries (England) / Society of Actuaries (USA)."
+      },
+      "experience": "Post-specific (see posts_detail): 15-20 years relevant post-qualification experience with an insurer/reinsurer, including 5 years as a Key Officer.",
+      "fee_note": "No fee shown on the NJP listing.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-prcl-ed-underwriting-2026",
+      "last_updated": "2026-11-19",
+      "organization": "Pakistan Reinsurance Company Limited",
+      "posts_detail": [
+        {
+          "age": "Max 57",
+          "bps": "20",
+          "education": "ACII or FCII; OR Master's degree / 16 years of education in Insurance, Risk Management, Finance, or M.Com Insurance from an HEC-recognised university; OR Fellow or Associate Member of the Casualty Actuarial Society, the Institute of Actuaries in England, or the Society of Actuaries in the United States of America",
+          "experience": "At least 15 years relevant post-qualification experience with an insurer/reinsurer (ACII/FCII and actuarial routes) or at least 20 years (Master's route), out of which 5 years must be as a Key Officer of an insurer/reinsurer",
+          "posts": 1,
+          "title": "Executive Director Underwriting"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10631",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Performance-based contract for 3 years; competitive market-based compensation.",
+      "title": "Executive Director Underwriting (BPS-20, contract)",
+      "total_posts": 1,
+      "verify_flags": [
+        "Posted 11 Nov 2026 on NJP; no PTID/PID shown on the NJP detail page.",
+        "Age minimum and domicile/quota not shown on the NJP listing — left as not stated."
+      ]
+    },
+    {
+      "adv_date": "2026-11-12",
+      "adv_no": null,
+      "age": {
+        "max_effective": 55,
+        "max_printed": 55,
+        "min": null,
+        "note": "Maximum age 55 years per the NJP listing; no minimum age shown."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "Grade-V",
+      "closing_date": "2026-11-27",
+      "department": "Ignite — National Technology Fund",
+      "domicile": {
+        "detail": "Not stated in the NJP listing",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "MBA (Finance) / CFA or member of professional bodies (NJP Eligibility lists ACCA, MBA (Finance), ACMA, CFA, CA, CPA, CPA Canada, CMA, CPA UK, CPA US, CPA Australia, ACMAP, ICMA, ACCA UK)."
+      },
+      "experience": "At least 7 years relevant experience, preferably in a financial institution (job description states 7-10 years).",
+      "fee_note": "No fee shown on the NJP listing.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-ignite-manager-corp-finance-2026",
+      "last_updated": "2026-11-19",
+      "organization": "Ignite — National Technology Fund",
+      "posts_detail": [
+        {
+          "age": "Max 55",
+          "bps": "Grade-V",
+          "education": "MBA (Finance) / CFA or member of professional bodies",
+          "experience": "At least 7 years relevant experience, preferably in a financial institution",
+          "posts": 1,
+          "title": "Manager Corporate Finance"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10632",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Contract basis; market-competitive salary, car monetization, medical and other facilities. Reports to CFO.",
+      "title": "Manager Corporate Finance (Grade-V, contract)",
+      "total_posts": 1,
+      "verify_flags": [
+        "Posted 12 Nov 2026 on NJP; no PTID/PID shown on the NJP detail page.",
+        "Age minimum and domicile/quota not shown on the NJP listing — left as not stated."
+      ]
+    },
+    {
+      "adv_date": "2026-11-11",
+      "adv_no": "PID(I) 4187/26",
+      "age": {
+        "max_effective": 55,
+        "max_printed": 55,
+        "min": null,
+        "note": "Maximum age differs by post — see posts_detail (40 to 55 years); minimum not stated on any detail page."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "PPS-10 / PPS-08 / PPS-07 / PPS-03 / PPS-01",
+      "closing_date": "2026-11-28",
+      "department": "Office of the Controller General of Accounts",
+      "domicile": {
+        "detail": "Not stated in the ad (domicile/quota not printed on the NJP detail pages)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "primary",
+        "text": "See posts_detail — Minimum Middle (Handyman) to 16 years of education (Project Manager, SAP consultants)."
+      },
+      "experience": "Post-specific — see posts_detail (1 to 10 years; SAP life-cycle implementation for Technical Consultants).",
+      "fee_note": "Not stated on the NJP detail pages.",
+      "fee_pkr": null,
+      "gender": null,
+      "id": "njp-cga-sap-2026",
+      "last_updated": "2026-11-23",
+      "organization": "Office of the Controller General of Accounts",
+      "posts_detail": [
+        {
+          "title": "PROJECT MANAGER",
+          "posts": 1,
+          "bps": "PPS-10",
+          "education": "Advanced degree, 16 years of education in Finance or Accounting or Economics or Public Administration or Business Administration or Human Resource or Development Studies; Project Management certification preferred; lump-sum pay PPS-10, travel/medical entitlement equivalent to BPS-20",
+          "experience": "10 years",
+          "age": "Max 55"
+        },
+        {
+          "title": "SAC SAP Analytics Cloud Planning Analyst",
+          "posts": 1,
+          "bps": "PPS-10",
+          "education": "Bachelor's degree in Finance, Accounting, Business Analytics, Computer Science, or a related field; hands-on SAP Analytics Cloud (SAC) and SAP S/4HANA; SAC certification preferred; travel entitlement equivalent to BPS-20",
+          "experience": "3+ years",
+          "age": "Max 50"
+        },
+        {
+          "title": "Team Lead Senior Consultant Financial Accounting FI",
+          "posts": 1,
+          "bps": "PPS-10",
+          "education": "16 years of education from an HEC recognized university; SAP FI certified; travel/medical entitlement equivalent to BPS-20",
+          "experience": "5 years",
+          "age": "Max 50"
+        },
+        {
+          "title": "TECHNICAL CONSULTANT FI",
+          "posts": 1,
+          "bps": "PPS-8",
+          "education": "14 or 16 years education from an HEC recognized university; SAP FI certified; travel/medical entitlement equivalent to BPS-18",
+          "experience": "1 SAP life-cycle implementation",
+          "age": "Max 50"
+        },
+        {
+          "title": "TECHNICAL CONSULTANT HR",
+          "posts": 1,
+          "bps": "PPS-8",
+          "education": "14 or 16 years education from an HEC recognized university; SAP HCM/HR certified; travel/medical entitlement equivalent to BPS-18",
+          "experience": "1 SAP life-cycle implementation",
+          "age": "Max 50"
+        },
+        {
+          "title": "DATABASE ADMINISTRATOR",
+          "posts": 1,
+          "bps": "PPS-7",
+          "education": "14 years of education from an HEC recognized university in Information Technology or related field; setting up Database, proficiency SQL, UNIX, Linux and data analytics; travel entitlement equivalent to BPS-17",
+          "experience": "2 years",
+          "age": "Max 45"
+        },
+        {
+          "title": "Network Support Consultant",
+          "posts": 1,
+          "bps": "PPS-7",
+          "education": "Suitable discipline; CCNA, Diploma of Associate Engineer or equivalent; CCNA / CompTIA Network+ / Juniper JNCIA-Junos / Aruba ACMA / VMware VCTA-NV or equivalent preferred; travel/medical entitlement equivalent to BPS-17",
+          "experience": "Minimum 5 years",
+          "age": "Max 45"
+        },
+        {
+          "title": "Office Assistant / Cashier",
+          "posts": 1,
+          "bps": "PPS-3",
+          "education": "Minimum Graduation, preferably B.Com / BS Commerce / BBA; conversant with MS Office applications",
+          "experience": "3 years in the same position (see verify_flags)",
+          "age": "Max 40"
+        },
+        {
+          "title": "Handyman",
+          "posts": 2,
+          "bps": "PPS-1",
+          "education": "Minimum Middle",
+          "experience": "1 year",
+          "age": "Max 40"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10572",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Contract: initial appointment 1 year, extendable yearly on satisfactory performance or until project completion. Location/test city: Islamabad.",
+      "title": "SAP / IT consultants, Project Manager & support posts (contract, Islamabad)",
+      "total_posts": 10,
+      "verify_flags": [
+        "The 9 posts actually on NJP are SAP/IT consultants, Project Manager, Office Assistant/Cashier and Handyman — the 9-name list in the first browser check (Assistant Project Manager, Accountant, IT Support Officer, Data Entry Operator, IT Support Assistant, Assistant Manager, Financial Analyst, Driver) does NOT match NJP and was not used.",
+        "Office Assistant/Cashier: the NJP page says 'At least five (3) years' experience' — words and figure disagree; the Eligibility section and Quick Overview both say 3 years, so 3 years is used.",
+        "Technical Consultant FI/HR: experience is '1 SAP life-cycle implementation' (Eligibility: 1 Year).",
+        "NJP job ID 10580 returns 404 — not a post in this drive.",
+        "Domicile/quota and fee are not stated on any NJP detail page for this drive.",
+        "Detail pages: njp.gov.pk/jobs/10572-10579 and /jobs/10581."
+      ]
+    },
     {
       "adv_date": null,
       "adv_no": null,
