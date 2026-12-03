@@ -1,46 +1,6 @@
 {
-  "fpsc_status_note": "FPSC Consolidated Advertisement No. 04/2026 (Phase-4/2026), dated 6 November 2026, CLOSED 23 November 2026 — all 48 cases (F.4-176/2026-R to F.4-222/2026-R plus re-advertised F.4-152/2026-R, Professor PIMS; 278 posts) moved to recently_closed. TEST DATE CHANGED: FPSC Public Notice F.1/4/2026-T&S-Coord. (Phase-IV/2026), dated 18 Nov 2026, revises the GR written tests to commence from 22 December 2026 onwards (earlier tentatively from 2 January 2027). No Consolidated Advertisement No. 05/2026 as of 30 Nov 2026 (Jobs/GR page: 'No active Jobs available in this section'; no further GR test schedule beyond the 22 Dec 2026 commencement). Syllabus for all 48 cases issued 11 Nov 2026 (official FPSC PDF, linked in each record's syllabus field). CSS-CE-2027: closing 25 Nov 2026 passed (record moved to recently_closed); the corrigendum dated 14 Nov 2026 was re-checked 30 Nov 2026 and still NOT found on fpsc.gov.pk (5th re-check; site search for 'corrigendum' returns no results) — written test from 27 Jan 2027 unchanged.",
+  "fpsc_status_note": "FPSC Consolidated Advertisements No. 4A/2026 & 4B/2026, dated 30 November 2026, OPEN — closing 14 December 2026: 4A = 10 cases (F.4-223 to F.4-232/2026-R), 16 posts, BASIP/Ministry of Defence (written test tentatively from 22 Dec 2026); 4B = 23 cases (F.4-233 to F.4-255/2026-R), 213 posts, all BS-16 Balochistan quota (test 'shortly', no date). No Consolidated Advertisement No. 05/2026. Ad 04/2026 (48 cases) closed 23 Nov 2026; its GR written tests commence 22 Dec 2026 (Public Notice F.1/4/2026-T&S-Coord., 18 Nov 2026). CSS-CE-2027: online applications closed 25 Nov 2026; signed hard copy due 4 Dec 2026; written test from 27 Jan 2027. The corrigendum dated 14 Nov 2026 was re-checked 3 Dec 2026 and still NOT found on fpsc.gov.pk (6th re-check).",
   "jobs": [
-    {
-      "adv_date": "2026-11-01",
-      "adv_no": "INF/KRY/4871/2026",
-      "age": {
-        "max_effective": 28,
-        "max_printed": 28,
-        "min": 18,
-        "note": "Relaxation per Government of Sindh policy."
-      },
-      "apply_url": "https://sts.org.pk/online-form-vaccinator.aspx?id=2234",
-      "body": "STS_PK",
-      "bps": "6",
-      "closing_date": "2026-11-30",
-      "department": "Expanded Programme on Immunization, Sindh",
-      "domicile": {
-        "detail": "Sindh domicile; candidate must be a RESIDENT of the same district applied against (resident certificate required)",
-        "province": "Sindh"
-      },
-      "education": {
-        "level": "matric",
-        "text": "Minimum Matriculation or equivalent. Preference for vaccination certificate + vaccination experience."
-      },
-      "experience": "Vaccination experience preferred (not mandatory)",
-      "fee_note": "Amount not stated in the ad. Paid via prescribed STS deposit slip at any online branch of the designated bank; filled form + original paid slip posted/couriered to STS (EPI Project), Plot A/18, Kashmir Road, Karachi. Contract: 1 year, extendable. Minimum 50% in the STS screening test.",
-      "fee_pkr": null,
-      "gender": "Male & female invited (quotas: 15% female, 5% disabled, 5% minorities)",
-      "id": "sts-pk-epi-vaccinator-2026",
-      "last_updated": "2026-11-03",
-      "organization": "Directorate of EPI, Health Department, Govt of Sindh (National Health Support Program)",
-      "result_info": null,
-      "source_url": "https://sts.org.pk/online-form-vaccinator.aspx?id=2234",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "title": "Vaccinators (BPS-6) — 13 districts",
-      "total_posts": 45,
-      "verify_flags": [
-        "One secondary summary mentioned a conflicting 16 Nov 2026 date in related correspondence; the ad itself and the STS form page say 30 Nov 2026 — 30 Nov is treated as authoritative."
-      ]
-    },
     {
       "adv_no": "Consolidated Ad 07/2026 (12 Nov 2026)",
       "body": "SPSC",
@@ -438,222 +398,6 @@
       ]
     },
     {
-      "adv_date": null,
-      "adv_no": "INF(P) 5441/26",
-      "age": {
-        "max_effective": 45,
-        "max_printed": 45,
-        "min": null,
-        "note": "Up to 45 years at the closing date."
-      },
-      "apply_url": "https://etea.edu.pk",
-      "body": "ETEA",
-      "bps": null,
-      "closing_date": "2026-11-30",
-      "department": "KP-RIISP Project Implementation Unit (LG&RDD)",
-      "domicile": {
-        "detail": "Khyber Pakhtunkhwa / Merged Areas domicile.",
-        "province": "Khyber Pakhtunkhwa"
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "BS (4 years) in Information Technology / Software Engineering / Computer Science, OR Master in Computer Science, from an HEC-recognised university/institution."
-      },
-      "experience": "At least 3 years in database development, IT management, programming and system optimization; strong expertise in DBMS (SQL, PostgreSQL or NoSQL).",
-      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "etea-kpriisp-dbdev-2026",
-      "last_updated": "2026-11-12",
-      "organization": "Project Implementation Unit, KP-RIISP, Directorate General Local Government, Elections & Rural Development Department, Government of Khyber Pakhtunkhwa",
-      "posts_detail": null,
-      "result_info": null,
-      "source_url": "https://etea.online/advertisement/892_kp_riisp_2026.jpg",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Database Developer — KP-RIISP (Local Government Department)",
-      "total_posts": 2,
-      "verify_flags": [
-        "Project post, purely on contract basis (KP project policy). BPS not stated in the ad."
-      ]
-    },
-    {
-      "adv_date": "2026-10-29",
-      "adv_no": null,
-      "age": {
-        "max_effective": 30,
-        "max_printed": 30,
-        "min": 18,
-        "note": "Age 18-30 for all posts; relaxation per Government rules. (Age reference date not clearly readable in the ad image.)"
-      },
-      "apply_url": "https://etea.edu.pk",
-      "body": "ETEA",
-      "bps": "16 / 14 / 11",
-      "closing_date": "2026-11-30",
-      "department": "District Judiciary, Dir Lower",
-      "domicile": {
-        "detail": "Permanent residents of District Dir Lower.",
-        "province": "Khyber Pakhtunkhwa"
-      },
-      "education": {
-        "level": "matric",
-        "text": "See posts_detail — MSc (Computer Science) / BIT / BSc or equivalent (Computer Operator); Bachelor's degree (Assistant); Intermediate + shorthand 50 wpm + English typing 35 wpm + Urdu typing 30 wpm, MS Office preferred (Stenotypist / Junior Scale Stenographer); Matric + typing 30 wpm (Junior Clerk)."
-      },
-      "experience": null,
-      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "etea-dir-lower-dsj-2026",
-      "last_updated": "2026-11-12",
-      "organization": "Office of the District & Sessions Judge, Dir Lower",
-      "posts_detail": [
-        {
-          "age": "18-30",
-          "bps": "16",
-          "education": "MSc (Computer Science) / BIT / BSc or equivalent from a recognised university",
-          "note": "Open Merit 1, Female 2, Minority 1",
-          "posts": 4,
-          "title": "Computer Operator"
-        },
-        {
-          "age": "18-30",
-          "bps": "16",
-          "education": "Bachelor's degree from a recognised university",
-          "posts": 1,
-          "title": "Assistant"
-        },
-        {
-          "age": "18-30",
-          "bps": "14",
-          "education": "Intermediate or equivalent; shorthand 50 wpm; English typing 35 wpm; Urdu typing 30 wpm; MS Office proficiency preferred",
-          "posts": 2,
-          "title": "Stenotypist"
-        },
-        {
-          "age": "18-30",
-          "bps": "14",
-          "education": "Intermediate or equivalent; shorthand 50 wpm; English typing 35 wpm; Urdu typing 30 wpm; MS Office proficiency preferred",
-          "note": "Open Merit 1, Minority 1",
-          "posts": 2,
-          "title": "Junior Scale Stenographer"
-        },
-        {
-          "age": "18-30",
-          "bps": "11",
-          "education": "Matric or equivalent from a recognised board + typing speed 30 wpm",
-          "note": "Open Merit 9, Female 1, Minority 2, Disabled 1",
-          "posts": 13,
-          "title": "Junior Clerk"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://etea.online/advertisement/888_district_judge_dir_lower_2026.pdf",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Computer Operator, Assistant, Stenotypist, Junior Scale Stenographer, Junior Clerk — District Judiciary Dir Lower",
-      "total_posts": 22,
-      "verify_flags": [
-        "INF(P) number not visible in the ad image (published Daily Dawn, 29 Oct 2026).",
-        "Computer Operator degree middle token reads like 'BIT' — uncertain."
-      ]
-    },
-    {
-      "adv_date": "2026-09-25",
-      "adv_no": "INF(P)4814/26",
-      "age": {
-        "max_effective": 30,
-        "max_printed": 30,
-        "min": 18,
-        "note": "Age 18-30 years as on 01.01.2026."
-      },
-      "apply_url": "https://etea.edu.pk",
-      "body": "ETEA",
-      "bps": "05",
-      "closing_date": "2026-11-30",
-      "department": "District Judiciary, Bannu",
-      "domicile": {
-        "detail": "District Bannu residents; Wazir Sub-Division (formerly Ex-FR Bannu) residents included per the Senior Civil Judge's letter No. 842 dated 20/10/2026 to ETEA.",
-        "province": "Khyber Pakhtunkhwa"
-      },
-      "education": {
-        "level": "matric",
-        "text": "Secondary School Certificate or equivalent qualification from a recognised board."
-      },
-      "experience": null,
-      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "etea-bannu-scj-2026",
-      "last_updated": "2026-11-12",
-      "organization": "Office of the Senior Civil Judge (Admn), Bannu",
-      "posts_detail": null,
-      "result_info": null,
-      "source_url": "https://etea.online/advertisement/858_senior_judge_bannu_2026.jpg",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Process Server — District Judiciary Bannu",
-      "total_posts": 5,
-      "verify_flags": [
-        "Closing date: the printed ad says 31.10.2026; the Senior Civil Judge's letter (No. 842, 20/10/2026) requests extension to 30.11.2026 and the live ETEA listing shows 30 November 2026 — 30 Nov used. The letter is a request to ETEA, not a published corrigendum.",
-        "INF(P)4814/26 printed in this ad's own bottom strip; INF(P)4871/26 printed above it may belong to the neighbouring ad."
-      ]
-    },
-    {
-      "adv_date": null,
-      "adv_no": "INF(P) 5476/26",
-      "age": {
-        "max_effective": 35,
-        "max_printed": 35,
-        "min": 18,
-        "note": "Age 18-35 years; relaxation per Government of KP rules."
-      },
-      "apply_url": "https://etea.edu.pk",
-      "body": "ETEA",
-      "bps": "09",
-      "closing_date": "2026-11-30",
-      "department": "Office of the Deputy Commissioner, District Dir Upper",
-      "domicile": {
-        "detail": "District Dir Upper ONLY (permanent residents)",
-        "province": "Khyber Pakhtunkhwa"
-      },
-      "education": {
-        "level": "intermediate",
-        "text": "Intermediate or equivalent, PLUS Patwari exam passed and name registered in the Patwari candidates register of the District Collector office."
-      },
-      "experience": null,
-      "fee_note": "Not stated in the ad — ETEA deposit slip after online application (NADRA E-Sahulat CNIC verification required before applying).",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "etea-dc-dir-upper-patwari-2026",
-      "last_updated": "2026-11-16",
-      "organization": "Deputy Commissioner, District Dir Upper",
-      "posts_detail": [
-        {
-          "bps": "09",
-          "education": "Intermediate or equivalent; Patwari exam passed; name in the Patwari candidates register of the District Collector office",
-          "posts": 2,
-          "title": "Patwari (Admin Merit)"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://etea.online/advertisement/896_dc_dir_upper_2026.jpg",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Patwari (BPS-09) — District Dir Upper",
-      "total_posts": 2,
-      "verify_flags": [
-        "Online form available from 16 Nov 2026 per the ad; no advertisement date printed on the ad image."
-      ]
-    },
-    {
       "adv_date": "2026-11-06",
       "adv_no": "INF(P)5486/26",
       "age": {
@@ -913,272 +657,6 @@
     },
     {
       "adv_date": null,
-      "adv_no": "Situations Vacant Batch-E-2026",
-      "age": {
-        "max_effective": 40,
-        "max_printed": 40,
-        "min": null,
-        "note": "Age limit per post (see posts_detail): 40 years (specialists), 35+5 (Medical Officer), 28+5 (Optometrist), 25+5 (all other posts). The +5 is the 5-year Government of Pakistan relaxation already included in the limit. Further relaxations per How to Apply point 7: scheduled castes/Buddhist/tribal areas/AJK/Northern Areas 3 years; Sindh (R)/Balochistan 3 years (BPS-15 & below); government servants 10 years; deceased/retired armed forces personnel 15 years; disabled persons 10 years (BPS-15 & below); widows/children of deceased civil servants 5 years."
-      },
-      "apply_url": "https://nts.org.pk/Test&Products/Announced/11_26/PAC_Nov2026_Online/PAC.php",
-      "body": "NTS",
-      "bps": "19 / 18 / 16 / 14 / 12 / 11 / 10 / 06",
-      "closing_date": "2026-11-30",
-      "department": "Pakistan Aeronautical Complex, Kamra (APF S&A, APF JF-17, PAC Hospital)",
-      "domicile": {
-        "detail": "Pakistani citizens (no separate provincial domicile requirement); quota per post — see posts_detail; 2% disabled quota per Govt. rules",
-        "province": "All Pakistan"
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "See posts_detail — MBBS + PMDC Level-III (FCPS/MD/MS) + 3 years clinical experience (specialists) to Matric + 1 year experience/certificate (BPS-06 trades)."
-      },
-      "experience": "Post-specific (see posts_detail); post-qualification experience in a regular full-time paid job.",
-      "fee_note": "Not stated in the advertisement or How to Apply sheet — fee appears only on the fee challan/online form. Deposit via 1Link 1Bill (banks/ATMs/internet & mobile banking/Easypaisa/TCS Express Counters).",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "nts-pac-kamra-2026",
-      "last_updated": "2026-11-16",
-      "organization": "Pakistan Aeronautical Complex (PAC), Kamra",
-      "posts_detail": [
-        {
-          "age": "40",
-          "bps": "Eqvt 19",
-          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
-          "experience": "3 years clinical experience in the relevant specialty",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Urologist"
-        },
-        {
-          "age": "40",
-          "bps": "Eqvt 19",
-          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
-          "experience": "3 years clinical experience in the relevant specialty",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Cardiologist"
-        },
-        {
-          "age": "40",
-          "bps": "Eqvt 19",
-          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
-          "experience": "3 years clinical experience in the relevant specialty",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Pulmonologist"
-        },
-        {
-          "age": "40",
-          "bps": "Eqvt 19",
-          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
-          "experience": "3 years clinical experience in the relevant specialty",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Orthopedic Surgeon"
-        },
-        {
-          "age": "35+5",
-          "bps": "18",
-          "education": "MBBS with 1 year house job",
-          "experience": "7 years in the relevant branch from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: 0 (as printed); Unit: APF (JF-17)",
-          "posts": 1,
-          "title": "Medical Officer"
-        },
-        {
-          "age": "28+5",
-          "bps": "16",
-          "education": "Bachelor's degree in Optometry/Ophthalmology/Vision Sciences from a recognised university or institute",
-          "experience": "5 years practical experience in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Optometrist"
-        },
-        {
-          "age": "25+5",
-          "bps": "14",
-          "education": "Matric; Diploma in Nursing from a recognised institute",
-          "experience": "3 years in the relevant trade from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: Merit; Unit: PAC Hospital",
-          "posts": 4,
-          "title": "Nursing Sister"
-        },
-        {
-          "age": "25+5",
-          "bps": "14",
-          "education": "FSc; 2 years Diploma of Medical Imaging Technology (MIT)/Radiographer from a recognised institute/hospital",
-          "experience": "3 years in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: Sindh (U); Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Radiographer"
-        },
-        {
-          "age": "25+5",
-          "bps": "12",
-          "education": "FSc; 2 years Diploma of Medical Imaging Technology (MIT)/Radiographer from a recognised institute/hospital",
-          "experience": "2 years in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: Merit 1, FATA 1; Unit: PAC Hospital",
-          "posts": 2,
-          "title": "Radiographer"
-        },
-        {
-          "age": "25+5",
-          "bps": "12",
-          "education": "Matric; 3 years diploma in Nursing",
-          "experience": "2 years in the relevant trade from Govt./Semi Govt organization or firm of repute; ex-serviceman of medical trade",
-          "note": "Quota: Sindh (R) 1, KPK 1; Unit: PAC Hospital",
-          "posts": 2,
-          "title": "Medical Assistant / Nursing Staff"
-        },
-        {
-          "age": "25+5",
-          "bps": "11",
-          "education": "Matric Science + 3 years DAE in Electronics Technology from a recognised technical training/polytechnic institute (1 year experience); OR B.Tech in Electronics Technology; OR ex-servicemen of the relevant field",
-          "experience": "1 year in the relevant field (DAE route)",
-          "note": "Quota: Merit; Unit: APF (S&A)",
-          "posts": 4,
-          "title": "Junior Charge Hand Avionics"
-        },
-        {
-          "age": "25+5",
-          "bps": "10",
-          "education": "FA/FSc; 1 year Diploma/certificate of Radiographer from a recognised institute",
-          "experience": "3 years in any hospital in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: Punjab; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Radiographer"
-        },
-        {
-          "age": "25+5",
-          "bps": "10",
-          "education": "FSc + 1 year TTC in Electronics (2 years post-qualification experience); OR Matric (Science) + DAE/higher qualification in Electronics Technology; OR Matric (Science) + 1 year TTC in Electronics with 2 years experience; OR experienced ex-servicemen of Radar/Avionics trade",
-          "experience": "2 years post-qualification (TTC route)",
-          "note": "Quota: Merit; Unit: APF (JF-17)",
-          "posts": 34,
-          "title": "HSM Radar Fitter"
-        },
-        {
-          "age": "25+5",
-          "bps": "10",
-          "education": "Matric Science + 3 years DAE in Avionics/Electronics; OR Matric Science + 1 year TTC in Avionics/Electronics (2 years experience); OR ex-servicemen of the relevant trade",
-          "experience": "2 years in Avionics/Electronics (TTC route)",
-          "note": "Quota: Merit; Unit: APF (S&A)",
-          "posts": 35,
-          "title": "HSW Avionics"
-        },
-        {
-          "age": "25+5",
-          "bps": "06",
-          "education": "Matric; certificate of plumber training",
-          "experience": "2 years in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: FATA; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Plumber"
-        },
-        {
-          "age": "25+5",
-          "bps": "06",
-          "education": "Matric; diploma/certificate of Radiographer from a recognised institute",
-          "experience": "1 year in any X-Ray Deptt/Hospital",
-          "note": "Quota: Sindh (R); Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Radiographer"
-        },
-        {
-          "age": "25+5",
-          "bps": "06",
-          "education": "Matric (1 year experience); OR Matric + TTC in the relevant field",
-          "experience": "1 year practical experience in the relevant field",
-          "note": "Quota: KPK; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Painter"
-        },
-        {
-          "age": "25+5",
-          "bps": "06",
-          "education": "Matric; HTV driving licence",
-          "experience": "3 years practical experience from Govt./Semi Govt organization or firm of repute; OR ex-serviceman of MTD trade",
-          "note": "Quota: Punjab; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "MTD"
-        },
-        {
-          "age": "25+5",
-          "bps": "06",
-          "education": "Matric",
-          "experience": "1 year practical experience in the relevant field from Govt./Semi Govt organization or firm of repute",
-          "note": "Quota: KPK; Unit: PAC Hospital",
-          "posts": 1,
-          "title": "Carpenter"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://nts.org.pk/Test&Products/Announced/11_26/PAC_Nov2026_Online/PAC.php",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "Test & interview for all posts (per advertisement). Shortlisted applicants submit data on https://careers.pac.org.pk/ within 5 days of the NTS result announcement. Medical/doctor posts must be registered with PM&DC.",
-      "title": "Situations Vacant Batch-E-2026 — Specialists, Medical, Technical & Trades (contract)",
-      "total_posts": 94,
-      "verify_flags": [
-        "No advertisement date and no fee amount are printed in the official NTS documents — both fields left null; do not fill from other sources.",
-        "Announcement date not printed; the project is in NTS's November (11_26) folder and closes 30 Nov 2026. Unit-wise distribution: APF (S&A) 39, APF (JF-17) 35, PAC Hospital 20."
-      ]
-    },
-    {
-      "adv_date": "2026-11-15",
-      "adv_no": null,
-      "age": {
-        "max_effective": 45,
-        "max_printed": 45,
-        "min": null,
-        "note": "Maximum 45 years (including 5 years' general age relaxation) per the NJP listing; no minimum age stated."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "PPS-05",
-      "closing_date": "2026-11-30",
-      "department": "National Telecommunication and Information Security Board (NTISB) — project 'Cyber Security for Digital Pakistan, Phase-I' (National CERT)",
-      "domicile": {
-        "detail": "Not stated in the NJP listing",
-        "province": null
-      },
-      "education": {
-        "level": "bachelor14",
-        "text": "Minimum 14 years of education in any discipline; certification will be preferable."
-      },
-      "experience": "Minimum 4 years of experience; presentation skills, computer skills, administrative skills, flexible attitude, honesty and punctuality required.",
-      "fee_note": "No fee shown on the NJP listing.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-ntisb-assistant-2026",
-      "last_updated": "2026-11-23",
-      "organization": "National Telecommunication and Information Security Board (NTISB)",
-      "posts_detail": [
-        {
-          "bps": "PPS-05",
-          "education": "Minimum 14 years of education in any discipline; certification preferable",
-          "experience": "Minimum 4 years",
-          "posts": 1,
-          "title": "Assistant"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10641",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Assistant (PPS-05) — NTISB, Cyber Security for Digital Pakistan (contract)",
-      "total_posts": 1,
-      "verify_flags": [
-        "PPS-05 grade and contract basis CONFIRMED 23 Nov 2026 on the live NJP list (Assistant, PPS-5, 1 vacancy, 'Available Till Nov 30, 2026').",
-        "Project: 'Cyber Security for Digital Pakistan, Phase-I' (National CERT), Ministry of Information Technology & Telecommunications; contract extendable till completion of the project after performance evaluation (per the advertisement)."
-      ]
-    },
-    {
-      "adv_date": null,
       "adv_no": "INF(P)5572/26",
       "age": {
         "max_effective": 35,
@@ -1384,151 +862,6 @@
         "No advertisement date is printed on the ad image; online form available from 15 Nov 2026 per the ad. adv_date left null.",
         "Fallback wording for posts 1-2 (adjoining-district candidates if no suitable Torghar candidate) is as read from the ad's Urdu note; the adjoining district name as printed could not be read with certainty — flagged, not guessed.",
         "Education level is the highest route (bachelor16) with per-post detail in posts_detail, per the seed convention for multi-post records."
-      ]
-    },
-    {
-      "adv_date": "2026-11-15",
-      "adv_no": "IPL-12038",
-      "age": {
-        "max_effective": 35,
-        "max_printed": 35,
-        "min": 22,
-        "note": "Age limits per post (see posts_detail): 24-35 (M&E Coordinator, Program Officers), 22-35 (Surveillance Assistant) — per the advertisement. NOTE: the NTS portal list shows maximum age 40 for these posts; the advertisement's 35 is used."
-      },
-      "apply_url": "https://portal.nts.org.pk/Alldetail/MTAxNDAw",
-      "body": "NTS",
-      "bps": null,
-      "closing_date": "2026-11-30",
-      "department": "Directorate of Monitoring and Evaluation, Health & Population Department, Govt of Punjab",
-      "domicile": {
-        "detail": "Punjab domicile only",
-        "province": "Punjab"
-      },
-      "education": {
-        "level": "bachelor16",
-        "text": "See posts_detail — 16 years' education (M&E Coordinator, Program Officers); Surveillance Assistant: 16 years' CS/IT etc. OR B.A / B.Sc. / B.Com (2nd Division) with 6 months' diploma in Computer Application / Software Language."
-      },
-      "experience": "Post-specific (see posts_detail): 2 years (M&E Coordinator, Program Officers); 1 year surveillance/monitoring (Surveillance Assistant)",
-      "fee_note": "Rs 600 + Rs 10 service charges per post (NTS portal; the ad refers to the 'prescribed fee' without stating the amount). Paid via 1Link 1Bill (banks / ATM / internet & mobile banking / Easypaisa / JazzCash / TCS Express Counters) using the 20-digit invoice number. Duly filled form + deposit slip + CNIC copy + 2 photos also sent to NTS by courier.",
-      "fee_pkr": 610,
-      "gender": "Male & female — transgender candidates encouraged to apply",
-      "id": "nts-health-population-punjab-2026",
-      "last_updated": "2026-11-19",
-      "organization": "Health & Population Department, Government of Punjab (Directorate of Monitoring and Evaluation)",
-      "posts_detail": [
-        {
-          "age": "24-35",
-          "bps": null,
-          "education": "16-years education in Public Health / Statistics / Economics / Business Administration / Pharm-D or equivalent from an HEC-recognised university/institute; degrees must be registered with the relevant Council/Commission",
-          "experience": "Minimum 2 years in the relevant field",
-          "posts": 22,
-          "title": "M&E Coordinator / Provincial Monitoring Coordinator"
-        },
-        {
-          "age": "24-35",
-          "bps": null,
-          "education": "16-years qualification in Computer Science / Software Engineering / Data Science or equivalent from an HEC-recognised university/institute",
-          "experience": "Minimum 2 years in the relevant field",
-          "posts": 1,
-          "title": "Program Officer (IT)"
-        },
-        {
-          "age": "24-35",
-          "bps": null,
-          "education": "16-years education in Statistics / Biostatistics / Data Science or equivalent from an HEC-recognised university/institute",
-          "experience": "Minimum 2 years in the relevant field",
-          "posts": 2,
-          "title": "Program Officer (Data/Stat)"
-        },
-        {
-          "age": "24-35",
-          "bps": null,
-          "education": "16-years education in Accounting / Finance / Commerce / Business Administration or equivalent from an HEC-recognised university/institute",
-          "experience": "Minimum 2 years in the relevant field",
-          "posts": 1,
-          "title": "Program Officer (Accounts)"
-        },
-        {
-          "age": "24-35",
-          "bps": null,
-          "education": "16-years education in Business Administration / Management or equivalent from an HEC-recognised university/institute",
-          "experience": "Minimum 2 years in the relevant field",
-          "posts": 1,
-          "title": "Program Officer (Admin/Gen)"
-        },
-        {
-          "age": "22-35",
-          "bps": null,
-          "education": "16-years education in Computer Sciences / Software Engineering / Information Technology or equivalent from an HEC-recognised university/institute; OR B.A / B.Sc. / B.Com (2nd Division) with 6 months' diploma in Computer Application / Software Language from an institute recognised by an authorised Board/Organisation",
-          "experience": "1 year experience in surveillance/monitoring",
-          "posts": 500,
-          "title": "Surveillance Assistant"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://portal.nts.org.pk/Alldetail/MTAxNDAw",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": "At least 50% marks in the NTS test to qualify; test date, time and venue on the Roll No. slip. Posts are on a Lump Sum Pay Package — no BPS is stated in the ad or on the portal.",
-      "title": "M&E Coordinators, Program Officers & Surveillance Assistants — Directorate of Monitoring and Evaluation (527 posts, lump sum)",
-      "total_posts": 527,
-      "verify_flags": [
-        "AGE DISCREPANCY: the NTS portal list shows maximum age 40 (24-40, and 22-40 for Surveillance Assistant); the advertisement table shows maximum 35 for every post. Record uses the advertisement (35).",
-        "No BPS is stated anywhere — posts are on a Lump Sum Pay Package; bps is null by design, not by omission.",
-        "Advertisement reference IPL-12038 is from the ad image (portal.nts.org.pk/uploads/projects/1794811153_PSHCD_Ad.jpg); no separate advertisement date is printed on the ad — adv_date is the portal announce date (15 Nov 2026)."
-      ]
-    },
-    {
-      "adv_date": null,
-      "adv_no": null,
-      "age": {
-        "max_effective": 30,
-        "max_printed": 30,
-        "min": null,
-        "note": "Maximum age 30 years per the NJP listing; no minimum age stated."
-      },
-      "apply_url": "https://njp.gov.pk",
-      "body": "NJP",
-      "bps": "11",
-      "closing_date": "2026-12-01",
-      "department": "Pakistan Tobacco Board, Peshawar",
-      "domicile": {
-        "detail": "Balochistan domicile only",
-        "province": "Balochistan"
-      },
-      "education": {
-        "level": "matric",
-        "text": "Matric (2nd Division) with typing speed 30 w.p.m."
-      },
-      "experience": null,
-      "fee_note": "Not stated in the sources read — check njp.gov.pk.",
-      "fee_pkr": null,
-      "gender": "Not stated in the ad",
-      "id": "njp-tobacco-board-ldc-2026",
-      "last_updated": "2026-11-19",
-      "organization": "Pakistan Tobacco Board",
-      "posts_detail": [
-        {
-          "age": "Max 30",
-          "bps": "11",
-          "education": "Matric (2nd Division) with typing speed 30 w.p.m.",
-          "posts": 1,
-          "title": "Lower Division Clerk"
-        }
-      ],
-      "result_info": null,
-      "source_url": "https://njp.gov.pk/jobs/10656",
-      "status": "open",
-      "syllabus": null,
-      "test_date": null,
-      "test_info": null,
-      "title": "Lower Division Clerk (BPS-11) — Balochistan quota",
-      "total_posts": 1,
-      "verify_flags": [
-        "Posted 17 Nov 2026 on NJP; the only NJP posting verified as added since 16 Nov 2026.",
-        "PTID as shown on the NJP detail page is 'PID(P220/26' (as printed, appears truncated); adv_no left null rather than guessing the full reference.",
-        "Age minimum not stated on the NJP listing — min left null."
       ]
     },
     {
@@ -3494,14 +2827,1533 @@
         "Sub-Engineer (njp.gov.pk/jobs/10697): the page lists 4 vacancies in total but sub-specialty counts (Electrical 2, Mechanical 1, HVAC 1, Civil 2) sum to 6 — the page headline total of 4 is used; verify against the advertisement.",
         "No PTID/ad number is shown on any of the 45 NJP detail pages; adv_no left null."
       ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-223/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 35,
+        "min": 25,
+        "note": "Age limit as printed: 25-35 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "18",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's/BS (16 years) in Science/Aerospace/Avionics/Mechanical Technology or equivalent from an HEC-recognised university; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "5 years post-qualification experience in Aircraft Accident Investigation Management & Aviation Maintenance, with 2,500 flying hours of Commercial/Military Flying.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 1500,
+      "gender": null,
+      "id": "fpsc-ad4a-223-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Deputy Chief Investigator (Center)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-224/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 35,
+        "min": 25,
+        "note": "Age limit as printed: 25-35 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "18",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' B.E. (16 years) in Aerospace/Avionics/Mechanical Technology or equivalent from an HEC/PEC/NTC-recognised institution; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "5 years post-qualification experience in Aircraft Accident Investigation Management & Aviation Maintenance, with 2,500 flying hours of Commercial/Military Flying.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 1500,
+      "gender": null,
+      "id": "fpsc-ad4a-224-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Deputy Chief Investigator (South)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-225/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab 2, Sindh (Rural) 1 (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's/BS (16 years) in Aviation Science or equivalent from an HEC-recognised university; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "3 years post-qualification experience in Government/Semi-Government/Public/Private organisations, including 1 year in Aircraft Accident Investigation, and 2,000 flying hours.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-225-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (Ops)",
+      "total_posts": 3,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-226/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab 2, Sindh (Rural) 1 (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' B.E. (16 years) in Aerospace/Avionics or equivalent from an HEC/PEC-recognised institution; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "3 years post-qualification experience in active Civil/Military Aviation Maintenance, including 2 years in Aircraft Accident Investigation.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-226-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (Tech)",
+      "total_posts": 3,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-227/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab 2, Sindh (Rural) 1 (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's/BS (16 years) in Aviation Science or equivalent from an HEC-recognised university; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "3 years post-qualification experience in Civil/Military Air Traffic Services/Air Defence as a controller, including 1 year in Aircraft Accident Investigation, and CAT B/C Radar/Procedure controller.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-227-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (ATS)",
+      "total_posts": 3,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-228/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's/BS (16 years) in Aviation Science or equivalent from an HEC-recognised university; Aircraft Accident Investigation & Safety Management System course qualified."
+      },
+      "experience": "3 years post-qualification experience in Aviation Flying/Government/Maintenance/ATS, including 2 years in Aircraft Accident Investigation OR 2,000 flying hours.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-228-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (Compliance)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-229/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "MBBS or equivalent from a PM&DC-recognised institution, qualified in Aviation Medicine."
+      },
+      "experience": "3 years post-qualification experience, trained in Aviation Medicine in a Government/Semi-Government/Public/Private organisation or renowned hospital as a doctor.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-229-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (Medical)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-230/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's/BS (16 years) in Psychology (Applied Psychology) from an HEC-recognised university; Aircraft Accident Investigation and Human Factor courses qualified."
+      },
+      "experience": "3 years post-qualification experience in Human Factor, including 1 year in Aircraft Accident Investigation.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-230-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Chief Investigator (Human Factor)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-231/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's (16 years) in Public Administration/Public Policy/Commerce/Business Administration from an HEC-recognised university, or CA/ACCA Membership/CMA."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-231-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Director (Admin)",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4A/2026 (Case F.4-232/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 22,
+        "note": "Age limit as printed: 22-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "17",
+      "closing_date": "2026-12-14",
+      "department": "Bureau of Aircraft Safety Investigation Pakistan (BASIP), Ministry of Defence",
+      "domicile": {
+        "detail": "Punjab (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's (16 years) in Commerce/Business Administration from an HEC-recognised university, or CA/ACCA Membership/CMA."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4a-232-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037081936_Consolidated_Advertisement_No._4A-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": "2026-12-22",
+      "test_info": "Screening/written test comprising objective-type MCQs, tentatively from 22 December 2026 (per the advertisement).",
+      "title": "Assistant Accounts Officer",
+      "total_posts": 1,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-233/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Office of the Auditor General of Pakistan",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 25, Women 3, Minorities/Non-Muslims 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Master's or BS/Bachelor's (4 years) in Business Administration/Commerce/Accounting & Finance/Economics/Statistics/Mathematics or equivalent from an HEC-recognised university; OR Bachelor's (2 years) with ICMA Operational Level Certificate or CA (Foundation/CAF) or ACCA (Knowledge level)."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-233-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Auditor",
+      "total_posts": 29,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's (2 years) route is 14 years; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-234/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Pakistan Post Office Department, Ministry of Communications",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's in Business Administration (Finance)/Commerce/Statistics/Economics/Mathematics/Banking/Accounting/Finance or equivalent from an HEC-recognised university; OR Bachelor's with ICMA (1-year post-graduate certificate) / CA (Foundation) / ACCA (Knowledge level)."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-234-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Junior Accountant",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-235/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Controller General of Accounts, Ministry of Finance",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 62, Women 7, Minorities 4",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Master's or BS/Bachelor's (4 years) in Business Administration/Commerce/Accounting & Finance/Economics/Statistics/Mathematics or equivalent from an HEC-recognised university; OR Bachelor's (Associate degree, 2 years) in any discipline plus ICMA Operational Level Certificate, CA (Foundation/CAF), or ACCA (Knowledge level)."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-235-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Auditor",
+      "total_posts": 73,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's (2 years) route is 14 years; mapped to bachelor14 (lower) per the seed rule.",
+        "Posting: Islamabad, Lahore, Karachi, Peshawar, Quetta (per the ad)."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-236/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Master's in Computer Science/IT or equivalent from an HEC-recognised university, OR Bachelor's in Computer Science/IT."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-236-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "MIS Officer",
+      "total_posts": 7,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-237/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 13, Women 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Master's in Commerce/Business Administration from an HEC-recognised university; OR Bachelor's in Commerce/Business Administration plus 3 years post-qualification Accounting/Auditing experience in a firm of repute and a Certificate in Computer Operation."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-237-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Auditor",
+      "total_posts": 14,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-238/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 9, Women 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's with Economics/Business Administration/Commerce/Statistics/Law from an HEC-recognised university."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-238-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Inspector Inland Revenue",
+      "total_posts": 10,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-239/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Pakistan Military Accounts Department, Ministry of Defence (temporary, likely permanent)",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 37, Women 5, Minorities 2",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Master's or BS/Bachelor's (4 years) in Business Administration/Commerce/Accounting & Finance/Economics/Statistics/Mathematics or equivalent from an HEC-recognised university; OR Bachelor's (2 years) with ICMA Operational Level Certificate or CA (Foundation/CAF) or ACCA (Knowledge level)."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-239-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Auditor",
+      "total_posts": 44,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's (2 years) route is 14 years; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-240/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "National Highways & Motorway Police, Ministry of Communications (temporary, likely permanent)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's in Computer Science from an HEC-recognised university."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-240-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Computer Operator",
+      "total_posts": 3,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-241/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 1, Women 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's in Economics, Commerce, Statistics, Accounting, Computer Science, Law, Pharmacy, Chemistry or Physics as one of the subjects, or BSc Engineering (any specialty) from an HEC-recognised university; computer literate in MS Word, PowerPoint and Excel."
+      },
+      "experience": "Minimum physical standard: male height 5'-6\", chest 32\"-33.5\"; female height 5'-2\" (documentary proof from authorised medical authorities required).",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-241-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Preventive Officer",
+      "total_posts": 2,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-242/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Revenue Division, Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's in Economics, Commerce, Statistics, Accounting, Computer Science, Law, Pharmacy, Chemistry or Physics as one of the subjects, or BSc Engineering (any specialty) from an HEC-recognised university; computer literate in MS Word, PowerPoint and Excel."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-242-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Appraising/Valuation Officer",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-243/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Islamabad Model Schools, Federal Directorate of Education (temporary, likely to continue)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's (4 years) in the relevant subject (Biology/Zoology/Botany 1, Computer Science 2, Mathematics 2, Physics 1) with Second Class/Grade 'C' M.Ed/B.Ed/B.Ed (Hons)/Associate Diploma in Education or equivalent; Master's/BS (16 years) in Education or M.Phil/PhD in Education is exempt from the M.Ed/B.Ed requirement."
+      },
+      "experience": "Separate application and fee for each category.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": "Male",
+      "id": "fpsc-ad4b-243-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Elementary Teacher (Male)",
+      "total_posts": 6,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-244/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Islamabad Model Schools, Federal Directorate of Education (temporary, likely to continue)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "Second Class/Grade 'C' Master's/Bachelor's (4 years) in the relevant subject (Biology/Zoology/Botany 1, Computer Science 2, Mathematics 2, Physics 1) with Second Class/Grade 'C' M.Ed/B.Ed/B.Ed (Hons)/Associate Diploma in Education or equivalent; Master's/BS (16 years) in Education or M.Phil/PhD in Education is exempt from the M.Ed/B.Ed requirement."
+      },
+      "experience": "Separate application and fee for each category.",
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": "Female",
+      "id": "fpsc-ad4b-244-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Senior Elementary Teacher (Female)",
+      "total_posts": 6,
+      "verify_flags": []
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-245/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Office of the Auditor General of Pakistan",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-245-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-246/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Federal Board of Revenue",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 1, Women 1; posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-246-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 2,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-247/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Special Courts/Tribunals, Ministry of Law and Justice",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 3, Women 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-247-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 4,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-248/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Ministry of Law and Justice",
+      "domicile": {
+        "detail": "Balochistan — Open Merit 2, Women 1",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-248-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 3,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-249/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Ministry of Federal Education and Professional Training (temporary, likely to continue)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-249-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-250/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Pakistan National Commission for UNESCO (PNCU), Ministry of Federal Education and Professional Training",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-250-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-251/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "HRM Wing, Finance Division (temporary)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-251-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-252/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Ministry of Religious Affairs and Interfaith Harmony",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-252-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-253/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Establishment Division",
+      "domicile": {
+        "detail": "Balochistan (Open Merit); posting Islamabad",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-253-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-254/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 28,
+        "min": 20,
+        "note": "Age limit as printed: 20-28 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "Military Finance Wing, Finance Division",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., computer literate."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-254-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule.",
+        "Posting: Islamabad, Rawalpindi, Taxila, Wah, Kamra, Peshawar (per the ad)."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": "Consolidated Advertisement No. 4B/2026 (Case F.4-255/2026-R)",
+      "age": {
+        "max_effective": null,
+        "max_printed": 30,
+        "min": 18,
+        "note": "Age limit as printed: 18-30 years plus 5 years general relaxation in upper age limit (FPSC General Instructions / Initial Appointment to Civil Posts (Relaxation of Upper Age Limit) Rules, 1993). The eligibility engine adds the +5 general relaxation from rules.bodies.FPSC."
+      },
+      "apply_url": "https://www.fpsc.gov.pk",
+      "body": "FPSC",
+      "bps": "16",
+      "closing_date": "2026-12-14",
+      "department": "National Accountability Bureau (temporary, likely permanent)",
+      "domicile": {
+        "detail": "Balochistan (Open Merit)",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Second Class/Grade 'C' Bachelor's from an HEC-recognised university; shorthand 100 w.p.m., typing 50 w.p.m., Certification in Computer operations."
+      },
+      "experience": null,
+      "fee_note": "Fee per the FPSC fee table in Ad 4A/2026 & 4B/2026: BS-16/17 Rs 600, BS-18 Rs 1,500, BS-19 Rs 2,500, BS-20 and above Rs 3,000. Deposit online against a dedicated PSID via 1Link on or before the closing date. Non-refundable.",
+      "fee_pkr": 600,
+      "gender": null,
+      "id": "fpsc-ad4b-255-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Federal Public Service Commission",
+      "result_info": null,
+      "source_url": "https://www.fpsc.gov.pk/uploads/content/1796037109684_Consolidated_Advertisement_No._4B-2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test/examination will be held shortly — no date is given in the advertisement.",
+      "title": "Assistant Private Secretary",
+      "total_posts": 1,
+      "verify_flags": [
+        "education level needs editor re-check: Bachelor's duration not stated in the ad; mapped to bachelor14 (lower) per the seed rule.",
+        "Subject to NAB Employees (Service) Rules 2025."
+      ]
+    },
+    {
+      "adv_date": "2026-11-30",
+      "adv_no": null,
+      "age": {
+        "max_effective": 28,
+        "max_printed": 28,
+        "min": null,
+        "note": "Age on closing date: male up to 25 years, female up to 28 years."
+      },
+      "apply_url": "https://nts.org.pk",
+      "body": "NTS",
+      "bps": null,
+      "closing_date": "2026-12-15",
+      "department": "Punjab Safe Cities Authority (PSCA)",
+      "domicile": {
+        "detail": "Punjab domicile only",
+        "province": "Punjab"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "BCS, BBIT, BS Telecom, MBA-IT, MCS, MSc IT or any equivalent IT-related 16-years education; minimum typing speed 30 WPM; proficiency in MS Office; strong command of Urdu & English (spoken and written)."
+      },
+      "experience": null,
+      "fee_note": "Rs 1,150 test fee payable within 15 days of advertisement publication using the generated electronic payment challan.",
+      "fee_pkr": 1150,
+      "gender": "Male & female",
+      "id": "nts-psca-pco-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Punjab Safe Cities Authority (PSCA)",
+      "result_info": null,
+      "source_url": "https://psca.gop.pk/wp-content/uploads/2026/11/PSCA-Job-Ad-PCO-Dec-2026-updated.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Computer-based test (CBT) by NTS with biometric verification; roll number slips available on the NTS website at least one week before the test; provisional results displayed instantly on screen after test completion.",
+      "title": "Police Communication Officer — 294 positions (contract)",
+      "total_posts": 294,
+      "verify_flags": [
+        "Result-awaiting candidates are not eligible to apply (per the ad).",
+        "Advertisement date 30 Nov 2026 is the PSCA career-page opening date; no IPL/ad number is printed on the PDF.",
+        "Starting salary Rs 85,000/month (per the ad); contract appointment, posts across Punjab."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": "INF(P)5682/26",
+      "age": {
+        "max_effective": 35,
+        "max_printed": 35,
+        "min": 18,
+        "note": "Age 18-35 years; age reckoned on 01.01.2027."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "05",
+      "closing_date": "2026-12-31",
+      "department": "District Judiciary, Charsadda",
+      "domicile": {
+        "detail": "District Charsadda residents.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "matric",
+        "text": "SSC/Matric or equivalent from a recognised board."
+      },
+      "experience": null,
+      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-scj-charsadda-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Office of the Senior Civil Judge, Charsadda",
+      "posts_detail": null,
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/906_judical_complex_charsadda_2026.pdf",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Process Server (BPS-05) — District Judiciary Charsadda",
+      "total_posts": 3,
+      "verify_flags": [
+        "Post count 3 read from the official ad image (table row: تعداد 03).",
+        "Online applications from 01.12.2026 per the ad; last date 31.12.2026 per the official ETEA table and the ad."
+      ]
+    },
+    {
+      "adv_date": "2026-12-01",
+      "adv_no": "PID(I)4969/26",
+      "age": {
+        "max_effective": null,
+        "max_printed": null,
+        "min": null,
+        "note": "No age limit stated on the NJP detail pages."
+      },
+      "apply_url": "https://www.njp.gov.pk",
+      "body": "NJP",
+      "bps": "13 / 12 / 11 / 10 / 06",
+      "closing_date": "2026-12-15",
+      "department": "Pakistan Digital Authority (PDA)",
+      "domicile": {
+        "detail": "Pakistani citizens (no separate provincial domicile requirement); citizens holding another nationality or permanent residence abroad are eligible on the same terms.",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "See posts_detail — Bachelor's minimum (Master's preferred) in the relevant discipline, from an HEC-recognised university."
+      },
+      "experience": "Post-specific (see posts_detail); 1–15 years. Whole-time contractual appointment, subject to verification, security clearance and the Authority's Code of Conduct.",
+      "fee_note": "No fee stated — apply online via NJP or by email: CV + cover letter to jobs@pda.gov.pk with the Job ID in the subject.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-pda-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Pakistan Digital Authority (PDA), Government of Pakistan",
+      "posts_detail": [
+        {
+          "bps": "Grade-13",
+          "education": "Bachelor's degree in computer science, engineering, information systems, management or a related discipline; a Master's degree is preferred.",
+          "experience": "At least 12 years of progressively responsible professional experience; leadership of large-scale digital or technology programmes.",
+          "posts": 1,
+          "title": "Chief of GovTech Initiatives"
+        },
+        {
+          "bps": "Grade-13",
+          "education": "Bachelor's degree in public policy, law, economics, public administration, technology or a related discipline; a Master's degree is preferred.",
+          "experience": "At least 15 years of progressively responsible professional experience, including senior leadership responsibility; substantial record of developing digital, technology or data policy.",
+          "posts": 1,
+          "title": "Chief Policy Officer"
+        },
+        {
+          "bps": "Grade-13",
+          "education": "Bachelor's degree in communications, journalism, psychology, marketing, public relations, public policy or a related discipline; a Master's degree is preferred.",
+          "experience": "At least 12 years of progressively responsible professional experience; leadership of a communications, public affairs or marketing function.",
+          "posts": 1,
+          "title": "Chief of Strategic Communications"
+        },
+        {
+          "bps": "Grade-12",
+          "education": "Minimum Bachelor's degree in Public Policy, Public Administration, Management, Economics, Technology Policy, Information Technology, or a related discipline from an HEC-recognised university; Master's degree preferred.",
+          "experience": "Minimum 12 years of progressively responsible professional experience in strategic planning, policy coordination, programme management, digital transformation, or large-scale public-sector initiatives.",
+          "posts": 1,
+          "title": "Executive Director – National Alignment & Coordination"
+        },
+        {
+          "bps": "Grade-11",
+          "education": "Bachelor's or Master's degree in Computer Science, Software Engineering, Information Systems, or related field.",
+          "experience": "10–12 years of experience in enterprise architecture, digital platform governance, or interoperability frameworks.",
+          "posts": 1,
+          "title": "Director – Interoperability & Standards"
+        },
+        {
+          "bps": "Grade-11",
+          "education": "Bachelor's degree in Education, Public Policy, Economics, Social Sciences, Information Systems, Computer Science or a related discipline; a relevant master's degree is preferred.",
+          "experience": "At least 10 years of relevant professional experience, including at least 3 years leading a multidisciplinary team, programme or substantial workstream; must have led at least one technology-enabled education initiative.",
+          "posts": 1,
+          "title": "Director – National Digital Innovation Lab (Education)"
+        },
+        {
+          "bps": "Grade-10",
+          "education": "Bachelor's degree in Business, Computer Science, Software Engineering, or a related field.",
+          "experience": "8+ years of proven experience as a Product Manager in a technology-focused company; experience in digital product development, preferably within a government or public-sector context.",
+          "posts": 1,
+          "title": "Product Manager"
+        },
+        {
+          "bps": "Grade-6",
+          "education": "Minimum Bachelor's degree in Public Policy, Business Administration, International Relations, Communications, Management, or a related discipline from an HEC-recognised university.",
+          "experience": "Minimum 1 year of relevant professional experience in stakeholder coordination, partnership management, project coordination, communications, or related functions.",
+          "posts": 1,
+          "title": "Stakeholder Coordination Officer"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://www.njp.gov.pk/jobs/10730",
+      "status": "open",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Chief, Director, Product Manager & Coordination posts — Pakistan Digital Authority (8 contract posts, Islamabad)",
+      "total_posts": 8,
+      "verify_flags": [
+        "Closing 15 Dec 2026 per the NJP listings (10730–10737, 'Available Till Dec 15, 2026'); the PDA careers page / email route is reported as 16 Dec by aggregators — NJP date used.",
+        "Grades per the NJP listing summaries; qualifications and experience read from the official NJP detail pages (10730–10737).",
+        "Education level mapped to bachelor14 (lower) per the seed rule — Bachelor's is the stated minimum for every post."
+      ]
     }
   ],
   "meta": {
     "app": "Naukri Check",
-    "data_version": 12,
-    "generated": "2026-11-30",
+    "data_version": 13,
+    "generated": "2026-12-03",
     "hosting": "This file is bundled in the app as an asset AND hosted at a remote URL (GitHub Pages) so new ads can be added without an app rebuild. The app uses whichever copy has the higher data_version.",
-    "note": "Seed data researched 2026-11-03 from official portals and independent full readings of the official advertisements. Every record carries its source_url. Fields the advertisement did not state are null and the app must display 'Not stated in the ad' — never guess. Records flagged in verify_flags must be re-checked against the official PDF by the editor before the next data_version. v2 (2026-11-07) adds the 48 FPSC Consolidated Advertisement No. 04/2026 records, read from the official FPSC PDF only (https://www.fpsc.gov.pk/uploads/content/1793976822925_consolidated-advertisement-04-2026.pdf). Correction 2026-11-07: the three vacancy counts left null in v2 (F.4-189, F.4-193, F.4-212) were resolved by visual reading of the official PDF page images (pages 10, 11, 18): 1, 1 and 2 - FPSC Ad 04/2026 total is now 278 posts. No other record changed; data_version stays 2 (v2 not yet consumed by any build). v3 (2026-11-08): scholarships[] populated for the first time — 13 records (3 open, 10 closed/annual cycles), every record verified by Muse against its official source page only (HEC, SEF, SEEF, BEEF, USEFP, Campus France, EACEA, Chevening, Türkiye Burslari, Australia Awards); no deadlines or amounts invented — where the official page states no closing date the field is null and cycle_note explains the annual rhythm. Jobs data unchanged from v2. v4 (2026-11-09): CSS 2027 written-exam notice confirmed from the official FPSC PDF (fee Rs 2,200, test from 27 Jan 2027, age 21-30 on 31 Dec 2026) — record now open; 9 new job records verified from official sources only: 3 ETEA (PHC Abbottabad Judicial Assistant, LG&RDD KP 11 posts, EPA KP 6 posts) and 6 NJP drives (NHMP 94, Navy civilian 69, Bait-ul-Mal 125, Ministry of Planning 77, Marine Fisheries 4, NASTP 14) — 383 NJP posts; scholarships: HEC US-Pakistan Knowledge Corridor PhD 2027 added (Fall intake closes 30 Mar 2027), SEF SSESP 2026-27 moved to closed (cycle ended 28 Feb 2026). PPSC Advertisement No. 12/2026 (PMS/CCE) NOT added — ppsc.gop.pk was unreachable from the browser and curl on 2026-11-09; retry at the next watch. National Grid Pakistan drive NOT added — not found on NJP. v5 (2026-11-11, DRAFT — publish only after midnight 11 Nov 2026 / Thu 12 Nov morning, once CCE + Railways Balochistan quota have actually closed): SPSC CCE-2026 (closing 11 Nov 2026, screening test Sat 28 Nov 2026) and Pakistan Railways Balochistan quota (closing 11 Nov 2026, 829 posts) moved from jobs[] to recently_closed[] with status closed — full records preserved, including CCE test_date/test_info so the Tracker still shows the 28 Nov screening. Open jobs 67 -> 65. PPSC Advertisement No. 12/2026 (PMS/CCE, 48 BS-17 posts, closing 30 Nov 2026) STILL NOT added — ppsc.gop.pk still only shows the stale 1 Mar 2026 crawl (checked 11 Nov 2026); 8 aggregators now agree on the ad text but seed policy needs the official PDF; retry at the Thu 12 Nov watch. NOT moved yet (still open until midnight of their closing dates): NJP NHMP (94 posts) and Navy civilian (69 posts), both closing 12 Nov 2026 — move them in v6 at the Thu watch. v6 (2026-11-12): SPSC Consolidated Ad 07/2026 added (36 posts / 68 vacancies, closing 14 Dec 2026) — read from the official PDF, every count/age visually verified. 9 new ETEA records (Khyber SCJ 14 posts, KP-RIISP Database Developer 2, Dir Lower DSJ 22, DHO Kohistan Lower 26, Karak SCJ 8, KGMC/MTI 48, Conservator Malakand 1, Chitral DSJ 8, Bannu SCJ 5) and 4 new NTS records (FESCO JE/SDO 5, GEPCO Balochistan quota 5, Hub & Spoke SZMC 15, DSJ Hyderabad 4) — all from the official ETEA/NTS advertisements. KPEF Merit-cum-Inaffordability Scholarship 2026–27 added (closing 31 Dec 2026, verified on the official KPEF page). Corrections: NTS Dadu courts closing 15 Nov -> 16 Nov 2026 (official NTS project page); ZamungKor corrigendum INF(P) 5421/26 confirms PST Teacher age 21-35 and closing 20 Nov 2026 (no change). FPSC: Ad 04/2026 still the latest (checked live 12 Nov 2026); no corrigendum/test schedule for it; an unconfirmed 'CORRIGENDUM to Public Notice: CSS-CE-2027' seen once in the FPSC homepage notices popup — re-check next watch. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable from curl, text fetch (stale 1 Mar 2026 crawl only) AND live browser (ERR_CONNECTION_RESET, 5 attempts 10:37-10:42 PKT 12 Nov 2026); retry next watch. Honhaar Scholarship Phase IV NOT added — portal unreachable (ERR_CONNECTION_RESET, 3 tries 12 Nov 2026) and aggregator dates conflict (9 Nov vs 19 Nov); re-check next watch. NJP NHMP (94 posts) and Navy civilian (69 posts) close TODAY 12 Nov 2026 — NOT moved yet: closing date has not passed (applications open until midnight); move at the Mon 16 Nov watch. Open jobs 65 -> 79. Scholarships 14 -> 15 (4 open). v7 (2026-11-13): NJP NHMP (94 posts, Balochistan quota) and Pakistan Navy civilian (69 posts, Balochistan quota), both closing 12 Nov 2026, moved from jobs[] to recently_closed[] with status closed — full records preserved. Open jobs 79 -> 77. v8 (2026-11-16): SPSC CCE-2026 REOPENED — Corrigendum Ad 08/2026 (13 Nov) extends closing to 23 Nov 2026 and revises the age reckoning date to 23 Oct 2026 (record moved back from recently_closed to open). 5 records closed 15 Nov moved to recently_closed (ETEA PHC Abbottabad, NJP Marine Fisheries, ETEA KGMC/MTI, ETEA Conservator Malakand, NTS Hub & Spoke SZMC — its 29 Nov test date removed, unconfirmed on NTS pages). NJP Planning (77 posts) closing extended to 18 Nov 2026. FPSC Ad 04/2026 syllabus issued 11 Nov 2026 (URL on all 48 records); no Ad 05/2026. CSS 2027: corrigendum dated 14 Nov 2026 exists on FPSC Latest News, contents unread — re-check next watch. New: ETEA DC Dir Upper Patwari (2, closes 30 Nov), ETEA Khyber College of Dentistry (22 post types, closes 10 Dec; Clinical Technologist Pathology removed by 10 Nov corrigendum), NTS Sahiwal Institute of Cardiology (33, closes 4 Dec), NTS PAC Kamra Batch-E-2026 (94, closes 30 Nov), NJP Planning FBS/PCO (67, closes 27 Nov), NJP NTISB Assistant (1, closes 30 Nov), NJP PM Office (2, closes 29 Nov). Scholarship: HEC Balochistan & erstwhile FATA Phase-III Batch-V added (closes 14 Dec 2026, verified on official HEC page). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (7 attempts, ERR_CONNECTION_RESET); Honhaar Phase IV — official portal unreachable, reported 19 Nov deadline unverified. NOT moved yet (close today 16 Nov, open until midnight): NTS Dadu courts, NJP Bait-ul-Mal. Open jobs 77 -> 80; scholarships 15 -> 16 (5 open). v9 (2026-11-19): moved to recently_closed: nts-dadu-courts-2026, njp-baitulmal-2026, njp-planning-2026 (closing dates passed; NTS Dadu confirmed on the official NTS list, Bait-ul-Mal and Planning listings expired/removed from the NJP live list with no extension shown). New ETEA records, all read from the official ETEA ad images: DG Fisheries KP (36 posts, minority quota, closes 10 Dec), Senior Civil Judge Peshawar — Process Server (6, closes 15 Dec), District & Sessions Judge Torghar (5, closes 15 Dec). New NTS: Health & Population Department Punjab (527 posts, lump sum, no BPS, closes 30 Nov; portal shows max age 40, ad shows 35 — ad used). New NJP/FPSC: FPSC Secretariat ministerial posts, Balochistan quota (3, closes 20 Nov 2026 — NJP deadline; PID(I)4217/26 unverified, left out); Pakistan Tobacco Board LDC (1, closes 1 Dec). New NJP drives verified from NJP detail pages: NationalGrid (41 posts, closes 23 Nov), Pakistan Sports Board (11, closes 23 Nov), PCSIR (9, closes 20 Nov), Engineering Development Board Analyst (lump-sum, closes 23 Nov), Institute of Strategic Studies Director Administration (closes 23 Nov), Wafaqi Mohtasib Chowkidar (closes 23 Nov; age discrepancy flagged), Pakistan Reinsurance Company Executive Director Underwriting (closes 26 Nov), Ignite Manager Corporate Finance (closes 27 Nov), Assistant Director BPS-17, Government of Pakistan (2, closes 20 Nov; department not named on NJP — NOT attributed to PBS). NOT added: Junior Auditors BPS-11 (39 posts, CGA, closes 19 Nov 2026) — the NJP detail page states no education/qualification at all, so no usable eligibility record; noted for the record only. HEC note: GRE Training under the US-Pakistan Knowledge Corridor opened 17 Nov 2026, closes 13 Dec 2026 (the PhD scholarship itself still closes 30 Mar 2027). FPSC: Ad 04/2026 still the latest, no Ad 05/2026 (checked 19 Nov); CSS-CE-2027 corrigendum dated 14 Nov 2026 NOT found on fpsc.gov.pk after a thorough check — closing 25 Nov 2026 and test 27 Jan 2027 unchanged. SPSC Ad 07/2026 unchanged (closes 14 Dec). NTS: FESCO/GEPCO test 12 Dec 2026 already in the seed; STS EPI Vaccinators still open to 30 Nov 2026. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk timed out on 4 browser attempts, official PDF still unread; Honhaar Phase IV — official portal timed out on 4 attempts, reported 19 Nov deadline unverified from the portal. All NJP live-list drives seen on 19 Nov were verified from their detail pages and added above; the 'PBS Assistant Director BPS-17, closes 22 Nov' hint was WRONG — no PBS posting exists on NJP, only an unnamed 'Government of Pakistan' Assistant Director (2 posts, closes 20 Nov), added as such. Open jobs 80 -> 92; scholarships 16 (5 open). v10 (2026-11-23): 10 records closed 20 Nov 2026 moved to recently_closed (STS SMICS; ETEA ZamungKor, PHC, LG&RD, EPA, Chitral DSJ; NJP NASTP, PCSIR, Assistant Director BPS-17; FPSC Secretariat Balochistan). NJP Wafaqi Mohtasib Chowkidar closing corrected 23 Nov -> 24 Nov 2026 (live NJP list). NTS FESCO/GEPCO 12 Dec 2026 test date REMOVED — not confirmed on NTS project pages. NJP NTISB Assistant PPS-05 grade confirmed on live NJP list. FPSC: no Ad 05/2026 (checked 23 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found after re-check; no test schedule for Ad 04/2026. SPSC Ad 07/2026 unchanged (closes 14 Dec); Ad 08/26 (CCE) closes 23 Nov 2026. Scholarships: PEEF Master FATA 2026-27 added (closes 30 Dec 2026, official ad INF(P) 5548/26); HEC Chinese Government Scholarship 2027-28 added (61 seats, closes 5 Jan 2027, verified on hec.gov.pk). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 3 browser attempts + curl timeout); Honhaar Phase IV — portal DNS-unreachable, 19 Nov deadline only via aggregators; ETEA Forest Research Assistant — not on etea.online table (aggregator hint only; etea.edu.pk/pdf/forest2026.pdf is an unrelated old notice); PEEF Inter/Graduation KP — closed 15 Nov, official ad not read. Records closing TODAY 23 Nov 2026 (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid, Sports Board, EDB Analyst, ISSI Director Administration) stay open until midnight — move at the Thu 26 Nov watch. New records added from the official NJP detail pages and the official NTS project page/advertisement: Karachi Port Trust (33 posts, 50 vacancies, closes 25 Nov); Controller General of Accounts SAP/IT posts (9 posts, 10 vacancies, closes 28 Nov); Pakistan Reinsurance Company Chief Medical Officer (Consultant, closes 6 Dec); Managing Director Daanish Schools Authority, SPPS-I (closes 6 Dec); NTS District & Sessions Judge Tando Muhammad Khan (Junior Clerk + Bailiff, closes 7 Dec per the NTS page — the ad itself says 10 Dec, flagged). Open jobs 92 -> 87; recently_closed 16 -> 26; scholarships 16 -> 18 (7 open). v11 (2026-11-26): 61 records closed 23-25 Nov 2026 moved to recently_closed (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid/Sports Board/EDB/ISSI, Wafaqi Mohtasib Chowkidar, CSS-2027, STS Ghotki courts, ETEA Karak SCJ, NTS Hyderabad courts, KPT PID K.1448/26). FPSC Ad 04/2026 written tests revised to commence 22 Dec 2026 (Public Notice F.1/4/2026-T&S-Coord., 18 Nov 2026); CSS-CE-2027 corrigendum (14 Nov) still not found on fpsc.gov.pk after 4th re-check (26 Nov). SPSC CCE-2026 screening test Sat 28 Nov 2026 confirmed with timetable (200 MCQs, 33% qualifying, centres + roll ranges added). FESCO closing corrected 23 -> 25 Nov 2026 (NTS detail page now shows 25 Nov). 6 new ETEA records read from official ad images: PIC-MTI (18 posts, 10 Dec), TESCO (12 posts, 10 Dec), DC Shangla Patwari (5, 15 Dec), Forest Dept R&D Research Assistant (2, 15 Dec), UET Mardan Lecturer (1, 10 Dec), DC Mardan Stenographer+Patwari (21, 10 Dec). NEW NJP drives added from official NJP detail pages: KPT PID K.1652/26 (11 posts, 35 vacancies, 7 Dec — a NEW drive, not the PID K.1448/26 drive that closed 25 Nov), Workers Welfare Fund (3 posts, 4 vacancies, 8 Dec), Finance Division Director General CDNS (SPPS-I, 6 Dec) and Director Operations + Assistant Director Strategy & Operations (5 Dec, separate record — different closing date), PSEB Manager Strategy & Partnerships (lump-sum, 10 Dec). NEW NTS projects added from official NTS detail pages + ad attachments: HSIU Punjab (12 posts, 150 vacancies, 9 Dec), Nawaz Sharif Cardiology Center Rawalpindi (4 posts, 7 vacancies, 12 Dec). NOT added: BFCON and JPMC on the NTS list are ADMISSIONS (nursing/DPT entrance), not job recruitments. FBS/PCO drive already in the seed in full; re-checked 26 Nov — no PTID/ad number is shown on its NJP detail pages. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_TIMED_OUT, repeated attempts 26 Nov); STS — sts.org.pk unreachable, EPI Vaccinators (30 Nov) unverified, no new STS ad confirmable. Scholarships unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 26 Nov 2026 (DHO Kohistan Lower, PRCL ED Underwriting) stay open until midnight — move at the next watch. Open jobs 26 -> 39; recently_closed 26 -> 87; scholarships 18. v12 (2026-11-30): 7 records closed 26-29 Nov 2026 moved to recently_closed (NTS UEP Trainee, NJP FBS/PCO, NJP Ignite Manager Corporate Finance, NJP CGA SAP, NJP PM Office MP, ETEA DHO Kohistan Lower, NJP PRCL ED Underwriting). 8 new records verified from official sources only: ETEA Livestock & Dairy Development (Research Wing) Driver + Naib Qasid (3, minority quota, closes 18 Dec; 27 Nov corrigendum removes Naib Qasid from ETEA screening — direct apply by 18 Dec); NTS NIMAR (MoIB Digital Communication Dept, 4 posts, closes 14 Dec, test tentative 20 Dec); NTS QATPL Management Trainee Officers (4, closes 18 Dec, test tentative 27 Dec); NJP PPIB Project Director Solar Works (1, closes 9 Dec); NJP Petroleum Division Energy Strategy & Technical Advisor + Legal Advisor (2, close 13 Dec); NJP Railways Director General Co-ordination MP-II (1, closes 12 Dec); NJP Frequency Allocation Board Elevator + VRF Technician (2, close 14 Dec); NJP PIMS Islamabad (45 posts, 183 vacancies, close 13 Dec). FPSC: no Ad 05/2026 (re-checked 30 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found (5th re-check). SPSC: no ad newer than 08/26; Ad 07/26 still the only open ad (closes 14 Dec); CCE-2026 screening test 28 Nov 2026 held, no new date announced. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 5 browser attempts + curl timeout, 30 Nov). Scholarships: unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 30 Nov 2026 (STS EPI Vaccinators, ETEA KP-RIISP, Dir Lower DSJ, Bannu SCJ, DC Dir Upper Patwari, NTS PAC Kamra, NTS Health & Population Punjab, NJP NTISB Assistant) stay open until midnight — move at the Thu 3 Dec watch. Open jobs 39 -> 40; recently_closed 87 -> 94; scholarships 18.",
+    "note": "Seed data researched 2026-11-03 from official portals and independent full readings of the official advertisements. Every record carries its source_url. Fields the advertisement did not state are null and the app must display 'Not stated in the ad' — never guess. Records flagged in verify_flags must be re-checked against the official PDF by the editor before the next data_version. v2 (2026-11-07) adds the 48 FPSC Consolidated Advertisement No. 04/2026 records, read from the official FPSC PDF only (https://www.fpsc.gov.pk/uploads/content/1793976822925_consolidated-advertisement-04-2026.pdf). Correction 2026-11-07: the three vacancy counts left null in v2 (F.4-189, F.4-193, F.4-212) were resolved by visual reading of the official PDF page images (pages 10, 11, 18): 1, 1 and 2 - FPSC Ad 04/2026 total is now 278 posts. No other record changed; data_version stays 2 (v2 not yet consumed by any build). v3 (2026-11-08): scholarships[] populated for the first time — 13 records (3 open, 10 closed/annual cycles), every record verified by Muse against its official source page only (HEC, SEF, SEEF, BEEF, USEFP, Campus France, EACEA, Chevening, Türkiye Burslari, Australia Awards); no deadlines or amounts invented — where the official page states no closing date the field is null and cycle_note explains the annual rhythm. Jobs data unchanged from v2. v4 (2026-11-09): CSS 2027 written-exam notice confirmed from the official FPSC PDF (fee Rs 2,200, test from 27 Jan 2027, age 21-30 on 31 Dec 2026) — record now open; 9 new job records verified from official sources only: 3 ETEA (PHC Abbottabad Judicial Assistant, LG&RDD KP 11 posts, EPA KP 6 posts) and 6 NJP drives (NHMP 94, Navy civilian 69, Bait-ul-Mal 125, Ministry of Planning 77, Marine Fisheries 4, NASTP 14) — 383 NJP posts; scholarships: HEC US-Pakistan Knowledge Corridor PhD 2027 added (Fall intake closes 30 Mar 2027), SEF SSESP 2026-27 moved to closed (cycle ended 28 Feb 2026). PPSC Advertisement No. 12/2026 (PMS/CCE) NOT added — ppsc.gop.pk was unreachable from the browser and curl on 2026-11-09; retry at the next watch. National Grid Pakistan drive NOT added — not found on NJP. v5 (2026-11-11, DRAFT — publish only after midnight 11 Nov 2026 / Thu 12 Nov morning, once CCE + Railways Balochistan quota have actually closed): SPSC CCE-2026 (closing 11 Nov 2026, screening test Sat 28 Nov 2026) and Pakistan Railways Balochistan quota (closing 11 Nov 2026, 829 posts) moved from jobs[] to recently_closed[] with status closed — full records preserved, including CCE test_date/test_info so the Tracker still shows the 28 Nov screening. Open jobs 67 -> 65. PPSC Advertisement No. 12/2026 (PMS/CCE, 48 BS-17 posts, closing 30 Nov 2026) STILL NOT added — ppsc.gop.pk still only shows the stale 1 Mar 2026 crawl (checked 11 Nov 2026); 8 aggregators now agree on the ad text but seed policy needs the official PDF; retry at the Thu 12 Nov watch. NOT moved yet (still open until midnight of their closing dates): NJP NHMP (94 posts) and Navy civilian (69 posts), both closing 12 Nov 2026 — move them in v6 at the Thu watch. v6 (2026-11-12): SPSC Consolidated Ad 07/2026 added (36 posts / 68 vacancies, closing 14 Dec 2026) — read from the official PDF, every count/age visually verified. 9 new ETEA records (Khyber SCJ 14 posts, KP-RIISP Database Developer 2, Dir Lower DSJ 22, DHO Kohistan Lower 26, Karak SCJ 8, KGMC/MTI 48, Conservator Malakand 1, Chitral DSJ 8, Bannu SCJ 5) and 4 new NTS records (FESCO JE/SDO 5, GEPCO Balochistan quota 5, Hub & Spoke SZMC 15, DSJ Hyderabad 4) — all from the official ETEA/NTS advertisements. KPEF Merit-cum-Inaffordability Scholarship 2026–27 added (closing 31 Dec 2026, verified on the official KPEF page). Corrections: NTS Dadu courts closing 15 Nov -> 16 Nov 2026 (official NTS project page); ZamungKor corrigendum INF(P) 5421/26 confirms PST Teacher age 21-35 and closing 20 Nov 2026 (no change). FPSC: Ad 04/2026 still the latest (checked live 12 Nov 2026); no corrigendum/test schedule for it; an unconfirmed 'CORRIGENDUM to Public Notice: CSS-CE-2027' seen once in the FPSC homepage notices popup — re-check next watch. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable from curl, text fetch (stale 1 Mar 2026 crawl only) AND live browser (ERR_CONNECTION_RESET, 5 attempts 10:37-10:42 PKT 12 Nov 2026); retry next watch. Honhaar Scholarship Phase IV NOT added — portal unreachable (ERR_CONNECTION_RESET, 3 tries 12 Nov 2026) and aggregator dates conflict (9 Nov vs 19 Nov); re-check next watch. NJP NHMP (94 posts) and Navy civilian (69 posts) close TODAY 12 Nov 2026 — NOT moved yet: closing date has not passed (applications open until midnight); move at the Mon 16 Nov watch. Open jobs 65 -> 79. Scholarships 14 -> 15 (4 open). v7 (2026-11-13): NJP NHMP (94 posts, Balochistan quota) and Pakistan Navy civilian (69 posts, Balochistan quota), both closing 12 Nov 2026, moved from jobs[] to recently_closed[] with status closed — full records preserved. Open jobs 79 -> 77. v8 (2026-11-16): SPSC CCE-2026 REOPENED — Corrigendum Ad 08/2026 (13 Nov) extends closing to 23 Nov 2026 and revises the age reckoning date to 23 Oct 2026 (record moved back from recently_closed to open). 5 records closed 15 Nov moved to recently_closed (ETEA PHC Abbottabad, NJP Marine Fisheries, ETEA KGMC/MTI, ETEA Conservator Malakand, NTS Hub & Spoke SZMC — its 29 Nov test date removed, unconfirmed on NTS pages). NJP Planning (77 posts) closing extended to 18 Nov 2026. FPSC Ad 04/2026 syllabus issued 11 Nov 2026 (URL on all 48 records); no Ad 05/2026. CSS 2027: corrigendum dated 14 Nov 2026 exists on FPSC Latest News, contents unread — re-check next watch. New: ETEA DC Dir Upper Patwari (2, closes 30 Nov), ETEA Khyber College of Dentistry (22 post types, closes 10 Dec; Clinical Technologist Pathology removed by 10 Nov corrigendum), NTS Sahiwal Institute of Cardiology (33, closes 4 Dec), NTS PAC Kamra Batch-E-2026 (94, closes 30 Nov), NJP Planning FBS/PCO (67, closes 27 Nov), NJP NTISB Assistant (1, closes 30 Nov), NJP PM Office (2, closes 29 Nov). Scholarship: HEC Balochistan & erstwhile FATA Phase-III Batch-V added (closes 14 Dec 2026, verified on official HEC page). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (7 attempts, ERR_CONNECTION_RESET); Honhaar Phase IV — official portal unreachable, reported 19 Nov deadline unverified. NOT moved yet (close today 16 Nov, open until midnight): NTS Dadu courts, NJP Bait-ul-Mal. Open jobs 77 -> 80; scholarships 15 -> 16 (5 open). v9 (2026-11-19): moved to recently_closed: nts-dadu-courts-2026, njp-baitulmal-2026, njp-planning-2026 (closing dates passed; NTS Dadu confirmed on the official NTS list, Bait-ul-Mal and Planning listings expired/removed from the NJP live list with no extension shown). New ETEA records, all read from the official ETEA ad images: DG Fisheries KP (36 posts, minority quota, closes 10 Dec), Senior Civil Judge Peshawar — Process Server (6, closes 15 Dec), District & Sessions Judge Torghar (5, closes 15 Dec). New NTS: Health & Population Department Punjab (527 posts, lump sum, no BPS, closes 30 Nov; portal shows max age 40, ad shows 35 — ad used). New NJP/FPSC: FPSC Secretariat ministerial posts, Balochistan quota (3, closes 20 Nov 2026 — NJP deadline; PID(I)4217/26 unverified, left out); Pakistan Tobacco Board LDC (1, closes 1 Dec). New NJP drives verified from NJP detail pages: NationalGrid (41 posts, closes 23 Nov), Pakistan Sports Board (11, closes 23 Nov), PCSIR (9, closes 20 Nov), Engineering Development Board Analyst (lump-sum, closes 23 Nov), Institute of Strategic Studies Director Administration (closes 23 Nov), Wafaqi Mohtasib Chowkidar (closes 23 Nov; age discrepancy flagged), Pakistan Reinsurance Company Executive Director Underwriting (closes 26 Nov), Ignite Manager Corporate Finance (closes 27 Nov), Assistant Director BPS-17, Government of Pakistan (2, closes 20 Nov; department not named on NJP — NOT attributed to PBS). NOT added: Junior Auditors BPS-11 (39 posts, CGA, closes 19 Nov 2026) — the NJP detail page states no education/qualification at all, so no usable eligibility record; noted for the record only. HEC note: GRE Training under the US-Pakistan Knowledge Corridor opened 17 Nov 2026, closes 13 Dec 2026 (the PhD scholarship itself still closes 30 Mar 2027). FPSC: Ad 04/2026 still the latest, no Ad 05/2026 (checked 19 Nov); CSS-CE-2027 corrigendum dated 14 Nov 2026 NOT found on fpsc.gov.pk after a thorough check — closing 25 Nov 2026 and test 27 Jan 2027 unchanged. SPSC Ad 07/2026 unchanged (closes 14 Dec). NTS: FESCO/GEPCO test 12 Dec 2026 already in the seed; STS EPI Vaccinators still open to 30 Nov 2026. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk timed out on 4 browser attempts, official PDF still unread; Honhaar Phase IV — official portal timed out on 4 attempts, reported 19 Nov deadline unverified from the portal. All NJP live-list drives seen on 19 Nov were verified from their detail pages and added above; the 'PBS Assistant Director BPS-17, closes 22 Nov' hint was WRONG — no PBS posting exists on NJP, only an unnamed 'Government of Pakistan' Assistant Director (2 posts, closes 20 Nov), added as such. Open jobs 80 -> 92; scholarships 16 (5 open). v10 (2026-11-23): 10 records closed 20 Nov 2026 moved to recently_closed (STS SMICS; ETEA ZamungKor, PHC, LG&RD, EPA, Chitral DSJ; NJP NASTP, PCSIR, Assistant Director BPS-17; FPSC Secretariat Balochistan). NJP Wafaqi Mohtasib Chowkidar closing corrected 23 Nov -> 24 Nov 2026 (live NJP list). NTS FESCO/GEPCO 12 Dec 2026 test date REMOVED — not confirmed on NTS project pages. NJP NTISB Assistant PPS-05 grade confirmed on live NJP list. FPSC: no Ad 05/2026 (checked 23 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found after re-check; no test schedule for Ad 04/2026. SPSC Ad 07/2026 unchanged (closes 14 Dec); Ad 08/26 (CCE) closes 23 Nov 2026. Scholarships: PEEF Master FATA 2026-27 added (closes 30 Dec 2026, official ad INF(P) 5548/26); HEC Chinese Government Scholarship 2027-28 added (61 seats, closes 5 Jan 2027, verified on hec.gov.pk). NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 3 browser attempts + curl timeout); Honhaar Phase IV — portal DNS-unreachable, 19 Nov deadline only via aggregators; ETEA Forest Research Assistant — not on etea.online table (aggregator hint only; etea.edu.pk/pdf/forest2026.pdf is an unrelated old notice); PEEF Inter/Graduation KP — closed 15 Nov, official ad not read. Records closing TODAY 23 Nov 2026 (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid, Sports Board, EDB Analyst, ISSI Director Administration) stay open until midnight — move at the Thu 26 Nov watch. New records added from the official NJP detail pages and the official NTS project page/advertisement: Karachi Port Trust (33 posts, 50 vacancies, closes 25 Nov); Controller General of Accounts SAP/IT posts (9 posts, 10 vacancies, closes 28 Nov); Pakistan Reinsurance Company Chief Medical Officer (Consultant, closes 6 Dec); Managing Director Daanish Schools Authority, SPPS-I (closes 6 Dec); NTS District & Sessions Judge Tando Muhammad Khan (Junior Clerk + Bailiff, closes 7 Dec per the NTS page — the ad itself says 10 Dec, flagged). Open jobs 92 -> 87; recently_closed 16 -> 26; scholarships 16 -> 18 (7 open). v11 (2026-11-26): 61 records closed 23-25 Nov 2026 moved to recently_closed (48 FPSC Ad 04/2026, SPSC CCE-2026, NTS FESCO/GEPCO, NJP NationalGrid/Sports Board/EDB/ISSI, Wafaqi Mohtasib Chowkidar, CSS-2027, STS Ghotki courts, ETEA Karak SCJ, NTS Hyderabad courts, KPT PID K.1448/26). FPSC Ad 04/2026 written tests revised to commence 22 Dec 2026 (Public Notice F.1/4/2026-T&S-Coord., 18 Nov 2026); CSS-CE-2027 corrigendum (14 Nov) still not found on fpsc.gov.pk after 4th re-check (26 Nov). SPSC CCE-2026 screening test Sat 28 Nov 2026 confirmed with timetable (200 MCQs, 33% qualifying, centres + roll ranges added). FESCO closing corrected 23 -> 25 Nov 2026 (NTS detail page now shows 25 Nov). 6 new ETEA records read from official ad images: PIC-MTI (18 posts, 10 Dec), TESCO (12 posts, 10 Dec), DC Shangla Patwari (5, 15 Dec), Forest Dept R&D Research Assistant (2, 15 Dec), UET Mardan Lecturer (1, 10 Dec), DC Mardan Stenographer+Patwari (21, 10 Dec). NEW NJP drives added from official NJP detail pages: KPT PID K.1652/26 (11 posts, 35 vacancies, 7 Dec — a NEW drive, not the PID K.1448/26 drive that closed 25 Nov), Workers Welfare Fund (3 posts, 4 vacancies, 8 Dec), Finance Division Director General CDNS (SPPS-I, 6 Dec) and Director Operations + Assistant Director Strategy & Operations (5 Dec, separate record — different closing date), PSEB Manager Strategy & Partnerships (lump-sum, 10 Dec). NEW NTS projects added from official NTS detail pages + ad attachments: HSIU Punjab (12 posts, 150 vacancies, 9 Dec), Nawaz Sharif Cardiology Center Rawalpindi (4 posts, 7 vacancies, 12 Dec). NOT added: BFCON and JPMC on the NTS list are ADMISSIONS (nursing/DPT entrance), not job recruitments. FBS/PCO drive already in the seed in full; re-checked 26 Nov — no PTID/ad number is shown on its NJP detail pages. NOT added: PPSC Ad 12/2026 — ppsc.gop.pk unreachable again (ERR_TIMED_OUT, repeated attempts 26 Nov); STS — sts.org.pk unreachable, EPI Vaccinators (30 Nov) unverified, no new STS ad confirmable. Scholarships unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 26 Nov 2026 (DHO Kohistan Lower, PRCL ED Underwriting) stay open until midnight — move at the next watch. Open jobs 26 -> 39; recently_closed 26 -> 87; scholarships 18. v12 (2026-11-30): 7 records closed 26-29 Nov 2026 moved to recently_closed (NTS UEP Trainee, NJP FBS/PCO, NJP Ignite Manager Corporate Finance, NJP CGA SAP, NJP PM Office MP, ETEA DHO Kohistan Lower, NJP PRCL ED Underwriting). 8 new records verified from official sources only: ETEA Livestock & Dairy Development (Research Wing) Driver + Naib Qasid (3, minority quota, closes 18 Dec; 27 Nov corrigendum removes Naib Qasid from ETEA screening — direct apply by 18 Dec); NTS NIMAR (MoIB Digital Communication Dept, 4 posts, closes 14 Dec, test tentative 20 Dec); NTS QATPL Management Trainee Officers (4, closes 18 Dec, test tentative 27 Dec); NJP PPIB Project Director Solar Works (1, closes 9 Dec); NJP Petroleum Division Energy Strategy & Technical Advisor + Legal Advisor (2, close 13 Dec); NJP Railways Director General Co-ordination MP-II (1, closes 12 Dec); NJP Frequency Allocation Board Elevator + VRF Technician (2, close 14 Dec); NJP PIMS Islamabad (45 posts, 183 vacancies, close 13 Dec). FPSC: no Ad 05/2026 (re-checked 30 Nov); CSS-CE-2027 corrigendum (14 Nov) still not found (5th re-check). SPSC: no ad newer than 08/26; Ad 07/26 still the only open ad (closes 14 Dec); CCE-2026 screening test 28 Nov 2026 held, no new date announced. PPSC Ad 12/2026 STILL NOT added — ppsc.gop.pk unreachable again (ERR_CONNECTION_RESET, 5 browser attempts + curl timeout, 30 Nov). Scholarships: unchanged (7 open; earliest closing HEC Balochistan/FATA Batch-V, 14 Dec 2026). Records closing TODAY 30 Nov 2026 (STS EPI Vaccinators, ETEA KP-RIISP, Dir Lower DSJ, Bannu SCJ, DC Dir Upper Patwari, NTS PAC Kamra, NTS Health & Population Punjab, NJP NTISB Assistant) stay open until midnight — move at the Thu 3 Dec watch. Open jobs 39 -> 40; recently_closed 87 -> 94; scholarships 18.\n\nv13 (2026-12-03): 9 records closed 30 Nov–1 Dec 2026 moved to recently_closed (STS EPI Vaccinators; ETEA KP-RIISP Database Developer, Dir Lower DSJ, Bannu SCJ, DC Dir Upper Patwari; NTS PAC Kamra Batch-E-2026; NTS Health & Population Punjab — tentative test date 12 Dec 2026 preserved, single-source 'cancelled' claim flagged unverified; NJP NTISB Assistant; NJP Pakistan Tobacco Board LDC — NJP listing shows 'Expired'). 33 new FPSC records from the official Ad 4A/2026 (10 cases, 16 posts, BASIP) and Ad 4B/2026 (23 cases, 213 posts, Balochistan quota) PDFs, both closing 14 Dec 2026. New: NTS PSCA Police Communication Officer (294 posts, closes 15 Dec) from the official PSCA PDF; ETEA Senior Civil Judge Charsadda Process Server (3 posts, closes 31 Dec) from the official ad image; NJP Pakistan Digital Authority (8 contract posts, closes 15 Dec) from the official NJP detail pages 10730–10737. Scholarship: HEC Allama Muhammad Iqbal USEP added (160 seats, closes 31 Dec 2026 — deadline/seats per HEC's official LinkedIn announcement; HEC page prints neither). SPSC CCE-2026 screening result announced 2 Dec 2026 (Public Notice No.PSC/EXAM(S.S)/2026/514); CSS-CE-2027 hard-copy deadline 4 Dec 2026 added. ETEA Livestock corrigendum and KCD Pathology removal were already in the seed — no change. NOT added: SPSC Ad 09/2026 (ASI, 2,285 posts) — not on spsc.gov.pk (official advertisements page lists only up to adv-08-2026); PPSC Ad 12/2026 (closed 30 Nov, official PDF still unread — site unreachable) and Ad 13/2026 (aggregator reports only); STS Agriculture Field Assistant (635) and District Courts Benazirabad (37) — not verifiable on the official STS portal (apply.sts.net.pk is JS-only; sts.org.pk lists only EPI Vaccinators); PSCA direct-hire ad (26 Nov 2026, 68 posts, closes 14 Dec) applies via hr.psca.gop.pk, not NTS — candidate for next watch. FPSC CSS corrigendum (14 Nov) still not found (6th re-check). Open jobs 40 -> 67; recently_closed 94 -> 103; scholarships 18 -> 19 (8 open).",
     "optional_fields_note": "Every job record may also carry test_date, syllabus and result_info (null until announced). The app must display and alert on these when they appear in a data update, and ignore them gracefully while null."
   },
   "recently_closed": [
@@ -6088,7 +6940,7 @@
       "fee_pkr": 2200,
       "gender": "Per CSS rules",
       "id": "fpsc-css-2027",
-      "last_updated": "2026-11-26",
+      "last_updated": "2026-12-03",
       "organization": "Federal Public Service Commission",
       "result_info": null,
       "source_url": "https://www.fpsc.gov.pk/uploads/content/1794127244067_CSS_2027_Advertisement.pdf",
@@ -6104,7 +6956,7 @@
         "Re-checked 23 Nov 2026: the 'CORRIGENDUM to Public Notice: CSS-CE-2027' dated 14 Nov 2026 STILL could not be found on fpsc.gov.pk (Jobs/CSS section and site search for 'CORRIGENDUM' / 'CSS-CE-2027' return no CSS item) — closing date (25 Nov 2026) and test date (27 Jan 2027) unchanged.",
         "Re-checked 26 Nov 2026: the 'CORRIGENDUM to Public Notice: CSS-CE-2027' dated 14 Nov 2026 STILL could not be found on fpsc.gov.pk (site search for 'CORRIGENDUM' returns no results; the CSS section lists only the original Public Notice) — closing date (25 Nov 2026) and written test from 27 Jan 2027 unchanged."
       ],
-      "test_info": "Written examination tentatively from Wednesday 27 January 2027 in 19 cities, under the CSS Competitive Examination Rules, 2019. Admission Certificates will be uploaded on fpsc.gov.pk by 8 January 2027."
+      "test_info": "Written examination tentatively from Wednesday 27 January 2027 in 19 cities, under the CSS Competitive Examination Rules, 2019. Admission Certificates will be uploaded on fpsc.gov.pk by 8 January 2027. Signed hard copy with attested documents must reach FPSC by 4 Dec 2026 (Public Notice No. F.2/1/2026-CE, 8 Nov 2026)."
     },
     {
       "adv_date": "2026-11-06",
@@ -8274,9 +9126,9 @@
       "fee_pkr": 1000,
       "gender": "Male, female, minority and differently-abled candidates",
       "id": "spsc-cce-2026",
-      "last_updated": "2026-11-26",
+      "last_updated": "2026-12-03",
       "organization": "Government of Sindh (various departments)",
-      "result_info": null,
+      "result_info": "Screening test result announced 2 Dec 2026 — Public Notice No.PSC/EXAM(S.S)/2026/514: candidates declared qualified in the Screening Test (qualified-candidates list published on spsc.gov.pk: https://spsc.gov.pk/written-result/Dec2026/Screening_CCE-2026.pdf).",
       "source_url": "https://spsc.gov.pk/advertisement/2026/adv-08-2026.pdf",
       "status": "closed",
       "syllabus": null,
@@ -8903,6 +9755,674 @@
         "Grades are BPS equivalents of KPT PS grades (e.g. BPS-15 = KPT PS-08) per the NJP detail pages.",
         "Detail pages: njp.gov.pk/jobs/10472 to /jobs/10504."
       ]
+    },
+    {
+      "adv_date": "2026-11-01",
+      "adv_no": "INF/KRY/4871/2026",
+      "age": {
+        "max_effective": 28,
+        "max_printed": 28,
+        "min": 18,
+        "note": "Relaxation per Government of Sindh policy."
+      },
+      "apply_url": "https://sts.org.pk/online-form-vaccinator.aspx?id=2234",
+      "body": "STS_PK",
+      "bps": "6",
+      "closing_date": "2026-11-30",
+      "department": "Expanded Programme on Immunization, Sindh",
+      "domicile": {
+        "detail": "Sindh domicile; candidate must be a RESIDENT of the same district applied against (resident certificate required)",
+        "province": "Sindh"
+      },
+      "education": {
+        "level": "matric",
+        "text": "Minimum Matriculation or equivalent. Preference for vaccination certificate + vaccination experience."
+      },
+      "experience": "Vaccination experience preferred (not mandatory)",
+      "fee_note": "Amount not stated in the ad. Paid via prescribed STS deposit slip at any online branch of the designated bank; filled form + original paid slip posted/couriered to STS (EPI Project), Plot A/18, Kashmir Road, Karachi. Contract: 1 year, extendable. Minimum 50% in the STS screening test.",
+      "fee_pkr": null,
+      "gender": "Male & female invited (quotas: 15% female, 5% disabled, 5% minorities)",
+      "id": "sts-pk-epi-vaccinator-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Directorate of EPI, Health Department, Govt of Sindh (National Health Support Program)",
+      "result_info": null,
+      "source_url": "https://sts.org.pk/online-form-vaccinator.aspx?id=2234",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "title": "Vaccinators (BPS-6) — 13 districts",
+      "total_posts": 45,
+      "verify_flags": [
+        "One secondary summary mentioned a conflicting 16 Nov 2026 date in related correspondence; the ad itself and the STS form page say 30 Nov 2026 — 30 Nov is treated as authoritative."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": "INF(P) 5441/26",
+      "age": {
+        "max_effective": 45,
+        "max_printed": 45,
+        "min": null,
+        "note": "Up to 45 years at the closing date."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": null,
+      "closing_date": "2026-11-30",
+      "department": "KP-RIISP Project Implementation Unit (LG&RDD)",
+      "domicile": {
+        "detail": "Khyber Pakhtunkhwa / Merged Areas domicile.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "BS (4 years) in Information Technology / Software Engineering / Computer Science, OR Master in Computer Science, from an HEC-recognised university/institution."
+      },
+      "experience": "At least 3 years in database development, IT management, programming and system optimization; strong expertise in DBMS (SQL, PostgreSQL or NoSQL).",
+      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-kpriisp-dbdev-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Project Implementation Unit, KP-RIISP, Directorate General Local Government, Elections & Rural Development Department, Government of Khyber Pakhtunkhwa",
+      "posts_detail": null,
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/892_kp_riisp_2026.jpg",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Database Developer — KP-RIISP (Local Government Department)",
+      "total_posts": 2,
+      "verify_flags": [
+        "Project post, purely on contract basis (KP project policy). BPS not stated in the ad."
+      ]
+    },
+    {
+      "adv_date": "2026-10-29",
+      "adv_no": null,
+      "age": {
+        "max_effective": 30,
+        "max_printed": 30,
+        "min": 18,
+        "note": "Age 18-30 for all posts; relaxation per Government rules. (Age reference date not clearly readable in the ad image.)"
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "16 / 14 / 11",
+      "closing_date": "2026-11-30",
+      "department": "District Judiciary, Dir Lower",
+      "domicile": {
+        "detail": "Permanent residents of District Dir Lower.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "matric",
+        "text": "See posts_detail — MSc (Computer Science) / BIT / BSc or equivalent (Computer Operator); Bachelor's degree (Assistant); Intermediate + shorthand 50 wpm + English typing 35 wpm + Urdu typing 30 wpm, MS Office preferred (Stenotypist / Junior Scale Stenographer); Matric + typing 30 wpm (Junior Clerk)."
+      },
+      "experience": null,
+      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-dir-lower-dsj-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Office of the District & Sessions Judge, Dir Lower",
+      "posts_detail": [
+        {
+          "age": "18-30",
+          "bps": "16",
+          "education": "MSc (Computer Science) / BIT / BSc or equivalent from a recognised university",
+          "note": "Open Merit 1, Female 2, Minority 1",
+          "posts": 4,
+          "title": "Computer Operator"
+        },
+        {
+          "age": "18-30",
+          "bps": "16",
+          "education": "Bachelor's degree from a recognised university",
+          "posts": 1,
+          "title": "Assistant"
+        },
+        {
+          "age": "18-30",
+          "bps": "14",
+          "education": "Intermediate or equivalent; shorthand 50 wpm; English typing 35 wpm; Urdu typing 30 wpm; MS Office proficiency preferred",
+          "posts": 2,
+          "title": "Stenotypist"
+        },
+        {
+          "age": "18-30",
+          "bps": "14",
+          "education": "Intermediate or equivalent; shorthand 50 wpm; English typing 35 wpm; Urdu typing 30 wpm; MS Office proficiency preferred",
+          "note": "Open Merit 1, Minority 1",
+          "posts": 2,
+          "title": "Junior Scale Stenographer"
+        },
+        {
+          "age": "18-30",
+          "bps": "11",
+          "education": "Matric or equivalent from a recognised board + typing speed 30 wpm",
+          "note": "Open Merit 9, Female 1, Minority 2, Disabled 1",
+          "posts": 13,
+          "title": "Junior Clerk"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/888_district_judge_dir_lower_2026.pdf",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Computer Operator, Assistant, Stenotypist, Junior Scale Stenographer, Junior Clerk — District Judiciary Dir Lower",
+      "total_posts": 22,
+      "verify_flags": [
+        "INF(P) number not visible in the ad image (published Daily Dawn, 29 Oct 2026).",
+        "Computer Operator degree middle token reads like 'BIT' — uncertain."
+      ]
+    },
+    {
+      "adv_date": "2026-09-25",
+      "adv_no": "INF(P)4814/26",
+      "age": {
+        "max_effective": 30,
+        "max_printed": 30,
+        "min": 18,
+        "note": "Age 18-30 years as on 01.01.2026."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "05",
+      "closing_date": "2026-11-30",
+      "department": "District Judiciary, Bannu",
+      "domicile": {
+        "detail": "District Bannu residents; Wazir Sub-Division (formerly Ex-FR Bannu) residents included per the Senior Civil Judge's letter No. 842 dated 20/10/2026 to ETEA.",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "matric",
+        "text": "Secondary School Certificate or equivalent qualification from a recognised board."
+      },
+      "experience": null,
+      "fee_note": "Amount not printed in the advertisement — prescribed test fee (non-refundable) shown on the ETEA deposit slip; pay via OneLink. CNIC verification via NADRA E-Sahulat required before applying; separate application and fee for each post.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-bannu-scj-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Office of the Senior Civil Judge (Admn), Bannu",
+      "posts_detail": null,
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/858_senior_judge_bannu_2026.jpg",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Process Server — District Judiciary Bannu",
+      "total_posts": 5,
+      "verify_flags": [
+        "Closing date: the printed ad says 31.10.2026; the Senior Civil Judge's letter (No. 842, 20/10/2026) requests extension to 30.11.2026 and the live ETEA listing shows 30 November 2026 — 30 Nov used. The letter is a request to ETEA, not a published corrigendum.",
+        "INF(P)4814/26 printed in this ad's own bottom strip; INF(P)4871/26 printed above it may belong to the neighbouring ad."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": "INF(P) 5476/26",
+      "age": {
+        "max_effective": 35,
+        "max_printed": 35,
+        "min": 18,
+        "note": "Age 18-35 years; relaxation per Government of KP rules."
+      },
+      "apply_url": "https://etea.edu.pk",
+      "body": "ETEA",
+      "bps": "09",
+      "closing_date": "2026-11-30",
+      "department": "Office of the Deputy Commissioner, District Dir Upper",
+      "domicile": {
+        "detail": "District Dir Upper ONLY (permanent residents)",
+        "province": "Khyber Pakhtunkhwa"
+      },
+      "education": {
+        "level": "intermediate",
+        "text": "Intermediate or equivalent, PLUS Patwari exam passed and name registered in the Patwari candidates register of the District Collector office."
+      },
+      "experience": null,
+      "fee_note": "Not stated in the ad — ETEA deposit slip after online application (NADRA E-Sahulat CNIC verification required before applying).",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "etea-dc-dir-upper-patwari-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Deputy Commissioner, District Dir Upper",
+      "posts_detail": [
+        {
+          "bps": "09",
+          "education": "Intermediate or equivalent; Patwari exam passed; name in the Patwari candidates register of the District Collector office",
+          "posts": 2,
+          "title": "Patwari (Admin Merit)"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://etea.online/advertisement/896_dc_dir_upper_2026.jpg",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Patwari (BPS-09) — District Dir Upper",
+      "total_posts": 2,
+      "verify_flags": [
+        "Online form available from 16 Nov 2026 per the ad; no advertisement date printed on the ad image."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": "Situations Vacant Batch-E-2026",
+      "age": {
+        "max_effective": 40,
+        "max_printed": 40,
+        "min": null,
+        "note": "Age limit per post (see posts_detail): 40 years (specialists), 35+5 (Medical Officer), 28+5 (Optometrist), 25+5 (all other posts). The +5 is the 5-year Government of Pakistan relaxation already included in the limit. Further relaxations per How to Apply point 7: scheduled castes/Buddhist/tribal areas/AJK/Northern Areas 3 years; Sindh (R)/Balochistan 3 years (BPS-15 & below); government servants 10 years; deceased/retired armed forces personnel 15 years; disabled persons 10 years (BPS-15 & below); widows/children of deceased civil servants 5 years."
+      },
+      "apply_url": "https://nts.org.pk/Test&Products/Announced/11_26/PAC_Nov2026_Online/PAC.php",
+      "body": "NTS",
+      "bps": "19 / 18 / 16 / 14 / 12 / 11 / 10 / 06",
+      "closing_date": "2026-11-30",
+      "department": "Pakistan Aeronautical Complex, Kamra (APF S&A, APF JF-17, PAC Hospital)",
+      "domicile": {
+        "detail": "Pakistani citizens (no separate provincial domicile requirement); quota per post — see posts_detail; 2% disabled quota per Govt. rules",
+        "province": "All Pakistan"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — MBBS + PMDC Level-III (FCPS/MD/MS) + 3 years clinical experience (specialists) to Matric + 1 year experience/certificate (BPS-06 trades)."
+      },
+      "experience": "Post-specific (see posts_detail); post-qualification experience in a regular full-time paid job.",
+      "fee_note": "Not stated in the advertisement or How to Apply sheet — fee appears only on the fee challan/online form. Deposit via 1Link 1Bill (banks/ATMs/internet & mobile banking/Easypaisa/TCS Express Counters).",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "nts-pac-kamra-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Pakistan Aeronautical Complex (PAC), Kamra",
+      "posts_detail": [
+        {
+          "age": "40",
+          "bps": "Eqvt 19",
+          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
+          "experience": "3 years clinical experience in the relevant specialty",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Urologist"
+        },
+        {
+          "age": "40",
+          "bps": "Eqvt 19",
+          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
+          "experience": "3 years clinical experience in the relevant specialty",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Cardiologist"
+        },
+        {
+          "age": "40",
+          "bps": "Eqvt 19",
+          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
+          "experience": "3 years clinical experience in the relevant specialty",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Pulmonologist"
+        },
+        {
+          "age": "40",
+          "bps": "Eqvt 19",
+          "education": "MBBS or equivalent recognised by PMDC/PMC; PMDC Level-III qualification in the specialty (FCPS/MD/MS or equivalent)",
+          "experience": "3 years clinical experience in the relevant specialty",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Orthopedic Surgeon"
+        },
+        {
+          "age": "35+5",
+          "bps": "18",
+          "education": "MBBS with 1 year house job",
+          "experience": "7 years in the relevant branch from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: 0 (as printed); Unit: APF (JF-17)",
+          "posts": 1,
+          "title": "Medical Officer"
+        },
+        {
+          "age": "28+5",
+          "bps": "16",
+          "education": "Bachelor's degree in Optometry/Ophthalmology/Vision Sciences from a recognised university or institute",
+          "experience": "5 years practical experience in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Optometrist"
+        },
+        {
+          "age": "25+5",
+          "bps": "14",
+          "education": "Matric; Diploma in Nursing from a recognised institute",
+          "experience": "3 years in the relevant trade from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: Merit; Unit: PAC Hospital",
+          "posts": 4,
+          "title": "Nursing Sister"
+        },
+        {
+          "age": "25+5",
+          "bps": "14",
+          "education": "FSc; 2 years Diploma of Medical Imaging Technology (MIT)/Radiographer from a recognised institute/hospital",
+          "experience": "3 years in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: Sindh (U); Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Radiographer"
+        },
+        {
+          "age": "25+5",
+          "bps": "12",
+          "education": "FSc; 2 years Diploma of Medical Imaging Technology (MIT)/Radiographer from a recognised institute/hospital",
+          "experience": "2 years in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: Merit 1, FATA 1; Unit: PAC Hospital",
+          "posts": 2,
+          "title": "Radiographer"
+        },
+        {
+          "age": "25+5",
+          "bps": "12",
+          "education": "Matric; 3 years diploma in Nursing",
+          "experience": "2 years in the relevant trade from Govt./Semi Govt organization or firm of repute; ex-serviceman of medical trade",
+          "note": "Quota: Sindh (R) 1, KPK 1; Unit: PAC Hospital",
+          "posts": 2,
+          "title": "Medical Assistant / Nursing Staff"
+        },
+        {
+          "age": "25+5",
+          "bps": "11",
+          "education": "Matric Science + 3 years DAE in Electronics Technology from a recognised technical training/polytechnic institute (1 year experience); OR B.Tech in Electronics Technology; OR ex-servicemen of the relevant field",
+          "experience": "1 year in the relevant field (DAE route)",
+          "note": "Quota: Merit; Unit: APF (S&A)",
+          "posts": 4,
+          "title": "Junior Charge Hand Avionics"
+        },
+        {
+          "age": "25+5",
+          "bps": "10",
+          "education": "FA/FSc; 1 year Diploma/certificate of Radiographer from a recognised institute",
+          "experience": "3 years in any hospital in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: Punjab; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Radiographer"
+        },
+        {
+          "age": "25+5",
+          "bps": "10",
+          "education": "FSc + 1 year TTC in Electronics (2 years post-qualification experience); OR Matric (Science) + DAE/higher qualification in Electronics Technology; OR Matric (Science) + 1 year TTC in Electronics with 2 years experience; OR experienced ex-servicemen of Radar/Avionics trade",
+          "experience": "2 years post-qualification (TTC route)",
+          "note": "Quota: Merit; Unit: APF (JF-17)",
+          "posts": 34,
+          "title": "HSM Radar Fitter"
+        },
+        {
+          "age": "25+5",
+          "bps": "10",
+          "education": "Matric Science + 3 years DAE in Avionics/Electronics; OR Matric Science + 1 year TTC in Avionics/Electronics (2 years experience); OR ex-servicemen of the relevant trade",
+          "experience": "2 years in Avionics/Electronics (TTC route)",
+          "note": "Quota: Merit; Unit: APF (S&A)",
+          "posts": 35,
+          "title": "HSW Avionics"
+        },
+        {
+          "age": "25+5",
+          "bps": "06",
+          "education": "Matric; certificate of plumber training",
+          "experience": "2 years in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: FATA; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Plumber"
+        },
+        {
+          "age": "25+5",
+          "bps": "06",
+          "education": "Matric; diploma/certificate of Radiographer from a recognised institute",
+          "experience": "1 year in any X-Ray Deptt/Hospital",
+          "note": "Quota: Sindh (R); Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Radiographer"
+        },
+        {
+          "age": "25+5",
+          "bps": "06",
+          "education": "Matric (1 year experience); OR Matric + TTC in the relevant field",
+          "experience": "1 year practical experience in the relevant field",
+          "note": "Quota: KPK; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Painter"
+        },
+        {
+          "age": "25+5",
+          "bps": "06",
+          "education": "Matric; HTV driving licence",
+          "experience": "3 years practical experience from Govt./Semi Govt organization or firm of repute; OR ex-serviceman of MTD trade",
+          "note": "Quota: Punjab; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "MTD"
+        },
+        {
+          "age": "25+5",
+          "bps": "06",
+          "education": "Matric",
+          "experience": "1 year practical experience in the relevant field from Govt./Semi Govt organization or firm of repute",
+          "note": "Quota: KPK; Unit: PAC Hospital",
+          "posts": 1,
+          "title": "Carpenter"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://nts.org.pk/Test&Products/Announced/11_26/PAC_Nov2026_Online/PAC.php",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": "Test & interview for all posts (per advertisement). Shortlisted applicants submit data on https://careers.pac.org.pk/ within 5 days of the NTS result announcement. Medical/doctor posts must be registered with PM&DC.",
+      "title": "Situations Vacant Batch-E-2026 — Specialists, Medical, Technical & Trades (contract)",
+      "total_posts": 94,
+      "verify_flags": [
+        "No advertisement date and no fee amount are printed in the official NTS documents — both fields left null; do not fill from other sources.",
+        "Announcement date not printed; the project is in NTS's November (11_26) folder and closes 30 Nov 2026. Unit-wise distribution: APF (S&A) 39, APF (JF-17) 35, PAC Hospital 20."
+      ]
+    },
+    {
+      "adv_date": "2026-11-15",
+      "adv_no": null,
+      "age": {
+        "max_effective": 45,
+        "max_printed": 45,
+        "min": null,
+        "note": "Maximum 45 years (including 5 years' general age relaxation) per the NJP listing; no minimum age stated."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "PPS-05",
+      "closing_date": "2026-11-30",
+      "department": "National Telecommunication and Information Security Board (NTISB) — project 'Cyber Security for Digital Pakistan, Phase-I' (National CERT)",
+      "domicile": {
+        "detail": "Not stated in the NJP listing",
+        "province": null
+      },
+      "education": {
+        "level": "bachelor14",
+        "text": "Minimum 14 years of education in any discipline; certification will be preferable."
+      },
+      "experience": "Minimum 4 years of experience; presentation skills, computer skills, administrative skills, flexible attitude, honesty and punctuality required.",
+      "fee_note": "No fee shown on the NJP listing.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-ntisb-assistant-2026",
+      "last_updated": "2026-12-03",
+      "organization": "National Telecommunication and Information Security Board (NTISB)",
+      "posts_detail": [
+        {
+          "bps": "PPS-05",
+          "education": "Minimum 14 years of education in any discipline; certification preferable",
+          "experience": "Minimum 4 years",
+          "posts": 1,
+          "title": "Assistant"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10641",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Assistant (PPS-05) — NTISB, Cyber Security for Digital Pakistan (contract)",
+      "total_posts": 1,
+      "verify_flags": [
+        "PPS-05 grade and contract basis CONFIRMED 23 Nov 2026 on the live NJP list (Assistant, PPS-5, 1 vacancy, 'Available Till Nov 30, 2026').",
+        "Project: 'Cyber Security for Digital Pakistan, Phase-I' (National CERT), Ministry of Information Technology & Telecommunications; contract extendable till completion of the project after performance evaluation (per the advertisement)."
+      ]
+    },
+    {
+      "adv_date": "2026-11-15",
+      "adv_no": "IPL-12038",
+      "age": {
+        "max_effective": 35,
+        "max_printed": 35,
+        "min": 22,
+        "note": "Age limits per post (see posts_detail): 24-35 (M&E Coordinator, Program Officers), 22-35 (Surveillance Assistant) — per the advertisement. NOTE: the NTS portal list shows maximum age 40 for these posts; the advertisement's 35 is used."
+      },
+      "apply_url": "https://portal.nts.org.pk/Alldetail/MTAxNDAw",
+      "body": "NTS",
+      "bps": null,
+      "closing_date": "2026-11-30",
+      "department": "Directorate of Monitoring and Evaluation, Health & Population Department, Govt of Punjab",
+      "domicile": {
+        "detail": "Punjab domicile only",
+        "province": "Punjab"
+      },
+      "education": {
+        "level": "bachelor16",
+        "text": "See posts_detail — 16 years' education (M&E Coordinator, Program Officers); Surveillance Assistant: 16 years' CS/IT etc. OR B.A / B.Sc. / B.Com (2nd Division) with 6 months' diploma in Computer Application / Software Language."
+      },
+      "experience": "Post-specific (see posts_detail): 2 years (M&E Coordinator, Program Officers); 1 year surveillance/monitoring (Surveillance Assistant)",
+      "fee_note": "Rs 600 + Rs 10 service charges per post (NTS portal; the ad refers to the 'prescribed fee' without stating the amount). Paid via 1Link 1Bill (banks / ATM / internet & mobile banking / Easypaisa / JazzCash / TCS Express Counters) using the 20-digit invoice number. Duly filled form + deposit slip + CNIC copy + 2 photos also sent to NTS by courier.",
+      "fee_pkr": 610,
+      "gender": "Male & female — transgender candidates encouraged to apply",
+      "id": "nts-health-population-punjab-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Health & Population Department, Government of Punjab (Directorate of Monitoring and Evaluation)",
+      "posts_detail": [
+        {
+          "age": "24-35",
+          "bps": null,
+          "education": "16-years education in Public Health / Statistics / Economics / Business Administration / Pharm-D or equivalent from an HEC-recognised university/institute; degrees must be registered with the relevant Council/Commission",
+          "experience": "Minimum 2 years in the relevant field",
+          "posts": 22,
+          "title": "M&E Coordinator / Provincial Monitoring Coordinator"
+        },
+        {
+          "age": "24-35",
+          "bps": null,
+          "education": "16-years qualification in Computer Science / Software Engineering / Data Science or equivalent from an HEC-recognised university/institute",
+          "experience": "Minimum 2 years in the relevant field",
+          "posts": 1,
+          "title": "Program Officer (IT)"
+        },
+        {
+          "age": "24-35",
+          "bps": null,
+          "education": "16-years education in Statistics / Biostatistics / Data Science or equivalent from an HEC-recognised university/institute",
+          "experience": "Minimum 2 years in the relevant field",
+          "posts": 2,
+          "title": "Program Officer (Data/Stat)"
+        },
+        {
+          "age": "24-35",
+          "bps": null,
+          "education": "16-years education in Accounting / Finance / Commerce / Business Administration or equivalent from an HEC-recognised university/institute",
+          "experience": "Minimum 2 years in the relevant field",
+          "posts": 1,
+          "title": "Program Officer (Accounts)"
+        },
+        {
+          "age": "24-35",
+          "bps": null,
+          "education": "16-years education in Business Administration / Management or equivalent from an HEC-recognised university/institute",
+          "experience": "Minimum 2 years in the relevant field",
+          "posts": 1,
+          "title": "Program Officer (Admin/Gen)"
+        },
+        {
+          "age": "22-35",
+          "bps": null,
+          "education": "16-years education in Computer Sciences / Software Engineering / Information Technology or equivalent from an HEC-recognised university/institute; OR B.A / B.Sc. / B.Com (2nd Division) with 6 months' diploma in Computer Application / Software Language from an institute recognised by an authorised Board/Organisation",
+          "experience": "1 year experience in surveillance/monitoring",
+          "posts": 500,
+          "title": "Surveillance Assistant"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://portal.nts.org.pk/Alldetail/MTAxNDAw",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": "2026-12-12",
+      "test_info": "At least 50% marks in the NTS test to qualify; test date, time and venue on the Roll No. slip. Posts are on a Lump Sum Pay Package — no BPS is stated in the ad or on the portal. Tentative test date 12 Dec 2026 (NTS portal).",
+      "title": "M&E Coordinators, Program Officers & Surveillance Assistants — Directorate of Monitoring and Evaluation (527 posts, lump sum)",
+      "total_posts": 527,
+      "verify_flags": [
+        "AGE DISCREPANCY: the NTS portal list shows maximum age 40 (24-40, and 22-40 for Surveillance Assistant); the advertisement table shows maximum 35 for every post. Record uses the advertisement (35).",
+        "No BPS is stated anywhere — posts are on a Lump Sum Pay Package; bps is null by design, not by omission.",
+        "Advertisement reference IPL-12038 is from the ad image (portal.nts.org.pk/uploads/projects/1794811153_PSHCD_Ad.jpg); no separate advertisement date is printed on the ad — adv_date is the portal announce date (15 Nov 2026).",
+        "Test date 12 Dec 2026 is tentative (NTS portal reports); one single-source aggregator claims the recruitment was 'cancelled' — unverified on the NTS portal and contradicted by all other reports, so the record is NOT treated as cancelled."
+      ]
+    },
+    {
+      "adv_date": null,
+      "adv_no": null,
+      "age": {
+        "max_effective": 30,
+        "max_printed": 30,
+        "min": null,
+        "note": "Maximum age 30 years per the NJP listing; no minimum age stated."
+      },
+      "apply_url": "https://njp.gov.pk",
+      "body": "NJP",
+      "bps": "11",
+      "closing_date": "2026-12-01",
+      "department": "Pakistan Tobacco Board, Peshawar",
+      "domicile": {
+        "detail": "Balochistan domicile only",
+        "province": "Balochistan"
+      },
+      "education": {
+        "level": "matric",
+        "text": "Matric (2nd Division) with typing speed 30 w.p.m."
+      },
+      "experience": null,
+      "fee_note": "Not stated in the sources read — check njp.gov.pk.",
+      "fee_pkr": null,
+      "gender": "Not stated in the ad",
+      "id": "njp-tobacco-board-ldc-2026",
+      "last_updated": "2026-12-03",
+      "organization": "Pakistan Tobacco Board",
+      "posts_detail": [
+        {
+          "age": "Max 30",
+          "bps": "11",
+          "education": "Matric (2nd Division) with typing speed 30 w.p.m.",
+          "posts": 1,
+          "title": "Lower Division Clerk"
+        }
+      ],
+      "result_info": null,
+      "source_url": "https://njp.gov.pk/jobs/10656",
+      "status": "closed",
+      "syllabus": null,
+      "test_date": null,
+      "test_info": null,
+      "title": "Lower Division Clerk (BPS-11) — Balochistan quota",
+      "total_posts": 1,
+      "verify_flags": [
+        "Posted 17 Nov 2026 on NJP; the only NJP posting verified as added since 16 Nov 2026.",
+        "PTID as shown on the NJP detail page is 'PID(P220/26' (as printed, appears truncated); adv_no left null rather than guessing the full reference.",
+        "Age minimum not stated on the NJP listing — min left null."
+      ]
     }
   ],
   "recently_closed_note": "The records below closed within the last 30 days. They stay in the data because thousands of candidates have live applications in them (test dates, slips and results still to come) and the Tracker covers them. The app labels them CLOSED — never show them as open.",
@@ -9386,6 +10906,25 @@
       "source_url": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/default.aspx",
       "status": "open",
       "title": "Chinese Government Scholarship (CSC) via HEC — 2027-28"
+    },
+    {
+      "apply_url": "https://scholarship.hec.gov.pk",
+      "category": "Foreign",
+      "closing_date": "2026-12-31",
+      "cycle_note": "First batch: 160 scholarships (100 Global + 60 Central Asian Countries) — seats and 31 Dec 2026 deadline per HEC Pakistan's official LinkedIn announcement of 3 Dec 2026; the HEC programme page itself prints no deadline or seat count. The project offers 600 outbound scholarships for Pakistani students over five years (300 Central Asian + 300 worldwide).",
+      "domicile_scope": "All Pakistan",
+      "eligibility_note": "Pakistani citizens enrolled full-time in an undergraduate degree; may apply from the 2nd semester but must have completed at least 2 semesters before the exchange; minimum CGPA 2.5; exchange only in the 3rd–6th semester (final-year students not eligible); typically 19–25 years old; acceptance letter from the host university + NOC/Bonafide certificate from the home university required.",
+      "funding_note": "Enrolment fee (one time), monthly stipend & living allowance, round-trip economy airfare. (Per the HEC programme page.)",
+      "gender_scope": "All",
+      "id": "hec-iqbal-usep-2026",
+      "levels": [
+        "Undergraduate"
+      ],
+      "min_percentage": null,
+      "provider": "Higher Education Commission (HEC), Pakistan",
+      "source_url": "https://www.hec.gov.pk/english/scholarshipsgrants/CAFC/Pages/USEP.aspx",
+      "status": "open",
+      "title": "HEC Allama Muhammad Iqbal Scholarships — Undergraduate Semester Exchange Program (First Batch)"
     }
   ]
 }
